@@ -21,6 +21,10 @@ https://github.com/FurkanGozukara/Stable-Diffusion/blob/main/Amazing-Generative-
 
 ## Patreon Exclusive Content 
 
+### November 30 - 2026
+[Trellis 2 Premium App With 1-Click Windows and Linux Installers (RunPod & Massed Compute) - Generate Top Quality 3D Models Both With Mesh + Texture from Images](https://www.patreon.com/posts/147686623)
+* Trellis 2 from Microsoft is the very best newest Image-to-3D generator with both mesh and amazing texture quality. This is an ultra advanced 1-click to install Trellis 2 app with so many features. Check below to see all features. I spent literally days to make this app and pre-compiled all the libraries to make it work otherwise it is impossible to install either or Windows or Linux. Also all models are downloaded into \models sub folder and loaded from there. I had to compile for both Windows and Linux : cumesh, flash-attn, flex-gemm, nvdiffrast, o-voxel (upgraded with more features by me), sageattention, xformers - all supporting all GPUs starting from RTX 1000 to 5000 series with all possible CUDA archs setup
+
 ### November 19 - 2026
 [SwarmUI Auto Installer + The Ultimate Image and Video AI Models Downloader - For Windows, RunPod and Massed Compute - Ultimate Compilation](https://www.patreon.com/posts/114517862)
 * 1-Click to install SwarmUI and Unified AI Models Downloader for SwarmUI, ComfyUI, Automatic1111 and Forge Web UI - Supports SD 1.5, SDXL, FLUX, Wan 2.1, Wan 2.2, Qwen Image, SwarmUI presets to generate images and videos with FLUX, Qwen Image, SDXL and Wan 2.1, Wan 2.2 Models and more. Full public tutorial here : https://www.youtube.com/watch?v=q8QCtxrVK7g
@@ -128,10 +132,6 @@ https://github.com/FurkanGozukara/Stable-Diffusion/blob/main/Amazing-Generative-
 ### January 22 - 2026
 [You Wanted Vast AI as Cheap Cloud Service Alternative to RunPod - Here I am Providing You SimplePod AI](https://www.patreon.com/posts/148800044)
 * Faster permanent storage system and much cheaper than RunPod
-
-### January 8 - 2026
-[Trellis 2 Premium App With 1-Click Windows and Linux Installers (RunPod & Massed Compute) - Generate Top Quality 3D Models Both With Mesh + Texture from Images](https://www.patreon.com/posts/147686623)
-* Trellis 2 from Microsoft is the very best newest Image-to-3D generator with both mesh and amazing texture quality. This is an ultra advanced 1-click to install Trellis 2 app with so many features. Check below to see all features. I spent literally days to make this app and pre-compiled all the libraries to make it work otherwise it is impossible to install either or Windows or Linux. Also all models are downloaded into \models sub folder and loaded from there. I had to compile for both Windows and Linux : cumesh, flash-attn, flex-gemm, nvdiffrast, o-voxel (upgraded with more features by me), sageattention, xformers - all supporting all GPUs starting from RTX 1000 to 5000 series with all possible CUDA archs setup
 
 ### January 1 - 2026
 [FaceFusion V3.5.2 (Most Advanced 1-Click DeepFake) 1-Click Installers for Windows, RunPod and Massed Compute - Use locally and cloud](https://www.patreon.com/posts/103765029)
