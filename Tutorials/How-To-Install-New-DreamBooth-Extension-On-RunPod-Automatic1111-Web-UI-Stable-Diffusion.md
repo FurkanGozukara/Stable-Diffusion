@@ -1,6 +1,7 @@
 # How To Install New DreamBooth Extension On RunPod - Automatic1111 Web UI - Stable Diffusion
 
 ## Full tutorial link > https://www.youtube.com/watch?v=oI0GEnrySS0
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/dreambooth-breaks-after-a-restart-on-runpod-fix-the-library-version/
 
 [![How To Install New DreamBooth Extension On RunPod - Automatic1111 Web UI - Stable Diffusion](https://img.youtube.com/vi/oI0GEnrySS0/sddefault.jpg)](https://www.youtube.com/watch?v=oI0GEnrySS0 "How To Install New DreamBooth Extension On RunPod - Automatic1111 Web UI - Stable Diffusion")
 

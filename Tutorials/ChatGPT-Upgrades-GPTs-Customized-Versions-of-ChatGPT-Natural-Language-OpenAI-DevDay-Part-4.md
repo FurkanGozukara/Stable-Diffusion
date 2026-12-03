@@ -1,6 +1,7 @@
 # ChatGPT Upgrades - GPTs (Customized Versions of ChatGPT) - Natural Language - OpenAI DevDay Part 4
 
 ## Full tutorial link > https://www.youtube.com/watch?v=fk4v8yMJz8g
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/gpts-introduced-at-openai-devday-2023-custom-versions-of-chatgpt-with/
 
 [![ChatGPT Upgrades - GPTs (Customized Versions of ChatGPT) - Natural Language - OpenAI DevDay Part 4](https://img.youtube.com/vi/fk4v8yMJz8g/sddefault.jpg)](https://www.youtube.com/watch?v=fk4v8yMJz8g "ChatGPT Upgrades - GPTs (Customized Versions of ChatGPT) - Natural Language - OpenAI DevDay Part 4")
 

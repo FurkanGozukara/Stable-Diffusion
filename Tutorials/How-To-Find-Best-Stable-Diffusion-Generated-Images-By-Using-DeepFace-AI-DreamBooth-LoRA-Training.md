@@ -1,6 +1,7 @@
 # How To Find Best Stable Diffusion Generated Images By Using DeepFace AI - DreamBooth / LoRA Training
 
 ## Full tutorial link > https://www.youtube.com/watch?v=343I11mhnXs
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/how-to-find-best-stable-diffusion-generated-images-by-using-deepface/
 
 [![How To Find Best Stable Diffusion Generated Images By Using DeepFace AI - DreamBooth / LoRA Training](https://img.youtube.com/vi/343I11mhnXs/sddefault.jpg)](https://www.youtube.com/watch?v=343I11mhnXs "How To Find Best Stable Diffusion Generated Images By Using DeepFace AI - DreamBooth / LoRA Training")
 

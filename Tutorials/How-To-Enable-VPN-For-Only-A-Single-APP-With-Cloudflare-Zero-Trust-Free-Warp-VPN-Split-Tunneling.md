@@ -1,6 +1,7 @@
 # How To Enable VPN For Only A Single APP With Cloudflare Zero Trust Free Warp VPN - Split Tunneling
 
 ## Full tutorial link > https://www.youtube.com/watch?v=0RSaYlmmblc
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/how-to-enable-vpn-for-only-a-single-app-with-cloudflare-zero-trust/
 
 [![How To Enable VPN For Only A Single APP With Cloudflare Zero Trust Free Warp VPN - Split Tunneling](https://img.youtube.com/vi/0RSaYlmmblc/sddefault.jpg)](https://www.youtube.com/watch?v=0RSaYlmmblc "How To Enable VPN For Only A Single APP With Cloudflare Zero Trust Free Warp VPN - Split Tunneling")
 

@@ -1,6 +1,7 @@
 # Train Stable Diffusion on 15 Photos of Your Face: Full SDXL Fine-Tuning With OneTrainer (2024)
 
 ## Full tutorial link > https://www.youtube.com/watch?v=0t5l6CP9eBg
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/train-stable-diffusion-on-15-photos-of-your-face-full-sdxl-fine/
 
 [![Train Stable Diffusion on 15 Photos of Your Face: Full SDXL Fine-Tuning With OneTrainer (2024)](https://i.ytimg.com/vi_webp/0t5l6CP9eBg/maxresdefault.webp)](https://www.youtube.com/watch?v=0t5l6CP9eBg "Train Stable Diffusion on 15 Photos of Your Face: Full SDXL Fine-Tuning With OneTrainer (2024)")
 

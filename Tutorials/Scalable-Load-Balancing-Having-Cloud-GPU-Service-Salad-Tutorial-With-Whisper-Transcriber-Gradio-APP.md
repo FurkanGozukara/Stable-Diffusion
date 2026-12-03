@@ -1,6 +1,7 @@
 # Scalable Load Balancing Having Cloud GPU Service Salad Tutorial With Whisper Transcriber Gradio APP
 
 ## Full tutorial link > https://www.youtube.com/watch?v=AJV_9pqSgng
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/transcribe-26-minutes-of-audio-in-under-a-minute-whisper-on-salad/
 
 [![Scalable Load Balancing Having Cloud GPU Service Salad Tutorial With Whisper Transcriber Gradio APP](https://img.youtube.com/vi/AJV_9pqSgng/sddefault.jpg)](https://www.youtube.com/watch?v=AJV_9pqSgng "Scalable Load Balancing Having Cloud GPU Service Salad Tutorial With Whisper Transcriber Gradio APP")
 

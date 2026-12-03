@@ -1,6 +1,7 @@
 # Synthesize Speech & Talking Videos with Unprecedented Realism: Ada-TTA Unveiled! This is DeepFake+++
 
 ## Full tutorial link > https://www.youtube.com/watch?v=ZuR_hxYIXF0
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/text-to-talking-video-with-the-same-voice-from-a-few-minutes-of/
 
 [![Synthesize Speech & Talking Videos with Unprecedented Realism: Ada-TTA Unveiled! This is DeepFake+++](https://img.youtube.com/vi/ZuR_hxYIXF0/sddefault.jpg)](https://www.youtube.com/watch?v=ZuR_hxYIXF0 "Synthesize Speech & Talking Videos with Unprecedented Realism: Ada-TTA Unveiled! This is DeepFake+++")
 

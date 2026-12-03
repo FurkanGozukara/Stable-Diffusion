@@ -1,6 +1,7 @@
 # GPT-4 Is EPIC - Build A Tetris Game In Seconds - Better Than ChatGPT - Code Refactor - How To Use
 
 ## Full tutorial link > https://www.youtube.com/watch?v=0LeS7-CAr1Y
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/make-a-game-with-chatgpt-without-coding-gpt-4-built-playable-tetris/
 
 [![GPT-4 Is EPIC - Build A Tetris Game In Seconds - Better Than ChatGPT - Code Refactor - How To Use](https://img.youtube.com/vi/0LeS7-CAr1Y/sddefault.jpg)](https://www.youtube.com/watch?v=0LeS7-CAr1Y "GPT-4 Is EPIC - Build A Tetris Game In Seconds - Better Than ChatGPT - Code Refactor - How To Use")
 

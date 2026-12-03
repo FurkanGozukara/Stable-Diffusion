@@ -1,6 +1,7 @@
 # VEO 3 AI Video Generation is Literally Insane with Perfect Audio! - 60 User Generated Wild Examples
 
 ## Full tutorial link > https://www.youtube.com/watch?v=gFMUChHgXYk
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/could-you-tell-these-are-ai-60-google-veo-3-clips-with-dialogue-and/
 
 [![VEO 3 AI Video Generation is Literally Insane with Perfect Audio! - 60 User Generated Wild Examples](https://img.youtube.com/vi/gFMUChHgXYk/sddefault.jpg)](https://www.youtube.com/watch?v=gFMUChHgXYk "VEO 3 AI Video Generation is Literally Insane with Perfect Audio! - 60 User Generated Wild Examples")
 

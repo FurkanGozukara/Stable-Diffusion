@@ -1,6 +1,7 @@
 # Generate Text Arts & Fantastic Logos By Using ControlNet Stable Diffusion Web UI For Free   Tutorial
 
 ## Full tutorial link > https://www.youtube.com/watch?v=C_mJI4U23nQ
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/generate-text-arts-fantastic-logos-by-using-controlnet-stable/
 
 [![Generate Text Arts & Fantastic Logos By Using ControlNet Stable Diffusion Web UI For Free   Tutorial](https://img.youtube.com/vi/C_mJI4U23nQ/sddefault.jpg)](https://www.youtube.com/watch?v=C_mJI4U23nQ "Generate Text Arts & Fantastic Logos By Using ControlNet Stable Diffusion Web UI For Free   Tutorial")
 

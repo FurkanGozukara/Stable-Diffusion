@@ -1,6 +1,7 @@
 # Turn Blurry Low-Res Video Into Sharp 4K: AI Video Upscaler on Your PC (SeedVR2, FlashVSR+)
 
 ## Full tutorial link > https://www.youtube.com/watch?v=27kdYJlOONA
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/turn-blurry-low-res-video-into-sharp-4k-ai-video-upscaler-on-your-pc/
 
 [![Turn Blurry Low-Res Video Into Sharp 4K: AI Video Upscaler on Your PC (SeedVR2, FlashVSR+)](https://i.ytimg.com/vi_webp/27kdYJlOONA/maxresdefault.webp)](https://www.youtube.com/watch?v=27kdYJlOONA "Turn Blurry Low-Res Video Into Sharp 4K: AI Video Upscaler on Your PC (SeedVR2, FlashVSR+)")
 

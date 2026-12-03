@@ -1,6 +1,7 @@
 # #Yazılım​​ #Mühendisliği​​ - Ders 14: Güvenlik Mühendisliği, Güvenlik Riski Değerlendirmesi
 
 ## Full tutorial link > https://www.youtube.com/watch?v=yuwHYUSn9DA
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/yazlm-muhendisligi-ders-14-guvenlik-muhendisligi-guvenlik-riski/
 
 [![#Yazılım​​ #Mühendisliği​​ - Ders 14: Güvenlik Mühendisliği, Güvenlik Riski Değerlendirmesi](https://img.youtube.com/vi/yuwHYUSn9DA/sddefault.jpg)](https://www.youtube.com/watch?v=yuwHYUSn9DA "#Yazılım​​ #Mühendisliği​​ - Ders 14: Güvenlik Mühendisliği, Güvenlik Riski Değerlendirmesi")
 

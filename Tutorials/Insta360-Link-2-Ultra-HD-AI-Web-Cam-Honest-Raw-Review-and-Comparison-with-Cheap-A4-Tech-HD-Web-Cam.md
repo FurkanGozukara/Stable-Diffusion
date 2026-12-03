@@ -1,6 +1,7 @@
 # Insta360 Link 2 Ultra HD AI Web Cam Honest Raw Review and Comparison with Cheap A4 Tech HD Web Cam
 
 ## Full tutorial link > https://www.youtube.com/watch?v=tN9RlJfxiUE
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/cheap-1080p-webcam-vs-insta360-link-2-4k-the-difference-side-by-side/
 
 [![Insta360 Link 2 Ultra HD AI Web Cam Honest Raw Review and Comparison with Cheap A4 Tech HD Web Cam](https://img.youtube.com/vi/tN9RlJfxiUE/sddefault.jpg)](https://www.youtube.com/watch?v=tN9RlJfxiUE "Insta360 Link 2 Ultra HD AI Web Cam Honest Raw Review and Comparison with Cheap A4 Tech HD Web Cam")
 

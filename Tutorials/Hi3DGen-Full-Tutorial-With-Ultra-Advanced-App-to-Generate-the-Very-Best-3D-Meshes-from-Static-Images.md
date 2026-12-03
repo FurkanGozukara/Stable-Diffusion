@@ -1,6 +1,7 @@
 # Hi3DGen Full Tutorial With Ultra Advanced App to Generate the Very Best 3D Meshes from Static Images
 
 ## Full tutorial link > https://www.youtube.com/watch?v=HjbD20B2C1g
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/hi3dgen-full-tutorial-with-ultra-advanced-app-to-generate-the-very/
 
 [![Hi3DGen Full Tutorial With Ultra Advanced App to Generate the Very Best 3D Meshes from Static Images](https://img.youtube.com/vi/HjbD20B2C1g/sddefault.jpg)](https://www.youtube.com/watch?v=HjbD20B2C1g "Hi3DGen Full Tutorial With Ultra Advanced App to Generate the Very Best 3D Meshes from Static Images")
 

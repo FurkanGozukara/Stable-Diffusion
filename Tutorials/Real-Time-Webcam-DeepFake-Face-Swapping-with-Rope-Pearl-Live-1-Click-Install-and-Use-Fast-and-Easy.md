@@ -1,6 +1,7 @@
 # Real Time Webcam DeepFake / Face Swapping with Rope Pearl Live - 1-Click Install & Use Fast & Easy
 
 ## Full tutorial link > https://www.youtube.com/watch?v=whDt36YwEKQ
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/real-time-webcam-deepfake-face-swapping-with-rope-pearl-live-1-click/
 
 [![Real Time Webcam DeepFake / Face Swapping with Rope Pearl Live - 1-Click Install & Use Fast & Easy](https://img.youtube.com/vi/whDt36YwEKQ/sddefault.jpg)](https://www.youtube.com/watch?v=whDt36YwEKQ "Real Time Webcam DeepFake / Face Swapping with Rope Pearl Live - 1-Click Install & Use Fast & Easy")
 

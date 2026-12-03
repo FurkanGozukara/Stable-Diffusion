@@ -1,6 +1,7 @@
 # C# Programming For Beginners - Lecture 2: Coding our First Application in .NET Core Console
 
 ## Full tutorial link > https://www.youtube.com/watch?v=XLsrsCCdSnU
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/c-programming-for-beginners-lecture-2-coding-our-first-application-in/
 
 [![C# Programming For Beginners - Lecture 2: Coding our First Application in .NET Core Console](https://img.youtube.com/vi/XLsrsCCdSnU/sddefault.jpg)](https://www.youtube.com/watch?v=XLsrsCCdSnU "C# Programming For Beginners - Lecture 2: Coding our First Application in .NET Core Console")
 

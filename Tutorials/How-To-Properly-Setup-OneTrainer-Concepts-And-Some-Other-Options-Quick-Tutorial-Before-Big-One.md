@@ -1,6 +1,7 @@
 # How To Properly Setup OneTrainer Concepts And Some Other Options - Quick Tutorial Before Big One
 
 ## Full tutorial link > https://www.youtube.com/watch?v=yPOadldf6bI
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/how-to-properly-setup-onetrainer-concepts-and-some-other-options/
 
 [![How To Properly Setup OneTrainer Concepts And Some Other Options - Quick Tutorial Before Big One](https://img.youtube.com/vi/yPOadldf6bI/sddefault.jpg)](https://www.youtube.com/watch?v=yPOadldf6bI "How To Properly Setup OneTrainer Concepts And Some Other Options - Quick Tutorial Before Big One")
 

@@ -1,6 +1,7 @@
 # How To Install Automatic1111 SD Web UI DreamBooth Extension On RunPod - Working Way
 
 ## Full tutorial link > https://www.youtube.com/watch?v=a8WESfPwlYw
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/train-sd-1-5-dreambooth-models-in-the-cloud-working-automatic1111/
 
 [![How To Install Automatic1111 SD Web UI DreamBooth Extension On RunPod - Working Way](https://img.youtube.com/vi/a8WESfPwlYw/sddefault.jpg)](https://www.youtube.com/watch?v=a8WESfPwlYw "How To Install Automatic1111 SD Web UI DreamBooth Extension On RunPod - Working Way")
 

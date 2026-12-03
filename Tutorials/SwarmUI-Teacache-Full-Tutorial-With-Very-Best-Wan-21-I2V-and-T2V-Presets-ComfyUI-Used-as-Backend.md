@@ -1,6 +1,7 @@
 # SwarmUI Teacache Full Tutorial With Very Best Wan 2.1 I2V & T2V Presets - ComfyUI Used as Backend
 
 ## Full tutorial link > https://www.youtube.com/watch?v=r38eWyNoXHo
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/wan-2-1-video-too-slow-teacache-skips-steps-for-a-big-speed-boost-in/
 
 [![SwarmUI Teacache Full Tutorial With Very Best Wan 2.1 I2V & T2V Presets - ComfyUI Used as Backend](https://img.youtube.com/vi/r38eWyNoXHo/sddefault.jpg)](https://www.youtube.com/watch?v=r38eWyNoXHo "SwarmUI Teacache Full Tutorial With Very Best Wan 2.1 I2V & T2V Presets - ComfyUI Used as Backend")
 

@@ -1,6 +1,7 @@
 # FLUX: The First Ever Open Source txt2img Model Truly Beats Midjourney & Others - FLUX is Awaited SD3
 
 ## Full tutorial link > https://www.youtube.com/watch?v=bupRePUOA18
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/flux-1-vs-midjourney-on-the-same-prompt-run-flux-locally-in-swarmui/
 
 [![FLUX: The First Ever Open Source txt2img Model Truly Beats Midjourney & Others - FLUX is Awaited SD3](https://img.youtube.com/vi/bupRePUOA18/sddefault.jpg)](https://www.youtube.com/watch?v=bupRePUOA18 "FLUX: The First Ever Open Source txt2img Model Truly Beats Midjourney & Others - FLUX is Awaited SD3")
 

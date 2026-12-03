@@ -1,6 +1,7 @@
 # All Checks Pass. Is the Change Ready to Merge? | Software Engineering Full Course, Lecture 7
 
 ## Full tutorial link > https://www.youtube.com/watch?v=6aCc7uEiLO0
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/all-checks-pass-is-the-change-ready-to-merge-software-engineering/
 
 [![All Checks Pass. Is the Change Ready to Merge? | Software Engineering Full Course, Lecture 7](https://i.ytimg.com/vi_webp/6aCc7uEiLO0/maxresdefault.webp)](https://www.youtube.com/watch?v=6aCc7uEiLO0 "All Checks Pass. Is the Change Ready to Merge? | Software Engineering Full Course, Lecture 7")
 

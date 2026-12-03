@@ -1,6 +1,7 @@
 # NVIDIA's NEW Insane TEXT TO VIDEO SHOCKS The Entire Industry!
 
 ## Full tutorial link > https://www.youtube.com/watch?v=6FnlVCFjnJQ
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/nvidia-s-new-insane-text-to-video-shocks-the-entire-industry/
 
 [![NVIDIA's NEW Insane TEXT TO VIDEO SHOCKS The Entire Industry!](https://img.youtube.com/vi/6FnlVCFjnJQ/sddefault.jpg)](https://www.youtube.com/watch?v=6FnlVCFjnJQ "NVIDIA's NEW Insane TEXT TO VIDEO SHOCKS The Entire Industry!")
 

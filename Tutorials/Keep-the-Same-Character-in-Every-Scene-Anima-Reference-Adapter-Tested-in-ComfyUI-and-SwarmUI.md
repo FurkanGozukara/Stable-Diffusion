@@ -1,6 +1,7 @@
 # Keep the Same Character in Every Scene: Anima Reference Adapter Tested in ComfyUI & SwarmUI
 
 ## Full tutorial link > https://www.youtube.com/watch?v=Ebxwp7DqbwA
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/keep-the-same-character-in-every-scene-anima-reference-adapter-tested/
 
 [![Keep the Same Character in Every Scene: Anima Reference Adapter Tested in ComfyUI & SwarmUI](https://i.ytimg.com/vi_webp/Ebxwp7DqbwA/maxresdefault.webp)](https://www.youtube.com/watch?v=Ebxwp7DqbwA "Keep the Same Character in Every Scene: Anima Reference Adapter Tested in ComfyUI & SwarmUI")
 

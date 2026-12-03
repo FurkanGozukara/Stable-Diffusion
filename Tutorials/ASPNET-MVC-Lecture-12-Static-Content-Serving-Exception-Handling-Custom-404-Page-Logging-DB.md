@@ -1,6 +1,7 @@
 # ASP.NET - MVC - Lecture 12: Static Content Serving, Exception Handling, Custom 404 Page, Logging DB
 
 ## Full tutorial link > https://www.youtube.com/watch?v=M9fV_Nu3V1c
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/asp-net-mvc-lecture-12-static-content-serving-exception-handling/
 
 [![ASP.NET - MVC - Lecture 12: Static Content Serving, Exception Handling, Custom 404 Page, Logging DB](https://img.youtube.com/vi/M9fV_Nu3V1c/sddefault.jpg)](https://www.youtube.com/watch?v=M9fV_Nu3V1c "ASP.NET - MVC - Lecture 12: Static Content Serving, Exception Handling, Custom 404 Page, Logging DB")
 

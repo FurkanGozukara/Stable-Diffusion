@@ -1,6 +1,7 @@
 # #Yazılım​​ #Mühendisliği​​ - Ders 12: Yazılım Güvenilebilirlik ve Güvenlik, Risk Odaklı Özellikler
 
 ## Full tutorial link > https://www.youtube.com/watch?v=1Ct8-hjcEG4
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/yazlm-muhendisligi-ders-12-yazlm-guvenilebilirlik-ve-guvenlik-risk/
 
 [![#Yazılım​​ #Mühendisliği​​ - Ders 12: Yazılım Güvenilebilirlik ve Güvenlik, Risk Odaklı Özellikler](https://img.youtube.com/vi/1Ct8-hjcEG4/sddefault.jpg)](https://www.youtube.com/watch?v=1Ct8-hjcEG4 "#Yazılım​​ #Mühendisliği​​ - Ders 12: Yazılım Güvenilebilirlik ve Güvenlik, Risk Odaklı Özellikler")
 

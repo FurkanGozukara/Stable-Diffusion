@@ -1,6 +1,7 @@
 # Transform Your Selfie into a Stunning AI Avatar with Stable Diffusion - Better than Lensa for Free
 
 ## Full tutorial link > https://www.youtube.com/watch?v=mnCY8uM7E50
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/transform-your-selfie-into-a-stunning-ai-avatar-with-stable-diffusion/
 
 [![Transform Your Selfie into a Stunning AI Avatar with Stable Diffusion - Better than Lensa for Free](https://img.youtube.com/vi/mnCY8uM7E50/sddefault.jpg)](https://www.youtube.com/watch?v=mnCY8uM7E50 "Transform Your Selfie into a Stunning AI Avatar with Stable Diffusion - Better than Lensa for Free")
 

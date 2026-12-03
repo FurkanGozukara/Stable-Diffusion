@@ -1,6 +1,7 @@
 # Software Engineering Tutorial - Full Course, Lecture 1: Build Software People Can Trust
 
 ## Full tutorial link > https://www.youtube.com/watch?v=36YhAfCZrB4
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/software-engineering-tutorial-full-course-lecture-1-build-software/
 
 [![Software Engineering Tutorial - Full Course, Lecture 1: Build Software People Can Trust](https://i.ytimg.com/vi_webp/36YhAfCZrB4/maxresdefault.webp)](https://www.youtube.com/watch?v=36YhAfCZrB4 "Software Engineering Tutorial - Full Course, Lecture 1: Build Software People Can Trust")
 

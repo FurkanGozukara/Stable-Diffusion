@@ -1,6 +1,7 @@
 # Edit Photos by Typing What to Change: FLUX 3 Klein Keeps Everything Else (ComfyUI)
 
 ## Full tutorial link > https://www.youtube.com/watch?v=rnHhXq4a6Es
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/edit-photos-by-typing-what-to-change-flux-3-klein-keeps-everything/
 
 [![Edit Photos by Typing What to Change: FLUX 3 Klein Keeps Everything Else (ComfyUI)](https://i.ytimg.com/vi_webp/rnHhXq4a6Es/maxresdefault.webp)](https://www.youtube.com/watch?v=rnHhXq4a6Es "Edit Photos by Typing What to Change: FLUX 3 Klein Keeps Everything Else (ComfyUI)")
 

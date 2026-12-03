@@ -1,6 +1,7 @@
 # Google I/O 2024 - 🤯 Google Just REVEALED This AI Tool That Will CHANGE Education FOREVER! 🤯 - 11/11
 
 ## Full tutorial link > https://www.youtube.com/watch?v=jXEVPH4YbeI
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/a-personal-ai-tutor-on-any-topic-google-introduces-learnlm-at-google/
 
 [![Google I/O 2024 - 🤯 Google Just REVEALED This AI Tool That Will CHANGE Education FOREVER! 🤯 - 11/11](https://img.youtube.com/vi/jXEVPH4YbeI/sddefault.jpg)](https://www.youtube.com/watch?v=jXEVPH4YbeI "Google I/O 2024 - 🤯 Google Just REVEALED This AI Tool That Will CHANGE Education FOREVER! 🤯 - 11/11")
 

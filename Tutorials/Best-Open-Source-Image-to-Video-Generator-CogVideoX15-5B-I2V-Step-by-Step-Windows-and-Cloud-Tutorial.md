@@ -1,6 +1,7 @@
 # Best Open Source Image to Video Generator CogVideoX1.5-5B-I2V Step by Step Windows & Cloud Tutorial
 
 ## Full tutorial link > https://www.youtube.com/watch?v=5UCkMzP2VLE
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/best-open-source-image-to-video-generator-cogvideox1-5-5b-i2v-step-by/
 
 [![Best Open Source Image to Video Generator CogVideoX1.5-5B-I2V Step by Step Windows & Cloud Tutorial](https://img.youtube.com/vi/5UCkMzP2VLE/sddefault.jpg)](https://www.youtube.com/watch?v=5UCkMzP2VLE "Best Open Source Image to Video Generator CogVideoX1.5-5B-I2V Step by Step Windows & Cloud Tutorial")
 

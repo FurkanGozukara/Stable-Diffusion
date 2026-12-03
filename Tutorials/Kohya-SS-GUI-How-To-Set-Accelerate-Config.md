@@ -1,6 +1,7 @@
 # Kohya SS GUI How To Set Accelerate Config
 
 ## Full tutorial link > https://www.youtube.com/watch?v=adVhm9aI9Gc
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/kohya-flux-training-not-working-fix-the-accelerate-setup-in-under-a/
 
 [![Kohya SS GUI How To Set Accelerate Config](https://img.youtube.com/vi/adVhm9aI9Gc/sddefault.jpg)](https://www.youtube.com/watch?v=adVhm9aI9Gc "Kohya SS GUI How To Set Accelerate Config")
 

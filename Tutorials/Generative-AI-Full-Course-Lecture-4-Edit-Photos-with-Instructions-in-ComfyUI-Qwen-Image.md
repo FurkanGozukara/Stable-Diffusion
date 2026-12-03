@@ -1,6 +1,7 @@
 # Generative AI Full Course - Lecture 4: Edit Photos with Instructions in ComfyUI (Qwen Image)
 
 ## Full tutorial link > https://www.youtube.com/watch?v=abWxRSQFQz8
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/generative-ai-full-course-lecture-4-consistent-characters-storyboards/
 
 [![Generative AI Full Course - Lecture 4: Edit Photos with Instructions in ComfyUI (Qwen Image)](https://i.ytimg.com/vi_webp/abWxRSQFQz8/maxresdefault.webp)](https://www.youtube.com/watch?v=abWxRSQFQz8 "Generative AI Full Course - Lecture 4: Edit Photos with Instructions in ComfyUI (Qwen Image)")
 

@@ -1,6 +1,7 @@
 # How to clone Windows HDD / SSD to new or larger HDD / NVMe SSD For Free - Easy Step by Step Tutorial
 
 ## Full tutorial link > https://www.youtube.com/watch?v=DdBRcnabV6s
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/how-to-clone-windows-hdd-ssd-to-new-or-larger-hdd-nvme-ssd-for-free/
 
 [![How to clone Windows HDD / SSD to new or larger HDD / NVMe SSD For Free - Easy Step by Step Tutorial](https://img.youtube.com/vi/DdBRcnabV6s/sddefault.jpg)](https://www.youtube.com/watch?v=DdBRcnabV6s "How to clone Windows HDD / SSD to new or larger HDD / NVMe SSD For Free - Easy Step by Step Tutorial")
 

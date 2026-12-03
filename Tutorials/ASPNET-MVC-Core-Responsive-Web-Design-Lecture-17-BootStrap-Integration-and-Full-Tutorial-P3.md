@@ -1,6 +1,7 @@
 # ASP.NET - MVC - Core - Responsive Web Design - Lecture 17: BootStrap Integration & Full Tutorial P3
 
 ## Full tutorial link > https://www.youtube.com/watch?v=iIsy8S_UO8k
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/asp-net-mvc-core-responsive-web-design-lecture-17-bootstrap/
 
 [![ASP.NET - MVC - Core - Responsive Web Design - Lecture 17: BootStrap Integration & Full Tutorial P3](https://img.youtube.com/vi/iIsy8S_UO8k/sddefault.jpg)](https://www.youtube.com/watch?v=iIsy8S_UO8k "ASP.NET - MVC - Core - Responsive Web Design - Lecture 17: BootStrap Integration & Full Tutorial P3")
 

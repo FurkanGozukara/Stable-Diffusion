@@ -1,6 +1,7 @@
 # MiniMax H3 Infinite Video: Make 2-Hour Movies in ComfyUI (0-Shot)
 
 ## Full tutorial link > https://www.youtube.com/watch?v=1580ZDX-60Q
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/minimax-h3-infinite-video-make-2-hour-movies-in-comfyui-0-shot/
 
 [![MiniMax H3 Infinite Video: Make 2-Hour Movies in ComfyUI (0-Shot)](https://i.ytimg.com/vi/1580ZDX-60Q/maxresdefault.jpg)](https://www.youtube.com/watch?v=1580ZDX-60Q "MiniMax H3 Infinite Video: Make 2-Hour Movies in ComfyUI (0-Shot)")
 

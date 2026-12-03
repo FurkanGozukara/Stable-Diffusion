@@ -1,6 +1,7 @@
 # Google I/O 2024 - You Won't Believe What Google's Gemini AI Can Do Now! - Unleashing AI - 8/11
 
 ## Full tutorial link > https://www.youtube.com/watch?v=bFt3DCGBoFA
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/gemini-live-gems-and-trip-planning-what-google-showed-for-the-gemini/
 
 [![Google I/O 2024 - You Won't Believe What Google's Gemini AI Can Do Now! - Unleashing AI - 8/11](https://img.youtube.com/vi/bFt3DCGBoFA/sddefault.jpg)](https://www.youtube.com/watch?v=bFt3DCGBoFA "Google I/O 2024 - You Won't Believe What Google's Gemini AI Can Do Now! - Unleashing AI - 8/11")
 

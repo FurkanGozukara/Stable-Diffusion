@@ -1,6 +1,7 @@
 # Generate Studio Quality Realistic Photos By Kohya LoRA Stable Diffusion Training - Full Tutorial
 
 ## Full tutorial link > https://www.youtube.com/watch?v=TpuDOsuKIBo
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/generate-studio-quality-realistic-photos-by-kohya-lora-stable/
 
 [![Generate Studio Quality Realistic Photos By Kohya LoRA Stable Diffusion Training - Full Tutorial](https://img.youtube.com/vi/TpuDOsuKIBo/sddefault.jpg)](https://www.youtube.com/watch?v=TpuDOsuKIBo "Generate Studio Quality Realistic Photos By Kohya LoRA Stable Diffusion Training - Full Tutorial")
 

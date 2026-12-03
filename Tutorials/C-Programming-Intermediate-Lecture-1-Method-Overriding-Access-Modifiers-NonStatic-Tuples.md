@@ -1,6 +1,7 @@
 # C# Programming (Intermediate) - Lecture 1: Method Overriding, Access Modifiers, Non/Static, Tuples
 
 ## Full tutorial link > https://www.youtube.com/watch?v=1Gcoql5IIh8
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/c-programming-intermediate-lecture-1-method-overriding-access/
 
 [![C# Programming (Intermediate) - Lecture 1: Method Overriding, Access Modifiers, Non/Static, Tuples](https://i.ytimg.com/vi_webp/1Gcoql5IIh8/maxresdefault.webp)](https://www.youtube.com/watch?v=1Gcoql5IIh8 "C# Programming (Intermediate) - Lecture 1: Method Overriding, Access Modifiers, Non/Static, Tuples")
 

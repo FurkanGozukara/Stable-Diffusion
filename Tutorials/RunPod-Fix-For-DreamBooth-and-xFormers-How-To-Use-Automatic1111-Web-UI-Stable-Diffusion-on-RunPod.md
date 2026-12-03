@@ -1,6 +1,7 @@
 # RunPod Fix For DreamBooth & xFormers - How To Use Automatic1111 Web UI Stable Diffusion on RunPod
 
 ## Full tutorial link > https://www.youtube.com/watch?v=zA4LksIVas8
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/runpod-fix-for-dreambooth-xformers-how-to-use-automatic1111-web-ui/
 
 [![RunPod Fix For DreamBooth & xFormers - How To Use Automatic1111 Web UI Stable Diffusion on RunPod](https://img.youtube.com/vi/zA4LksIVas8/sddefault.jpg)](https://www.youtube.com/watch?v=zA4LksIVas8 "RunPod Fix For DreamBooth & xFormers - How To Use Automatic1111 Web UI Stable Diffusion on RunPod")
 

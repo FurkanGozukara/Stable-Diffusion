@@ -1,6 +1,7 @@
 # Epic Web UI DreamBooth Update - New Best Settings - 10 Stable Diffusion Training Compared on RunPods
 
 ## Full tutorial link > https://www.youtube.com/watch?v=sRdtVanSRl4
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/epic-web-ui-dreambooth-update-new-best-settings-10-stable-diffusion/
 
 [![Epic Web UI DreamBooth Update - New Best Settings - 10 Stable Diffusion Training Compared on RunPods](https://img.youtube.com/vi/sRdtVanSRl4/sddefault.jpg)](https://www.youtube.com/watch?v=sRdtVanSRl4 "Epic Web UI DreamBooth Update - New Best Settings - 10 Stable Diffusion Training Compared on RunPods")
 

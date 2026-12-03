@@ -1,6 +1,7 @@
 # Swap the Face, Background and Lighting of Your Own Video With AI: MiniMax H3 on Your PC
 
 ## Full tutorial link > https://www.youtube.com/watch?v=Bd5P7qz5wxU
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/swap-the-face-background-and-lighting-of-your-own-video-with-ai/
 
 [![Swap the Face, Background and Lighting of Your Own Video With AI: MiniMax H3 on Your PC](https://i.ytimg.com/vi_webp/Bd5P7qz5wxU/maxresdefault.webp)](https://www.youtube.com/watch?v=Bd5P7qz5wxU "Swap the Face, Background and Lighting of Your Own Video With AI: MiniMax H3 on Your PC")
 

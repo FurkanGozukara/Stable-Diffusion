@@ -1,6 +1,7 @@
 # How To Install Python, Setup Virtual Environment VENV, Set Default Python System Path & Install Git
 
 ## Full tutorial link > https://www.youtube.com/watch?v=B5U7LJOvH6g
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/how-to-install-python-setup-virtual-environment-venv-set-default/
 
 [![How To Install Python, Setup Virtual Environment VENV, Set Default Python System Path & Install Git](https://img.youtube.com/vi/B5U7LJOvH6g/sddefault.jpg)](https://www.youtube.com/watch?v=B5U7LJOvH6g "How To Install Python, Setup Virtual Environment VENV, Set Default Python System Path & Install Git")
 

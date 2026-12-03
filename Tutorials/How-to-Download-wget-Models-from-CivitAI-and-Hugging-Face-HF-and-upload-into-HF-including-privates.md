@@ -1,6 +1,7 @@
 # How to Download (wget) Models from CivitAI & Hugging Face (HF) & upload into HF including privates
 
 ## Full tutorial link > https://www.youtube.com/watch?v=X5WVZ0NMaTg
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/civitai-download-says-unauthorized-fix-it-with-an-api-key-on-runpod/
 
 [![How to Download (wget) Models from CivitAI & Hugging Face (HF) & upload into HF including privates](https://img.youtube.com/vi/X5WVZ0NMaTg/sddefault.jpg)](https://www.youtube.com/watch?v=X5WVZ0NMaTg "How to Download (wget) Models from CivitAI & Hugging Face (HF) & upload into HF including privates")
 

@@ -1,6 +1,7 @@
 # #Yazılım​​ #Mühendisliği​​ - Ders 7: Tasarım ve Uygulama, Tasarım Desenleri, Açık Kaynak Geliştirme
 
 ## Full tutorial link > https://www.youtube.com/watch?v=qJ8kZfOId0o
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/yazlm-muhendisligi-ders-7-tasarm-ve-uygulama-tasarm-desenleri-ack/
 
 [![#Yazılım​​ #Mühendisliği​​ - Ders 7: Tasarım ve Uygulama, Tasarım Desenleri, Açık Kaynak Geliştirme](https://i.ytimg.com/vi/qJ8kZfOId0o/maxresdefault.jpg)](https://www.youtube.com/watch?v=qJ8kZfOId0o "#Yazılım​​ #Mühendisliği​​ - Ders 7: Tasarım ve Uygulama, Tasarım Desenleri, Açık Kaynak Geliştirme")
 

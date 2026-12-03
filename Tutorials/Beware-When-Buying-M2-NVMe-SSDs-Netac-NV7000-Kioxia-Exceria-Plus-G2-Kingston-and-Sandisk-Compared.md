@@ -1,6 +1,7 @@
 # Beware When Buying M2 NVMe SSDs: Netac NV7000, Kioxia Exceria Plus G2, Kingston and Sandisk Compared
 
 ## Full tutorial link > https://www.youtube.com/watch?v=fTgd8lU9EJw
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/beware-when-buying-m2-nvme-ssds-netac-nv7000-kioxia-exceria-plus-g2/
 
 [![Beware When Buying M2 NVMe SSDs: Netac NV7000, Kioxia Exceria Plus G2, Kingston and Sandisk Compared](https://img.youtube.com/vi/fTgd8lU9EJw/sddefault.jpg)](https://www.youtube.com/watch?v=fTgd8lU9EJw "Beware When Buying M2 NVMe SSDs: Netac NV7000, Kioxia Exceria Plus G2, Kingston and Sandisk Compared")
 

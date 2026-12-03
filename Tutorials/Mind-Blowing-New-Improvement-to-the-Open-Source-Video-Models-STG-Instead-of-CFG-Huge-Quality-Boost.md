@@ -1,6 +1,7 @@
 # Mind Blowing New Improvement to the Open Source Video Models STG Instead of CFG - Huge Quality Boost
 
 ## Full tutorial link > https://www.youtube.com/watch?v=hqDA0-waGwI
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/cfg-vs-stg-side-by-side-watch-the-quality-difference-in-8-ai-video/
 
 [![Mind Blowing New Improvement to the Open Source Video Models STG Instead of CFG - Huge Quality Boost](https://img.youtube.com/vi/hqDA0-waGwI/sddefault.jpg)](https://www.youtube.com/watch?v=hqDA0-waGwI "Mind Blowing New Improvement to the Open Source Video Models STG Instead of CFG - Huge Quality Boost")
 

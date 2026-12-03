@@ -1,6 +1,7 @@
 # How To Fix Very Slow Davinci Resolve 19 After Upgrade And Make It Very Fast Again
 
 ## Full tutorial link > https://www.youtube.com/watch?v=-WnHqhb6ys8
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/davinci-resolve-19-slow-after-the-upgrade-one-setting-brings-back-the/
 
 [![How To Fix Very Slow Davinci Resolve 19 After Upgrade And Make It Very Fast Again](https://img.youtube.com/vi/-WnHqhb6ys8/sddefault.jpg)](https://www.youtube.com/watch?v=-WnHqhb6ys8 "How To Fix Very Slow Davinci Resolve 19 After Upgrade And Make It Very Fast Again")
 

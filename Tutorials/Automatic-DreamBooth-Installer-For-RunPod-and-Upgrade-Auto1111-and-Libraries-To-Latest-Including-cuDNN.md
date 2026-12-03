@@ -1,6 +1,7 @@
 # Automatic DreamBooth Installer For RunPod & Upgrade Auto1111 & Libraries To Latest Including cuDNN
 
 ## Full tutorial link > https://www.youtube.com/watch?v=MOVEcvn5h-0
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/automatic-dreambooth-installer-for-runpod-automatic1111-cuda-cudnn/
 
 [![Automatic DreamBooth Installer For RunPod & Upgrade Auto1111 & Libraries To Latest Including cuDNN](https://img.youtube.com/vi/MOVEcvn5h-0/sddefault.jpg)](https://www.youtube.com/watch?v=MOVEcvn5h-0 "Automatic DreamBooth Installer For RunPod & Upgrade Auto1111 & Libraries To Latest Including cuDNN")
 

@@ -1,6 +1,7 @@
 # Qwen Image Edit Full Tutorial: 26 Different Demo Cases, Prompts & Images, Pwns FLUX Kontext Dev
 
 ## Full tutorial link > https://www.youtube.com/watch?v=gLCMhbsICEQ
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/edit-any-photo-just-by-typing-qwen-image-edit-tested-on-26-real-cases/
 
 [![Qwen Image Edit Full Tutorial: 26 Different Demo Cases, Prompts & Images, Pwns FLUX Kontext Dev](https://img.youtube.com/vi/gLCMhbsICEQ/sddefault.jpg)](https://www.youtube.com/watch?v=gLCMhbsICEQ "Qwen Image Edit Full Tutorial: 26 Different Demo Cases, Prompts & Images, Pwns FLUX Kontext Dev")
 

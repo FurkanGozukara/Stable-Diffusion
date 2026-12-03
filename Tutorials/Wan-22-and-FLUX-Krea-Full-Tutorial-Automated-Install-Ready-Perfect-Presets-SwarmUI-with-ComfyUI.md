@@ -1,6 +1,7 @@
 # Wan 2.2 & FLUX Krea Full Tutorial - Automated Install - Ready Perfect Presets - SwarmUI with ComfyUI
 
 ## Full tutorial link > https://www.youtube.com/watch?v=8MvvuX4YPeo
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/run-wan-2-2-ai-video-locally-even-on-a-weaker-pc-one-click-install/
 
 [![Wan 2.2 & FLUX Krea Full Tutorial - Automated Install - Ready Perfect Presets - SwarmUI with ComfyUI](https://img.youtube.com/vi/8MvvuX4YPeo/sddefault.jpg)](https://www.youtube.com/watch?v=8MvvuX4YPeo "Wan 2.2 & FLUX Krea Full Tutorial - Automated Install - Ready Perfect Presets - SwarmUI with ComfyUI")
 

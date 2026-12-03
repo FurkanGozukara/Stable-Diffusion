@@ -1,6 +1,7 @@
 # Google I/O 2024 - New Groundbreaking Features of Gemini AI - By Google CEO Sundar Pichai - 1/11
 
 ## Full tutorial link > https://www.youtube.com/watch?v=UbTz-ScdFiw
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/google-i-o-2024-new-groundbreaking-features-of-gemini-ai-by-google/
 
 [![Google I/O 2024 - New Groundbreaking Features of Gemini AI - By Google CEO Sundar Pichai - 1/11](https://img.youtube.com/vi/UbTz-ScdFiw/sddefault.jpg)](https://www.youtube.com/watch?v=UbTz-ScdFiw "Google I/O 2024 - New Groundbreaking Features of Gemini AI - By Google CEO Sundar Pichai - 1/11")
 

@@ -1,6 +1,7 @@
 # Generative AI Full Course - Lecture 7: FaceDetailer Max Size 512 vs 1024 - Keep the Same Face
 
 ## Full tutorial link > https://www.youtube.com/watch?v=mZ37pzoRrsI
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/generative-ai-full-course-lecture-7-facedetailer-max-size-512-vs-1024/
 
 [![Generative AI Full Course - Lecture 7: FaceDetailer Max Size 512 vs 1024 - Keep the Same Face](https://i.ytimg.com/vi/mZ37pzoRrsI/maxresdefault.jpg)](https://www.youtube.com/watch?v=mZ37pzoRrsI "Generative AI Full Course - Lecture 7: FaceDetailer Max Size 512 vs 1024 - Keep the Same Face")
 

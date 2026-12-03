@@ -1,6 +1,7 @@
 # Forget Photoshop - How To Transform Images With Text Prompts using InstructPix2Pix Model in NMKD GUI
 
 ## Full tutorial link > https://www.youtube.com/watch?v=EPRa8EZl9Os
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/forget-photoshop-how-to-transform-images-with-text-prompts-using/
 
 [![Forget Photoshop - How To Transform Images With Text Prompts using InstructPix2Pix Model in NMKD GUI](https://img.youtube.com/vi/EPRa8EZl9Os/sddefault.jpg)](https://www.youtube.com/watch?v=EPRa8EZl9Os "Forget Photoshop - How To Transform Images With Text Prompts using InstructPix2Pix Model in NMKD GUI")
 

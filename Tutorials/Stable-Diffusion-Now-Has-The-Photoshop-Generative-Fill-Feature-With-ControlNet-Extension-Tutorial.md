@@ -1,6 +1,7 @@
 # Stable Diffusion Now Has The Photoshop Generative Fill Feature With ControlNet Extension - Tutorial
 
 ## Full tutorial link > https://www.youtube.com/watch?v=ot5GkaxHPzk
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/stable-diffusion-now-has-the-photoshop-generative-fill-feature-with/
 
 [![Stable Diffusion Now Has The Photoshop Generative Fill Feature With ControlNet Extension - Tutorial](https://img.youtube.com/vi/ot5GkaxHPzk/sddefault.jpg)](https://www.youtube.com/watch?v=ot5GkaxHPzk "Stable Diffusion Now Has The Photoshop Generative Fill Feature With ControlNet Extension - Tutorial")
 

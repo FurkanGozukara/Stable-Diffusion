@@ -1,6 +1,7 @@
 # #Yazılım​​ #Mühendisliği​​ - Ders 6: Mimari Tasarım, Mimari Desenler, Uygulama Mimarileri
 
 ## Full tutorial link > https://www.youtube.com/watch?v=OYKa4Chk5BI
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/yazlm-muhendisligi-ders-6-mimari-tasarm-mimari-desenler-uygulama/
 
 [![#Yazılım​​ #Mühendisliği​​ - Ders 6: Mimari Tasarım, Mimari Desenler, Uygulama Mimarileri](https://i.ytimg.com/vi/OYKa4Chk5BI/maxresdefault.jpg)](https://www.youtube.com/watch?v=OYKa4Chk5BI "#Yazılım​​ #Mühendisliği​​ - Ders 6: Mimari Tasarım, Mimari Desenler, Uygulama Mimarileri")
 

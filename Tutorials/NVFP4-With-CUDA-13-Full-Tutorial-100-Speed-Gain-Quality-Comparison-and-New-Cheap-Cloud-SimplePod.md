@@ -1,6 +1,7 @@
 # NVFP4 With CUDA 13 Full Tutorial, 100%+ Speed Gain + Quality Comparison & New Cheap Cloud SimplePod
 
 ## Full tutorial link > https://www.youtube.com/watch?v=yOj9PYq3XYM
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/make-ai-images-2x-faster-on-rtx-50-gpus-nvfp4-with-cuda-13-in-comfyui/
 
 [![NVFP4 With CUDA 13 Full Tutorial, 100%+ Speed Gain + Quality Comparison & New Cheap Cloud SimplePod](https://img.youtube.com/vi/yOj9PYq3XYM/sddefault.jpg)](https://www.youtube.com/watch?v=yOj9PYq3XYM "NVFP4 With CUDA 13 Full Tutorial, 100%+ Speed Gain + Quality Comparison & New Cheap Cloud SimplePod")
 

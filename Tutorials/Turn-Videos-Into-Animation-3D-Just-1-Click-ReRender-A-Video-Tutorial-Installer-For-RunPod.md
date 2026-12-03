@@ -1,6 +1,7 @@
 # Turn Videos Into Animation / 3D Just 1 Click - ReRender A Video Tutorial -  Installer For RunPod
 
 ## Full tutorial link > https://www.youtube.com/watch?v=cVf9Qf_pKks
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/turn-your-real-videos-into-anime-or-3d-animation-with-ai-rerender-a/
 
 [![Turn Videos Into Animation / 3D Just 1 Click - ReRender A Video Tutorial -  Installer For RunPod](https://img.youtube.com/vi/cVf9Qf_pKks/sddefault.jpg)](https://www.youtube.com/watch?v=cVf9Qf_pKks "Turn Videos Into Animation / 3D Just 1 Click - ReRender A Video Tutorial -  Installer For RunPod")
 

@@ -1,6 +1,7 @@
 # How To Use Roop DeepFake On RunPod Step By Step Tutorial With Custom Made Auto Installer Script
 
 ## Full tutorial link > https://www.youtube.com/watch?v=jD1ZSd9aFHg
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/how-to-use-roop-deepfake-on-runpod-step-by-step-tutorial-with-custom/
 
 [![How To Use Roop DeepFake On RunPod Step By Step Tutorial With Custom Made Auto Installer Script](https://img.youtube.com/vi/jD1ZSd9aFHg/sddefault.jpg)](https://www.youtube.com/watch?v=jD1ZSd9aFHg "How To Use Roop DeepFake On RunPod Step By Step Tutorial With Custom Made Auto Installer Script")
 

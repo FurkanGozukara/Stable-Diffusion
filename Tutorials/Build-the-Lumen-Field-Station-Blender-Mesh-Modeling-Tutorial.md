@@ -1,6 +1,7 @@
 # Build the Lumen Field Station - Blender Mesh Modeling Tutorial
 
 ## Full tutorial link > https://www.youtube.com/watch?v=Qr9B8rCGDHU
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/build-the-lumen-field-station-blender-mesh-modeling-tutorial/
 
 [![Build the Lumen Field Station - Blender Mesh Modeling Tutorial](https://i.ytimg.com/vi/Qr9B8rCGDHU/maxresdefault.jpg)](https://www.youtube.com/watch?v=Qr9B8rCGDHU "Build the Lumen Field Station - Blender Mesh Modeling Tutorial")
 

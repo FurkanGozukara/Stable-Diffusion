@@ -1,6 +1,7 @@
 # AI Learns How To Play Physically Simulated Tennis At Grandmaster Level By Watching Tennis Matches
 
 ## Full tutorial link > https://www.youtube.com/watch?v=m8W4l-peEBk
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/ai-learned-tennis-from-tv-broadcasts-simulated-players-serve-hit/
 
 [![AI Learns How To Play Physically Simulated Tennis At Grandmaster Level By Watching Tennis Matches](https://img.youtube.com/vi/m8W4l-peEBk/sddefault.jpg)](https://www.youtube.com/watch?v=m8W4l-peEBk "AI Learns How To Play Physically Simulated Tennis At Grandmaster Level By Watching Tennis Matches")
 

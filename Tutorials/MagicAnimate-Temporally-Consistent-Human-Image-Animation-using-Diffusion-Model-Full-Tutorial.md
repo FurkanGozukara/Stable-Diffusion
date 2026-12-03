@@ -1,6 +1,7 @@
 # MagicAnimate: Temporally Consistent Human Image Animation using Diffusion Model - Full Tutorial
 
 ## Full tutorial link > https://www.youtube.com/watch?v=HeXknItbMM8
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/turn-one-photo-into-a-moving-person-magicanimate-1-click-install-face/
 
 [![MagicAnimate: Temporally Consistent Human Image Animation using Diffusion Model - Full Tutorial](https://img.youtube.com/vi/HeXknItbMM8/sddefault.jpg)](https://www.youtube.com/watch?v=HeXknItbMM8 "MagicAnimate: Temporally Consistent Human Image Animation using Diffusion Model - Full Tutorial")
 

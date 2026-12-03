@@ -1,6 +1,7 @@
 # SeedVR2 and FlashVSR+ Studio Level Image and Video Upscaler Pro Released
 
 ## Full tutorial link > https://www.youtube.com/watch?v=bPWsg8DREiM
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/seedvr2-and-flashvsr-studio-level-image-and-video-upscaler-pro/
 
 [![SeedVR2 and FlashVSR+ Studio Level Image and Video Upscaler Pro Released](https://img.youtube.com/vi/bPWsg8DREiM/sddefault.jpg)](https://www.youtube.com/watch?v=bPWsg8DREiM "SeedVR2 and FlashVSR+ Studio Level Image and Video Upscaler Pro Released")
 

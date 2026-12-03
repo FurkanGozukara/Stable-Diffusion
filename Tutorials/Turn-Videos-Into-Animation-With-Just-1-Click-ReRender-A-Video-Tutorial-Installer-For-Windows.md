@@ -1,6 +1,7 @@
 # Turn Videos Into Animation With Just 1 Click - ReRender A Video Tutorial -  Installer For Windows
 
 ## Full tutorial link > https://www.youtube.com/watch?v=a8oeCFyM5gA
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/turn-your-videos-into-anime-on-your-own-pc-1-click-rerender-a-video/
 
 [![Turn Videos Into Animation With Just 1 Click - ReRender A Video Tutorial -  Installer For Windows](https://img.youtube.com/vi/a8oeCFyM5gA/sddefault.jpg)](https://www.youtube.com/watch?v=a8oeCFyM5gA "Turn Videos Into Animation With Just 1 Click - ReRender A Video Tutorial -  Installer For Windows")
 

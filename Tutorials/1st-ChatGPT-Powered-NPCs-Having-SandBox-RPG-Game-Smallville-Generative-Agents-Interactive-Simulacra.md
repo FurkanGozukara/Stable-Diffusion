@@ -1,6 +1,7 @@
 # 1st ChatGPT Powered NPCs Having SandBox RPG Game Smallville: Generative Agents Interactive Simulacra
 
 ## Full tutorial link > https://www.youtube.com/watch?v=aIDSmgsT4p8
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/1st-chatgpt-powered-npcs-having-sandbox-rpg-game-smallville/
 
 [![1st ChatGPT Powered NPCs Having SandBox RPG Game Smallville: Generative Agents Interactive Simulacra](https://img.youtube.com/vi/aIDSmgsT4p8/sddefault.jpg)](https://www.youtube.com/watch?v=aIDSmgsT4p8 "1st ChatGPT Powered NPCs Having SandBox RPG Game Smallville: Generative Agents Interactive Simulacra")
 

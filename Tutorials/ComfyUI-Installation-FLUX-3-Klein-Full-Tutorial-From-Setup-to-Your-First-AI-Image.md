@@ -1,6 +1,7 @@
 # ComfyUI Installation + FLUX 3 Klein Full Tutorial: From Setup to Your First AI Image
 
 ## Full tutorial link > https://www.youtube.com/watch?v=nxsCBTcCVp4
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/comfyui-for-beginners-install-it-then-create-and-edit-ai-images-with/
 
 [![ComfyUI Installation + FLUX 3 Klein Full Tutorial: From Setup to Your First AI Image](https://i.ytimg.com/vi_webp/nxsCBTcCVp4/maxresdefault.webp)](https://www.youtube.com/watch?v=nxsCBTcCVp4 "ComfyUI Installation + FLUX 3 Klein Full Tutorial: From Setup to Your First AI Image")
 

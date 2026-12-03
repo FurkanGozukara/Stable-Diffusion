@@ -1,6 +1,7 @@
 # MPT-7B 64K+ Context Size / Tokens Trained Open Source LLM and ChatGPT / GPT4 with Code Interpreter
 
 ## Full tutorial link > https://www.youtube.com/watch?v=v6TBtyO5Sxg
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/ai-read-the-entire-great-gatsby-and-wrote-its-epilogue-hear-it-read/
 
 [![MPT-7B 64K+ Context Size / Tokens Trained Open Source LLM and ChatGPT / GPT4 with Code Interpreter](https://img.youtube.com/vi/v6TBtyO5Sxg/sddefault.jpg)](https://www.youtube.com/watch?v=v6TBtyO5Sxg "MPT-7B 64K+ Context Size / Tokens Trained Open Source LLM and ChatGPT / GPT4 with Code Interpreter")
 

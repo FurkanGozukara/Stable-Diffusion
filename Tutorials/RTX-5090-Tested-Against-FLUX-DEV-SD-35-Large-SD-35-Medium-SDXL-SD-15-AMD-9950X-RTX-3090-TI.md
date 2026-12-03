@@ -1,6 +1,7 @@
 # RTX 5090 Tested Against FLUX DEV, SD 3.5 Large, SD 3.5 Medium, SDXL, SD 1.5, AMD 9950X + RTX 3090 TI
 
 ## Full tutorial link > https://www.youtube.com/watch?v=jHlGzaDLkto
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/how-much-faster-is-the-rtx-5090-for-ai-images-flux-sdxl-and-sd-3-5/
 
 [![RTX 5090 Tested Against FLUX DEV, SD 3.5 Large, SD 3.5 Medium, SDXL, SD 1.5, AMD 9950X + RTX 3090 TI](https://img.youtube.com/vi/jHlGzaDLkto/sddefault.jpg)](https://www.youtube.com/watch?v=jHlGzaDLkto "RTX 5090 Tested Against FLUX DEV, SD 3.5 Large, SD 3.5 Medium, SDXL, SD 1.5, AMD 9950X + RTX 3090 TI")
 

@@ -1,6 +1,7 @@
 # Ideogram 4 is HERE: The Ultimate JSON Prompting Masterclass!
 
 ## Full tutorial link > https://www.youtube.com/watch?v=TW3MRdd0MV4
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/run-ideogram-4-on-your-own-pc-recreate-any-image-with-perfect-json/
 
 [![Ideogram 4 is HERE: The Ultimate JSON Prompting Masterclass!](https://i.ytimg.com/vi/TW3MRdd0MV4/maxresdefault.jpg)](https://www.youtube.com/watch?v=TW3MRdd0MV4 "Ideogram 4 is HERE: The Ultimate JSON Prompting Masterclass!")
 

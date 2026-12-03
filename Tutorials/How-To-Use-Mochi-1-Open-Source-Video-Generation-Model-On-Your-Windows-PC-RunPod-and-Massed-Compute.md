@@ -1,6 +1,7 @@
 # How To Use Mochi 1 Open Source Video Generation Model On Your Windows PC, RunPod and Massed Compute
 
 ## Full tutorial link > https://www.youtube.com/watch?v=iqBV7bCbDJY
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/ai-text-to-video-on-your-own-12-gb-gpu-mochi-1-preview-running/
 
 [![How To Use Mochi 1 Open Source Video Generation Model On Your Windows PC, RunPod and Massed Compute](https://img.youtube.com/vi/iqBV7bCbDJY/sddefault.jpg)](https://www.youtube.com/watch?v=iqBV7bCbDJY "How To Use Mochi 1 Open Source Video Generation Model On Your Windows PC, RunPod and Massed Compute")
 

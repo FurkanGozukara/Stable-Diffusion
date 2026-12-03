@@ -1,6 +1,7 @@
 # Train FLUX on Your Own Photos With Just a 6 GB GPU: Full Fine-Tuning Course (Kohya, 2024)
 
 ## Full tutorial link > https://www.youtube.com/watch?v=FvpWy1x5etM
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/train-flux-on-your-own-photos-with-just-a-6-gb-gpu-full-fine-tuning/
 
 [![Train FLUX on Your Own Photos With Just a 6 GB GPU: Full Fine-Tuning Course (Kohya, 2024)](https://i.ytimg.com/vi_webp/FvpWy1x5etM/maxresdefault.webp)](https://www.youtube.com/watch?v=FvpWy1x5etM "Train FLUX on Your Own Photos With Just a 6 GB GPU: Full Fine-Tuning Course (Kohya, 2024)")
 

@@ -1,6 +1,7 @@
 # Install ComfyUI the Easy Way: FLUX 3 Klein Ready on Windows in a Few Double-Clicks
 
 ## Full tutorial link > https://www.youtube.com/watch?v=RrQdt9pao_U
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/install-comfyui-the-easy-way-flux-3-klein-ready-on-windows-in-a-few/
 
 [![Install ComfyUI the Easy Way: FLUX 3 Klein Ready on Windows in a Few Double-Clicks](https://i.ytimg.com/vi/RrQdt9pao_U/maxresdefault.jpg)](https://www.youtube.com/watch?v=RrQdt9pao_U "Install ComfyUI the Easy Way: FLUX 3 Klein Ready on Windows in a Few Double-Clicks")
 

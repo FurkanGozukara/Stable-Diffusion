@@ -1,6 +1,7 @@
 # Qwen Image Edit 2511 (Free & Open Source) Crushes Qwen Image Edit 2509 & Challenges Nano Banana Pro
 
 ## Full tutorial link > https://www.youtube.com/watch?v=YfuQuOk2sB0
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/pro-level-photo-edits-on-a-6gb-gpu-qwen-image-edit-2511-vs-2509-in-12/
 
 [![Qwen Image Edit 2511 (Free & Open Source) Crushes Qwen Image Edit 2509 & Challenges Nano Banana Pro](https://img.youtube.com/vi/YfuQuOk2sB0/sddefault.jpg)](https://www.youtube.com/watch?v=YfuQuOk2sB0 "Qwen Image Edit 2511 (Free & Open Source) Crushes Qwen Image Edit 2509 & Challenges Nano Banana Pro")
 

@@ -1,6 +1,7 @@
 # #Yazılım​​ #Mühendisliği​​ - Ders 9: Yazılımın Gelişimi, Gelişim Süreçleri, Yazılım Bakımı
 
 ## Full tutorial link > https://www.youtube.com/watch?v=KarleWmw8WQ
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/yazlm-muhendisligi-ders-9-yazlmn-gelisimi-gelisim-surecleri-yazlm-bakm/
 
 [![#Yazılım​​ #Mühendisliği​​ - Ders 9: Yazılımın Gelişimi, Gelişim Süreçleri, Yazılım Bakımı](https://i.ytimg.com/vi_webp/KarleWmw8WQ/maxresdefault.webp)](https://www.youtube.com/watch?v=KarleWmw8WQ "#Yazılım​​ #Mühendisliği​​ - Ders 9: Yazılımın Gelişimi, Gelişim Süreçleri, Yazılım Bakımı")
 

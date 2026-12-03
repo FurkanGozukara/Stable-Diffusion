@@ -1,6 +1,7 @@
 # How To Do Stable Diffusion XL (SDXL) DreamBooth Training (Full Fine Tuning) On Windows and RunPod
 
 ## Full tutorial link > https://www.youtube.com/watch?v=EEV8RPohsbw
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/train-sdxl-on-yourself-dreambooth-full-fine-tuning-with-kohya-on/
 
 [![How To Do Stable Diffusion XL (SDXL) DreamBooth Training (Full Fine Tuning) On Windows and RunPod](https://img.youtube.com/vi/EEV8RPohsbw/sddefault.jpg)](https://www.youtube.com/watch?v=EEV8RPohsbw "How To Do Stable Diffusion XL (SDXL) DreamBooth Training (Full Fine Tuning) On Windows and RunPod")
 

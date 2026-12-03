@@ -1,6 +1,7 @@
 # C# Programming (Intermediate) - Lecture 12: Operators, Dictionaries, Lists, Try Catch Finally, Range
 
 ## Full tutorial link > https://www.youtube.com/watch?v=VyhyxOp4KOM
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/c-programming-intermediate-lecture-12-operators-dictionaries-lists/
 
 [![C# Programming (Intermediate) - Lecture 12: Operators, Dictionaries, Lists, Try Catch Finally, Range](https://img.youtube.com/vi/VyhyxOp4KOM/sddefault.jpg)](https://www.youtube.com/watch?v=VyhyxOp4KOM "C# Programming (Intermediate) - Lecture 12: Operators, Dictionaries, Lists, Try Catch Finally, Range")
 

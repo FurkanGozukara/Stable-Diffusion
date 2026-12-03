@@ -1,6 +1,7 @@
 # How Good is RTX 3060 for ML AI Deep Learning Tasks and Comparison With GTX 1050 Ti and i7 10700F CPU
 
 ## Full tutorial link > https://www.youtube.com/watch?v=q8Q8CCDdSKo
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/how-good-is-rtx-3060-for-ml-ai-deep-learning-tasks-and-comparison/
 
 [![How Good is RTX 3060 for ML AI Deep Learning Tasks and Comparison With GTX 1050 Ti and i7 10700F CPU](https://img.youtube.com/vi/q8Q8CCDdSKo/sddefault.jpg)](https://www.youtube.com/watch?v=q8Q8CCDdSKo "How Good is RTX 3060 for ML AI Deep Learning Tasks and Comparison With GTX 1050 Ti and i7 10700F CPU")
 

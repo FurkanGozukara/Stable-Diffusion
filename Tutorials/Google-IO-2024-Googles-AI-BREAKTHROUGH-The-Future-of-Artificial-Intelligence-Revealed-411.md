@@ -1,6 +1,7 @@
 # Google I/O 2024 - Google's AI BREAKTHROUGH: The Future of Artificial Intelligence Revealed - 4/11
 
 ## Full tutorial link > https://www.youtube.com/watch?v=aMTjpx3mg-4
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/project-astra-revealed-google-deepmind-s-ai-assistant-that-sees-and/
 
 [![Google I/O 2024 - Google's AI BREAKTHROUGH: The Future of Artificial Intelligence Revealed - 4/11](https://img.youtube.com/vi/aMTjpx3mg-4/sddefault.jpg)](https://www.youtube.com/watch?v=aMTjpx3mg-4 "Google I/O 2024 - Google's AI BREAKTHROUGH: The Future of Artificial Intelligence Revealed - 4/11")
 

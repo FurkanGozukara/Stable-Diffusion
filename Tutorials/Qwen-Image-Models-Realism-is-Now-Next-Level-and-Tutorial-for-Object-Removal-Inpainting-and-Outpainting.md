@@ -1,6 +1,7 @@
 # Qwen Image Models Realism is Now Next Level & Tutorial for Object Removal, Inpainting & Outpainting
 
 ## Full tutorial link > https://www.youtube.com/watch?v=XWzZ2wnzNuQ
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/ai-images-look-fake-this-realism-lora-makes-qwen-image-look-like-real/
 
 [![Qwen Image Models Realism is Now Next Level & Tutorial for Object Removal, Inpainting & Outpainting](https://img.youtube.com/vi/XWzZ2wnzNuQ/sddefault.jpg)](https://www.youtube.com/watch?v=XWzZ2wnzNuQ "Qwen Image Models Realism is Now Next Level & Tutorial for Object Removal, Inpainting & Outpainting")
 

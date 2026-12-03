@@ -1,6 +1,7 @@
 # Qwen Image Dominates Text-to-Image: 700+ Tests Reveal Why It's Better Than FLUX - Presets Published
 
 ## Full tutorial link > https://www.youtube.com/watch?v=R6h02YY6gUs
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/qwen-image-vs-flux-which-ai-image-model-wins-i-ran-700-generations/
 
 [![Qwen Image Dominates Text-to-Image: 700+ Tests Reveal Why It's Better Than FLUX - Presets Published](https://img.youtube.com/vi/R6h02YY6gUs/sddefault.jpg)](https://www.youtube.com/watch?v=R6h02YY6gUs "Qwen Image Dominates Text-to-Image: 700+ Tests Reveal Why It's Better Than FLUX - Presets Published")
 

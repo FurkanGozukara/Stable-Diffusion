@@ -1,6 +1,7 @@
 # Groundbreaking: Tesla Optimus Robot Shocks People with No More Chores, Bosses with Fewer Workers!
 
 ## Full tutorial link > https://www.youtube.com/watch?v=keFI1fknzqI
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/elon-musk-on-the-tesla-optimus-robot-s-price-probably-20-000-to-30/
 
 [![Groundbreaking: Tesla Optimus Robot Shocks People with No More Chores, Bosses with Fewer Workers!](https://img.youtube.com/vi/keFI1fknzqI/sddefault.jpg)](https://www.youtube.com/watch?v=keFI1fknzqI "Groundbreaking: Tesla Optimus Robot Shocks People with No More Chores, Bosses with Fewer Workers!")
 

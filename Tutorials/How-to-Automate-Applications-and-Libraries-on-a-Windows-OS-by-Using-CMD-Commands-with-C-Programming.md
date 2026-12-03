@@ -1,6 +1,7 @@
 # How to Automate Applications and Libraries on a Windows OS by Using CMD Commands with C# Programming
 
 ## Full tutorial link > https://www.youtube.com/watch?v=dP53wzLwqMA
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/run-several-cmd-processes-at-once-from-c-parallel-foreach-and-a/
 
 [![How to Automate Applications and Libraries on a Windows OS by Using CMD Commands with C# Programming](https://img.youtube.com/vi/dP53wzLwqMA/sddefault.jpg)](https://www.youtube.com/watch?v=dP53wzLwqMA "How to Automate Applications and Libraries on a Windows OS by Using CMD Commands with C# Programming")
 

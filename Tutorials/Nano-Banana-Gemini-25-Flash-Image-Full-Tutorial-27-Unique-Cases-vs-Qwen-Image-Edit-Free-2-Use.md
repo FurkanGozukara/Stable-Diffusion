@@ -1,6 +1,7 @@
 # Nano Banana (Gemini 2.5 Flash Image) Full Tutorial - 27 Unique Cases vs Qwen Image Edit - Free 2 Use
 
 ## Full tutorial link > https://www.youtube.com/watch?v=qPUreQxB8zQ
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/nano-banana-vs-qwen-image-edit-27-real-editing-tests-side-by-side-who/
 
 [![Nano Banana (Gemini 2.5 Flash Image) Full Tutorial - 27 Unique Cases vs Qwen Image Edit - Free 2 Use](https://img.youtube.com/vi/qPUreQxB8zQ/sddefault.jpg)](https://www.youtube.com/watch?v=qPUreQxB8zQ "Nano Banana (Gemini 2.5 Flash Image) Full Tutorial - 27 Unique Cases vs Qwen Image Edit - Free 2 Use")
 

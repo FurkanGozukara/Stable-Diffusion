@@ -1,6 +1,7 @@
 # NVIDIA SANA 4K: Mind-Blowing 16MP Text-to-Image AI Model Runs on 8GB GPUs | Game-Changing Tech
 
 ## Full tutorial link > https://www.youtube.com/watch?v=GjENQfHF4W8
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/16-mp-ai-images-on-an-8-gb-gpu-nvidia-sana-4k-running-locally-january/
 
 [![NVIDIA SANA 4K: Mind-Blowing 16MP Text-to-Image AI Model Runs on 8GB GPUs | Game-Changing Tech](https://img.youtube.com/vi/GjENQfHF4W8/sddefault.jpg)](https://www.youtube.com/watch?v=GjENQfHF4W8 "NVIDIA SANA 4K: Mind-Blowing 16MP Text-to-Image AI Model Runs on 8GB GPUs | Game-Changing Tech")
 

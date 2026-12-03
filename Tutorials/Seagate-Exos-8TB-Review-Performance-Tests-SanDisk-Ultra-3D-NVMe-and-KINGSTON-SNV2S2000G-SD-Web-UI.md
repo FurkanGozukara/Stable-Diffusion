@@ -1,6 +1,7 @@
 # Seagate Exos 8TB Review - Performance Tests SanDisk Ultra 3D NVMe & KINGSTON SNV2S2000G - SD Web UI
 
 ## Full tutorial link > https://www.youtube.com/watch?v=xc9-4lYfhzk
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/seagate-exos-8tb-review-performance-tests-sandisk-ultra-3d-nvme/
 
 [![Seagate Exos 8TB Review - Performance Tests SanDisk Ultra 3D NVMe & KINGSTON SNV2S2000G - SD Web UI](https://img.youtube.com/vi/xc9-4lYfhzk/sddefault.jpg)](https://www.youtube.com/watch?v=xc9-4lYfhzk "Seagate Exos 8TB Review - Performance Tests SanDisk Ultra 3D NVMe & KINGSTON SNV2S2000G - SD Web UI")
 

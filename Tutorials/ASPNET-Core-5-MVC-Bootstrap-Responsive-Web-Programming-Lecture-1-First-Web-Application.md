@@ -1,6 +1,7 @@
 # ASP.NET Core 5 - MVC - Bootstrap - Responsive Web Programming - Lecture 1: First Web Application
 
 ## Full tutorial link > https://www.youtube.com/watch?v=77iDUQd4x90
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/asp-net-core-5-mvc-bootstrap-responsive-web-programming-lecture-1/
 
 [![ASP.NET Core 5 - MVC - Bootstrap - Responsive Web Programming - Lecture 1: First Web Application](https://i.ytimg.com/vi/77iDUQd4x90/maxresdefault.jpg)](https://www.youtube.com/watch?v=77iDUQd4x90 "ASP.NET Core 5 - MVC - Bootstrap - Responsive Web Programming - Lecture 1: First Web Application")
 

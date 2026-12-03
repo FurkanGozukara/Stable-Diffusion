@@ -1,6 +1,7 @@
 # Claude Fable 5.2 Is Here: 1,000 AI Agents Formalized Fermat's Last Theorem in 30 Hours
 
 ## Full tutorial link > https://www.youtube.com/watch?v=spIpvGuXjCQ
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/claude-fable-5-2-is-here-1-000-ai-agents-formalized-fermat-s-last/
 
 [![Claude Fable 5.2 Is Here: 1,000 AI Agents Formalized Fermat's Last Theorem in 30 Hours](https://i.ytimg.com/vi_webp/spIpvGuXjCQ/maxresdefault.webp)](https://www.youtube.com/watch?v=spIpvGuXjCQ "Claude Fable 5.2 Is Here: 1,000 AI Agents Formalized Fermat's Last Theorem in 30 Hours")
 

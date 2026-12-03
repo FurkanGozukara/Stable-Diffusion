@@ -1,6 +1,7 @@
 # Midjourney Level NEW Open Source Kandinsky 2.1 Beats Stable Diffusion - Installation And Usage Guide
 
 ## Full tutorial link > https://www.youtube.com/watch?v=dYt9xJ7dnpU
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/midjourney-level-new-open-source-kandinsky-2-1-beats-stable-diffusion/
 
 [![Midjourney Level NEW Open Source Kandinsky 2.1 Beats Stable Diffusion - Installation And Usage Guide](https://img.youtube.com/vi/dYt9xJ7dnpU/sddefault.jpg)](https://www.youtube.com/watch?v=dYt9xJ7dnpU "Midjourney Level NEW Open Source Kandinsky 2.1 Beats Stable Diffusion - Installation And Usage Guide")
 

@@ -1,6 +1,7 @@
 # How to use Stable Diffusion X-Large (SDXL) with Automatic1111 Web UI on RunPod - Easy Tutorial
 
 ## Full tutorial link > https://www.youtube.com/watch?v=mDW4zqh8R40
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/run-sdxl-without-your-own-gpu-automatic1111-on-a-29-cent-per-hour/
 
 [![How to use Stable Diffusion X-Large (SDXL) with Automatic1111 Web UI on RunPod - Easy Tutorial](https://img.youtube.com/vi/mDW4zqh8R40/sddefault.jpg)](https://www.youtube.com/watch?v=mDW4zqh8R40 "How to use Stable Diffusion X-Large (SDXL) with Automatic1111 Web UI on RunPod - Easy Tutorial")
 

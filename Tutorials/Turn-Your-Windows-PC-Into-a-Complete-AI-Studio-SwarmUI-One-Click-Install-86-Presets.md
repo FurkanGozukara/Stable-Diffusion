@@ -1,6 +1,7 @@
 # Turn Your Windows PC Into a Complete AI Studio: SwarmUI One-Click Install + 86 Presets
 
 ## Full tutorial link > https://www.youtube.com/watch?v=tHJ60rqW5Es
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/turn-your-windows-pc-into-a-complete-ai-studio-swarmui-one-click/
 
 [![Turn Your Windows PC Into a Complete AI Studio: SwarmUI One-Click Install + 86 Presets](https://i.ytimg.com/vi/tHJ60rqW5Es/maxresdefault.jpg)](https://www.youtube.com/watch?v=tHJ60rqW5Es "Turn Your Windows PC Into a Complete AI Studio: SwarmUI One-Click Install + 86 Presets")
 

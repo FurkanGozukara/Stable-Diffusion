@@ -1,6 +1,7 @@
 # FLUX LoRA Training Simplified: From Zero to Hero with Kohya SS GUI (8GB GPU, Windows) Tutorial Guide
 
 ## Full tutorial link > https://www.youtube.com/watch?v=nySGu12Y05k
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/train-flux-on-your-own-photos-with-just-8gb-vram-kohya-gui-lora/
 
 [![FLUX LoRA Training Simplified: From Zero to Hero with Kohya SS GUI (8GB GPU, Windows) Tutorial Guide](https://img.youtube.com/vi/nySGu12Y05k/sddefault.jpg)](https://www.youtube.com/watch?v=nySGu12Y05k "FLUX LoRA Training Simplified: From Zero to Hero with Kohya SS GUI (8GB GPU, Windows) Tutorial Guide")
 

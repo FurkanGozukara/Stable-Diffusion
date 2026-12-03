@@ -1,6 +1,7 @@
 # How To Do Stable Diffusion XL (SDXL) DreamBooth Training For Free - Utilizing Kaggle - Easy Tutorial
 
 ## Full tutorial link > https://www.youtube.com/watch?v=16-b1AjvyBE
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/no-strong-gpu-train-sdxl-dreambooth-for-free-on-kaggle-30-gpu-hours-a/
 
 [![How To Do Stable Diffusion XL (SDXL) DreamBooth Training For Free - Utilizing Kaggle - Easy Tutorial](https://img.youtube.com/vi/16-b1AjvyBE/sddefault.jpg)](https://www.youtube.com/watch?v=16-b1AjvyBE "How To Do Stable Diffusion XL (SDXL) DreamBooth Training For Free - Utilizing Kaggle - Easy Tutorial")
 

@@ -1,6 +1,7 @@
 # What Photoshop Can't Do, DragGAN Can! See How!
 
 ## Full tutorial link > https://www.youtube.com/watch?v=55Smbt38KgM
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/what-photoshop-can-t-do-draggan-can-see-how/
 
 [![What Photoshop Can't Do, DragGAN Can! See How!](https://img.youtube.com/vi/55Smbt38KgM/sddefault.jpg)](https://www.youtube.com/watch?v=55Smbt38KgM "What Photoshop Can't Do, DragGAN Can! See How!")
 

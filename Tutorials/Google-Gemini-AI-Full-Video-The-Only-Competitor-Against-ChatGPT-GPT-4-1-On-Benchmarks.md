@@ -1,6 +1,7 @@
 # Google Gemini AI 🤯 Full Video - The Only Competitor Against ChatGPT / GPT-4 - #1 On Benchmarks
 
 ## Full tutorial link > https://www.youtube.com/watch?v=D1s7ndtDXSk
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/google-gemini-launch-december-2023-all-16-official-gemini-videos-in/
 
 [![Google Gemini AI 🤯 Full Video - The Only Competitor Against ChatGPT / GPT-4 - #1 On Benchmarks](https://img.youtube.com/vi/D1s7ndtDXSk/sddefault.jpg)](https://www.youtube.com/watch?v=D1s7ndtDXSk "Google Gemini AI 🤯 Full Video - The Only Competitor Against ChatGPT / GPT-4 - #1 On Benchmarks")
 

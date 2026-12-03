@@ -1,6 +1,7 @@
 # Generative AI Full Course - Lecture 1: From a Fresh Windows PC to Your First AI Image
 
 ## Full tutorial link > https://www.youtube.com/watch?v=KgUhPAOjagI
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/generative-ai-full-course-lecture-1-from-a-fresh-windows-pc-to-your/
 
 [![Generative AI Full Course - Lecture 1: From a Fresh Windows PC to Your First AI Image](https://i.ytimg.com/vi/KgUhPAOjagI/maxresdefault.jpg)](https://www.youtube.com/watch?v=KgUhPAOjagI "Generative AI Full Course - Lecture 1: From a Fresh Windows PC to Your First AI Image")
 

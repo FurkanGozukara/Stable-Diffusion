@@ -1,6 +1,7 @@
 # How to Install Python, CUDA, cuDNN, C++ Build Tools, FFMPEG & Git Tutorial for AI Applications
 
 ## Full tutorial link > https://www.youtube.com/watch?v=DrhUHnYfwC0
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/set-up-windows-11-for-ai-apps-python-cuda-cudnn-c-build-tools-ffmpeg/
 
 [![How to Install Python, CUDA, cuDNN, C++ Build Tools, FFMPEG & Git Tutorial for AI Applications](https://img.youtube.com/vi/DrhUHnYfwC0/sddefault.jpg)](https://www.youtube.com/watch?v=DrhUHnYfwC0 "How to Install Python, CUDA, cuDNN, C++ Build Tools, FFMPEG & Git Tutorial for AI Applications")
 

@@ -1,6 +1,7 @@
 # How to Install Kohya FLUX on Massed Compute short Tutorial
 
 ## Full tutorial link > https://www.youtube.com/watch?v=Ym9rdfy2VZ0
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/no-big-gpu-train-your-own-flux-lora-on-a-cloud-gpu-kohya-setup-on/
 
 [![How to Install Kohya FLUX on Massed Compute short Tutorial](https://img.youtube.com/vi/Ym9rdfy2VZ0/sddefault.jpg)](https://www.youtube.com/watch?v=Ym9rdfy2VZ0 "How to Install Kohya FLUX on Massed Compute short Tutorial")
 

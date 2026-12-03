@@ -1,6 +1,7 @@
 # Stable Cascade Full Tutorial for Cloud - Predecessor of SD3 - Massed Compute, RunPod & Kaggle
 
 ## Full tutorial link > https://www.youtube.com/watch?v=PKDeMdEObNo
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/no-gpu-run-stable-cascade-2024-in-the-cloud-free-kaggle-account/
 
 [![Stable Cascade Full Tutorial for Cloud - Predecessor of SD3 - Massed Compute, RunPod & Kaggle](https://img.youtube.com/vi/PKDeMdEObNo/sddefault.jpg)](https://www.youtube.com/watch?v=PKDeMdEObNo "Stable Cascade Full Tutorial for Cloud - Predecessor of SD3 - Massed Compute, RunPod & Kaggle")
 

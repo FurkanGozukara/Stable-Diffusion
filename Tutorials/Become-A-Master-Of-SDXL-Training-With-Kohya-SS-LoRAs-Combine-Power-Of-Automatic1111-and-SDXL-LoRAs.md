@@ -1,6 +1,7 @@
 # Become A Master Of SDXL Training With Kohya SS LoRAs - Combine Power Of Automatic1111 & SDXL LoRAs
 
 ## Full tutorial link > https://www.youtube.com/watch?v=sBFGitIvD2A
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/train-sdxl-on-your-own-face-with-a-12gb-gpu-kohya-lora-masterclass/
 
 [![Become A Master Of SDXL Training With Kohya SS LoRAs - Combine Power Of Automatic1111 & SDXL LoRAs](https://img.youtube.com/vi/sBFGitIvD2A/sddefault.jpg)](https://www.youtube.com/watch?v=sBFGitIvD2A "Become A Master Of SDXL Training With Kohya SS LoRAs - Combine Power Of Automatic1111 & SDXL LoRAs")
 

@@ -1,6 +1,7 @@
 # Google I/O 2024 - Insane AI Update Introducing 1.5 Pro, 1.5 Flash & Gemini Nano - Revolution - 10/11
 
 ## Full tutorial link > https://www.youtube.com/watch?v=Q_JaA4lZHW8
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/gemini-1-5-flash-launch-a-1m-token-context-and-gemma-2-27b-google-i-o/
 
 [![Google I/O 2024 - Insane AI Update Introducing 1.5 Pro, 1.5 Flash & Gemini Nano - Revolution - 10/11](https://img.youtube.com/vi/Q_JaA4lZHW8/sddefault.jpg)](https://www.youtube.com/watch?v=Q_JaA4lZHW8 "Google I/O 2024 - Insane AI Update Introducing 1.5 Pro, 1.5 Flash & Gemini Nano - Revolution - 10/11")
 

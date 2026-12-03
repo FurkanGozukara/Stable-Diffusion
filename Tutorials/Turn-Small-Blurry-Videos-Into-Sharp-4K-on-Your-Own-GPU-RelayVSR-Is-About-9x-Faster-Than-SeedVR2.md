@@ -1,6 +1,7 @@
 # Turn Small, Blurry Videos Into Sharp 4K on Your Own GPU: RelayVSR Is About 9x Faster Than SeedVR2
 
 ## Full tutorial link > https://www.youtube.com/watch?v=B9vpgY5p-3o
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/turn-small-blurry-videos-into-sharp-4k-on-your-own-gpu-relayvsr-is/
 
 [![Turn Small, Blurry Videos Into Sharp 4K on Your Own GPU: RelayVSR Is About 9x Faster Than SeedVR2](https://i.ytimg.com/vi_webp/B9vpgY5p-3o/maxresdefault.webp)](https://www.youtube.com/watch?v=B9vpgY5p-3o "Turn Small, Blurry Videos Into Sharp 4K on Your Own GPU: RelayVSR Is About 9x Faster Than SeedVR2")
 

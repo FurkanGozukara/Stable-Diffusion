@@ -1,6 +1,7 @@
 # Google I/O 2023: AlphaFold, Fake Image Check & Universal Translator With Dubbing And Lip Synching
 
 ## Full tutorial link > https://www.youtube.com/watch?v=rrBS9rcIcWk
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/ai-video-dubbing-that-matches-lip-movements-google-s-universal/
 
 [![Google I/O 2023: AlphaFold, Fake Image Check & Universal Translator With Dubbing And Lip Synching](https://img.youtube.com/vi/rrBS9rcIcWk/sddefault.jpg)](https://www.youtube.com/watch?v=rrBS9rcIcWk "Google I/O 2023: AlphaFold, Fake Image Check & Universal Translator With Dubbing And Lip Synching")
 

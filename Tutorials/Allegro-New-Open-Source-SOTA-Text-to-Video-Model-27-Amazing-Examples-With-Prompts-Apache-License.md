@@ -1,6 +1,7 @@
 # Allegro: New Open Source SOTA Text to Video Model - 27 Amazing Examples With Prompts, Apache License
 
 ## Full tutorial link > https://www.youtube.com/watch?v=0tsLqNXQ5Mk
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/27-ai-videos-made-only-from-text-prompts-allegro-the-open-source/
 
 [![Allegro: New Open Source SOTA Text to Video Model - 27 Amazing Examples With Prompts, Apache License](https://img.youtube.com/vi/0tsLqNXQ5Mk/sddefault.jpg)](https://www.youtube.com/watch?v=0tsLqNXQ5Mk "Allegro: New Open Source SOTA Text to Video Model - 27 Amazing Examples With Prompts, Apache License")
 

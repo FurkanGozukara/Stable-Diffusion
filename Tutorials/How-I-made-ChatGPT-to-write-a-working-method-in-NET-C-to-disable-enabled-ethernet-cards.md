@@ -1,6 +1,7 @@
 # How I made ChatGPT to write a working method in .NET C# to disable enabled ethernet cards
 
 ## Full tutorial link > https://www.youtube.com/watch?v=Bq9KUc4NnwE
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/chatgpt-s-c-code-didn-t-work-so-i-told-it-the-errors-until-it-fixed/
 
 [![How I made ChatGPT to write a working method in .NET C# to disable enabled ethernet cards](https://img.youtube.com/vi/Bq9KUc4NnwE/sddefault.jpg)](https://www.youtube.com/watch?v=Bq9KUc4NnwE "How I made ChatGPT to write a working method in .NET C# to disable enabled ethernet cards")
 

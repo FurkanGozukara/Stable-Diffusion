@@ -1,6 +1,7 @@
 # MacWorld EXPO 1997 The return of Steve Jobs - 4x Upscaled Footage with SECourses Upscaler Pro
 
 ## Full tutorial link > https://www.youtube.com/watch?v=KGbDc-q8NnI
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/steve-jobs-at-macworld-1997-upscaled-4x-with-ai-the-full-keynote/
 
 [![MacWorld EXPO 1997 The return of Steve Jobs - 4x Upscaled Footage with SECourses Upscaler Pro](https://i.ytimg.com/vi/KGbDc-q8NnI/maxresdefault.jpg)](https://www.youtube.com/watch?v=KGbDc-q8NnI "MacWorld EXPO 1997 The return of Steve Jobs - 4x Upscaled Footage with SECourses Upscaler Pro")
 

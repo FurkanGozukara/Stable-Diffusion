@@ -1,6 +1,7 @@
 # SORA Video To Video Is Literally Mind Blowing - 12 HD Demos - Changes Industry Forever For Real
 
 ## Full tutorial link > https://www.youtube.com/watch?v=a2yGs8bEeQg
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/type-one-line-change-the-whole-scene-all-12-openai-sora-video-to/
 
 [![SORA Video To Video Is Literally Mind Blowing - 12 HD Demos - Changes Industry Forever For Real](https://img.youtube.com/vi/a2yGs8bEeQg/sddefault.jpg)](https://www.youtube.com/watch?v=a2yGs8bEeQg "SORA Video To Video Is Literally Mind Blowing - 12 HD Demos - Changes Industry Forever For Real")
 

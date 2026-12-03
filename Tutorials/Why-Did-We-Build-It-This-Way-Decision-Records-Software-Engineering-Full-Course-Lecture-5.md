@@ -1,6 +1,7 @@
 # Why Did We Build It This Way? Decision Records | Software Engineering Full Course, Lecture 5
 
 ## Full tutorial link > https://www.youtube.com/watch?v=V26mbmrSUCk
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/why-did-we-build-it-this-way-decision-records-software-engineering/
 
 [![Why Did We Build It This Way? Decision Records | Software Engineering Full Course, Lecture 5](https://i.ytimg.com/vi_webp/V26mbmrSUCk/maxresdefault.webp)](https://www.youtube.com/watch?v=V26mbmrSUCk "Why Did We Build It This Way? Decision Records | Software Engineering Full Course, Lecture 5")
 

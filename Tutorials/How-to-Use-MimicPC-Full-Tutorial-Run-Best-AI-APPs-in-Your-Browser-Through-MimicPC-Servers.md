@@ -1,6 +1,7 @@
 # How to Use MimicPC Full Tutorial - Run Best AI APPs in Your Browser Through MimicPC Servers
 
 ## Full tutorial link > https://www.youtube.com/watch?v=URnOHbmuKWs
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/no-powerful-gpu-run-comfyui-automatic1111-and-liveportrait-in-your/
 
 [![How to Use MimicPC Full Tutorial - Run Best AI APPs in Your Browser Through MimicPC Servers](https://img.youtube.com/vi/URnOHbmuKWs/sddefault.jpg)](https://www.youtube.com/watch?v=URnOHbmuKWs "How to Use MimicPC Full Tutorial - Run Best AI APPs in Your Browser Through MimicPC Servers")
 

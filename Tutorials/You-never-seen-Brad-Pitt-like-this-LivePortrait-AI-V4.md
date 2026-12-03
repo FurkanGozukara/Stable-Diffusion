@@ -1,6 +1,7 @@
 # You never seen Brad Pitt like this - LivePortrait AI V4
 
 ## Full tutorial link > https://www.youtube.com/watch?v=Aj4Y42DmKZE
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/ai-re-animates-a-movie-scene-to-a-song-liveportrait-v4-video-to-video/
 
 [![You never seen Brad Pitt like this - LivePortrait AI V4](https://img.youtube.com/vi/Aj4Y42DmKZE/sddefault.jpg)](https://www.youtube.com/watch?v=Aj4Y42DmKZE "You never seen Brad Pitt like this - LivePortrait AI V4")
 

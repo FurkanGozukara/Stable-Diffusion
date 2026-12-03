@@ -1,6 +1,7 @@
 # Generative AI Full Course - Lecture 5: Hard vs Soft Masks & Differential Diffusion
 
 ## Full tutorial link > https://www.youtube.com/watch?v=DJcgVASlg38
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/generative-ai-full-course-lecture-5-hard-vs-soft-masks-differential/
 
 [![Generative AI Full Course - Lecture 5: Hard vs Soft Masks & Differential Diffusion](https://i.ytimg.com/vi_webp/DJcgVASlg38/maxresdefault.webp)](https://www.youtube.com/watch?v=DJcgVASlg38 "Generative AI Full Course - Lecture 5: Hard vs Soft Masks & Differential Diffusion")
 

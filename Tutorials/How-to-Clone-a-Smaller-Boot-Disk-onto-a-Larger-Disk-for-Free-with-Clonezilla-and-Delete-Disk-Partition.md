@@ -1,6 +1,7 @@
 # How to Clone a Smaller Boot Disk onto a Larger Disk for Free with Clonezilla & Delete Disk Partition
 
 ## Full tutorial link > https://www.youtube.com/watch?v=NBBxVUcci7I
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/move-windows-to-a-bigger-ssd-for-free-no-reinstall-clone-your-c-drive/
 
 [![How to Clone a Smaller Boot Disk onto a Larger Disk for Free with Clonezilla & Delete Disk Partition](https://img.youtube.com/vi/NBBxVUcci7I/sddefault.jpg)](https://www.youtube.com/watch?v=NBBxVUcci7I "How to Clone a Smaller Boot Disk onto a Larger Disk for Free with Clonezilla & Delete Disk Partition")
 

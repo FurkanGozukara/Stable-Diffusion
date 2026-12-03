@@ -1,6 +1,7 @@
 # C# Programming (Intermediate) - Lecture 6: Database Design, Identity & Foreign Keys, Salted Hashing
 
 ## Full tutorial link > https://www.youtube.com/watch?v=sfVi14PI0f8
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/c-programming-intermediate-lecture-6-database-design-identity-foreign/
 
 [![C# Programming (Intermediate) - Lecture 6: Database Design, Identity & Foreign Keys, Salted Hashing](https://i.ytimg.com/vi_webp/sfVi14PI0f8/maxresdefault.webp)](https://www.youtube.com/watch?v=sfVi14PI0f8 "C# Programming (Intermediate) - Lecture 6: Database Design, Identity & Foreign Keys, Salted Hashing")
 

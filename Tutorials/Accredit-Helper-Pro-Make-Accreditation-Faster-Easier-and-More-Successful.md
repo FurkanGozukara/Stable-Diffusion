@@ -1,6 +1,7 @@
 # Accredit Helper Pro: Make Accreditation Faster, Easier & More Successful
 
 ## Full tutorial link > https://www.youtube.com/watch?v=B6E9IF8SkoA
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/make-accreditation-10x-easier-exam-questions-to-program-outcomes-in/
 
 [![Accredit Helper Pro: Make Accreditation Faster, Easier & More Successful](https://img.youtube.com/vi/B6E9IF8SkoA/sddefault.jpg)](https://www.youtube.com/watch?v=B6E9IF8SkoA "Accredit Helper Pro: Make Accreditation Faster, Easier & More Successful")
 

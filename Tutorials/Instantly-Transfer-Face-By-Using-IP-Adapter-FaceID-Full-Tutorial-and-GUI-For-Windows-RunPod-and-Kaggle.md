@@ -1,6 +1,7 @@
 # Instantly Transfer Face By Using IP-Adapter-FaceID: Full Tutorial & GUI For Windows, RunPod & Kaggle
 
 ## Full tutorial link > https://www.youtube.com/watch?v=rjXsJ24kQQg
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/put-a-face-into-ai-images-in-1-click-no-training-ip-adapter-faceid/
 
 [![Instantly Transfer Face By Using IP-Adapter-FaceID: Full Tutorial & GUI For Windows, RunPod & Kaggle](https://img.youtube.com/vi/rjXsJ24kQQg/sddefault.jpg)](https://www.youtube.com/watch?v=rjXsJ24kQQg "Instantly Transfer Face By Using IP-Adapter-FaceID: Full Tutorial & GUI For Windows, RunPod & Kaggle")
 

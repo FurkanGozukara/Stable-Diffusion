@@ -1,6 +1,7 @@
 # C# Programming (Intermediate) - Lecture 9: Unique Constraints in Databases, Entity Framework Sorting
 
 ## Full tutorial link > https://www.youtube.com/watch?v=Tb-w0b7Lf0A
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/c-programming-intermediate-lecture-9-unique-constraints-in-databases/
 
 [![C# Programming (Intermediate) - Lecture 9: Unique Constraints in Databases, Entity Framework Sorting](https://i.ytimg.com/vi_webp/Tb-w0b7Lf0A/maxresdefault.webp)](https://www.youtube.com/watch?v=Tb-w0b7Lf0A "C# Programming (Intermediate) - Lecture 9: Unique Constraints in Databases, Entity Framework Sorting")
 

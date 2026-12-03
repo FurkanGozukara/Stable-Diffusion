@@ -1,6 +1,7 @@
 # ASP.NET - MVC - Bootstrap - Responsive Web Programming, Lecture 9: Custom and Client Side Validation
 
 ## Full tutorial link > https://www.youtube.com/watch?v=OAhX7YKZ3IE
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/asp-net-mvc-bootstrap-responsive-web-programming-lecture-9-custom-and/
 
 [![ASP.NET - MVC - Bootstrap - Responsive Web Programming, Lecture 9: Custom and Client Side Validation](https://i.ytimg.com/vi_webp/OAhX7YKZ3IE/maxresdefault.webp)](https://www.youtube.com/watch?v=OAhX7YKZ3IE "ASP.NET - MVC - Bootstrap - Responsive Web Programming, Lecture 9: Custom and Client Side Validation")
 

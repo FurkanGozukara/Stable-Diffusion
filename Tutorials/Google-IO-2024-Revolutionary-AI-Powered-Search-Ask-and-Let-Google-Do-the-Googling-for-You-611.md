@@ -1,6 +1,7 @@
 # Google I/O 2024 - Revolutionary AI-Powered Search: Ask and Let Google Do the Googling for You - 6/11
 
 ## Full tutorial link > https://www.youtube.com/watch?v=K4f_iB_hF5w
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/ai-overviews-multi-step-reasoning-and-video-search-google-search-in/
 
 [![Google I/O 2024 - Revolutionary AI-Powered Search: Ask and Let Google Do the Googling for You - 6/11](https://img.youtube.com/vi/K4f_iB_hF5w/sddefault.jpg)](https://www.youtube.com/watch?v=K4f_iB_hF5w "Google I/O 2024 - Revolutionary AI-Powered Search: Ask and Let Google Do the Googling for You - 6/11")
 

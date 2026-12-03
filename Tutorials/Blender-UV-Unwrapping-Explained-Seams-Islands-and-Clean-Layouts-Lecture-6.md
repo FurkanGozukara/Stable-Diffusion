@@ -1,6 +1,7 @@
 # Blender UV Unwrapping Explained: Seams, Islands and Clean Layouts | Lecture 6
 
 ## Full tutorial link > https://www.youtube.com/watch?v=SHUYYPLoz8M
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/blender-uv-unwrapping-explained-seams-islands-and-clean-layouts/
 
 [![Blender UV Unwrapping Explained: Seams, Islands and Clean Layouts | Lecture 6](https://i.ytimg.com/vi_webp/SHUYYPLoz8M/maxresdefault.webp)](https://www.youtube.com/watch?v=SHUYYPLoz8M "Blender UV Unwrapping Explained: Seams, Islands and Clean Layouts | Lecture 6")
 

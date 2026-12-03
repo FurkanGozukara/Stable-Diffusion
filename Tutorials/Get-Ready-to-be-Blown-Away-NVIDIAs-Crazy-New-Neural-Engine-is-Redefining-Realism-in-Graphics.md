@@ -1,6 +1,7 @@
 # Get Ready to be Blown Away! NVIDIA's Crazy New Neural Engine is Redefining Realism in Graphics!
 
 ## Full tutorial link > https://www.youtube.com/watch?v=RTWbCuDhC3c
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/get-ready-to-be-blown-away-nvidia-s-crazy-new-neural-engine-is/
 
 [![Get Ready to be Blown Away! NVIDIA's Crazy New Neural Engine is Redefining Realism in Graphics!](https://img.youtube.com/vi/RTWbCuDhC3c/sddefault.jpg)](https://www.youtube.com/watch?v=RTWbCuDhC3c "Get Ready to be Blown Away! NVIDIA's Crazy New Neural Engine is Redefining Realism in Graphics!")
 

@@ -1,6 +1,7 @@
 # Night Race to 4K: RelayVSR Beats FlashVSR+ and SeedVR2 on the Same Video Clip
 
 ## Full tutorial link > https://www.youtube.com/watch?v=QHa7-HG5cgE
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/night-race-to-4k-relayvsr-beats-flashvsr-and-seedvr2-on-the-same/
 
 [![Night Race to 4K: RelayVSR Beats FlashVSR+ and SeedVR2 on the Same Video Clip](https://i.ytimg.com/vi_webp/QHa7-HG5cgE/maxresdefault.webp)](https://www.youtube.com/watch?v=QHa7-HG5cgE "Night Race to 4K: RelayVSR Beats FlashVSR+ and SeedVR2 on the Same Video Clip")
 

@@ -1,6 +1,7 @@
 # FLUX 3 Klein Gets Text Right: Make Your First Stunning AI Images in ComfyUI
 
 ## Full tutorial link > https://www.youtube.com/watch?v=acsDTJIjOCA
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/flux-3-klein-gets-text-right-make-your-first-stunning-ai-images-in/
 
 [![FLUX 3 Klein Gets Text Right: Make Your First Stunning AI Images in ComfyUI](https://i.ytimg.com/vi_webp/acsDTJIjOCA/maxresdefault.webp)](https://www.youtube.com/watch?v=acsDTJIjOCA "FLUX 3 Klein Gets Text Right: Make Your First Stunning AI Images in ComfyUI")
 

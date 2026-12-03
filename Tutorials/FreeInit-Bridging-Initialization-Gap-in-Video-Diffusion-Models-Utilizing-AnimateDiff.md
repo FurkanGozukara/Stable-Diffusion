@@ -1,6 +1,7 @@
 # FreeInit : Bridging Initialization Gap in Video Diffusion Models - Utilizing AnimateDiff
 
 ## Full tutorial link > https://www.youtube.com/watch?v=fbOU9jeAfck
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/ai-video-details-shifting-mid-clip-animatediff-without-vs-with/
 
 [![FreeInit : Bridging Initialization Gap in Video Diffusion Models - Utilizing AnimateDiff](https://img.youtube.com/vi/fbOU9jeAfck/sddefault.jpg)](https://www.youtube.com/watch?v=fbOU9jeAfck "FreeInit : Bridging Initialization Gap in Video Diffusion Models - Utilizing AnimateDiff")
 

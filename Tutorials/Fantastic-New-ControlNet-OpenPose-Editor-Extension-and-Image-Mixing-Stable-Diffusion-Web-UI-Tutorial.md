@@ -1,6 +1,7 @@
 # Fantastic New ControlNet OpenPose Editor Extension & Image Mixing - Stable Diffusion Web UI Tutorial
 
 ## Full tutorial link > https://www.youtube.com/watch?v=iFRdrRyAQdQ
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/fantastic-new-controlnet-openpose-editor-extension-image-mixing/
 
 [![Fantastic New ControlNet OpenPose Editor Extension & Image Mixing - Stable Diffusion Web UI Tutorial](https://img.youtube.com/vi/iFRdrRyAQdQ/sddefault.jpg)](https://www.youtube.com/watch?v=iFRdrRyAQdQ "Fantastic New ControlNet OpenPose Editor Extension & Image Mixing - Stable Diffusion Web UI Tutorial")
 

@@ -1,6 +1,7 @@
 # How to Install and Use ComfyUI and SwarmUI on Massed Compute and RunPod Private Cloud GPU Services
 
 ## Full tutorial link > https://www.youtube.com/watch?v=bBxgtVD3ek4
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/no-powerful-gpu-run-comfyui-and-swarmui-on-cloud-gpus-runpod-massed/
 
 [![How to Install and Use ComfyUI and SwarmUI on Massed Compute and RunPod Private Cloud GPU Services](https://img.youtube.com/vi/bBxgtVD3ek4/sddefault.jpg)](https://www.youtube.com/watch?v=bBxgtVD3ek4 "How to Install and Use ComfyUI and SwarmUI on Massed Compute and RunPod Private Cloud GPU Services")
 

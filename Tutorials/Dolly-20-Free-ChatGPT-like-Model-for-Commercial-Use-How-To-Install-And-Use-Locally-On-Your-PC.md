@@ -1,6 +1,7 @@
 # Dolly 2.0 : Free ChatGPT-like Model for Commercial Use - How To Install And Use Locally On Your PC
 
 ## Full tutorial link > https://www.youtube.com/watch?v=ku6UvK1bsp4
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/dolly-2-0-free-chatgpt-like-model-for-commercial-use-how-to-install/
 
 [![Dolly 2.0 : Free ChatGPT-like Model for Commercial Use - How To Install And Use Locally On Your PC](https://img.youtube.com/vi/ku6UvK1bsp4/sddefault.jpg)](https://www.youtube.com/watch?v=ku6UvK1bsp4 "Dolly 2.0 : Free ChatGPT-like Model for Commercial Use - How To Install And Use Locally On Your PC")
 

@@ -1,6 +1,7 @@
 # Master Deep Voice Cloning in Minutes: Unleash Your Vocal Superpowers! Free and Locally on Your PC
 
 ## Full tutorial link > https://www.youtube.com/watch?v=OiMRlqcgDL0
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/master-deep-voice-cloning-in-minutes-unleash-your-vocal-superpowers/
 
 [![Master Deep Voice Cloning in Minutes: Unleash Your Vocal Superpowers! Free and Locally on Your PC](https://img.youtube.com/vi/OiMRlqcgDL0/sddefault.jpg)](https://www.youtube.com/watch?v=OiMRlqcgDL0 "Master Deep Voice Cloning in Minutes: Unleash Your Vocal Superpowers! Free and Locally on Your PC")
 

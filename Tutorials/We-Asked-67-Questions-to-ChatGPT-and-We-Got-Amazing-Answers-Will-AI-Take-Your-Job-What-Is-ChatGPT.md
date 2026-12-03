@@ -1,6 +1,7 @@
 # We Asked 67 Questions to ChatGPT and We Got Amazing Answers. Will AI Take Your Job? What Is ChatGPT?
 
 ## Full tutorial link > https://www.youtube.com/watch?v=p3DeigotUZ4
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/we-asked-67-questions-to-chatgpt-and-we-got-amazing-answers-will-ai/
 
 [![We Asked 67 Questions to ChatGPT and We Got Amazing Answers. Will AI Take Your Job? What Is ChatGPT?](https://img.youtube.com/vi/p3DeigotUZ4/sddefault.jpg)](https://www.youtube.com/watch?v=p3DeigotUZ4 "We Asked 67 Questions to ChatGPT and We Got Amazing Answers. Will AI Take Your Job? What Is ChatGPT?")
 

@@ -1,6 +1,7 @@
 # SUPIR: New SOTA Open Source Image Upscaler & Enhancer Model Better Than Magnific & Topaz AI Tutorial
 
 ## Full tutorial link > https://www.youtube.com/watch?v=PqREA6-bC3w
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/restore-and-upscale-old-blurry-photos-with-ai-supir-full-tutorial/
 
 [![SUPIR: New SOTA Open Source Image Upscaler & Enhancer Model Better Than Magnific & Topaz AI Tutorial](https://img.youtube.com/vi/PqREA6-bC3w/sddefault.jpg)](https://www.youtube.com/watch?v=PqREA6-bC3w "SUPIR: New SOTA Open Source Image Upscaler & Enhancer Model Better Than Magnific & Topaz AI Tutorial")
 

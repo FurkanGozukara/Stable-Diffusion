@@ -1,6 +1,7 @@
 # SUPIR Is The Very Best Ultimate Upscaler Better Than Magnific & Topaz AI - Updated Gradio APP
 
 ## Full tutorial link > https://www.youtube.com/watch?v=F_wf1uHqZRA
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/supir-is-the-very-best-ultimate-upscaler-better-than-magnific-topaz/
 
 [![SUPIR Is The Very Best Ultimate Upscaler Better Than Magnific & Topaz AI - Updated Gradio APP](https://img.youtube.com/vi/F_wf1uHqZRA/sddefault.jpg)](https://www.youtube.com/watch?v=F_wf1uHqZRA "SUPIR Is The Very Best Ultimate Upscaler Better Than Magnific & Topaz AI - Updated Gradio APP")
 

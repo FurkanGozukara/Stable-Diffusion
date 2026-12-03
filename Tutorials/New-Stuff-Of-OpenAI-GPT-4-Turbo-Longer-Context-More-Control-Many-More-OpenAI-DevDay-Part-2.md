@@ -1,6 +1,7 @@
 # New Stuff Of OpenAI - GPT-4 Turbo - Longer Context - More Control - Many More - OpenAI DevDay Part 2
 
 ## Full tutorial link > https://www.youtube.com/watch?v=4mQXxk8FeEE
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/gpt-4-turbo-announced-at-openai-devday-2023-128k-context-json-mode/
 
 [![New Stuff Of OpenAI - GPT-4 Turbo - Longer Context - More Control - Many More - OpenAI DevDay Part 2](https://img.youtube.com/vi/4mQXxk8FeEE/sddefault.jpg)](https://www.youtube.com/watch?v=4mQXxk8FeEE "New Stuff Of OpenAI - GPT-4 Turbo - Longer Context - More Control - Many More - OpenAI DevDay Part 2")
 

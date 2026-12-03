@@ -1,6 +1,7 @@
 # C# Programming (Intermediate) - Lecture 11: Multithreading by Using Tasks, Thread Safety, Locking
 
 ## Full tutorial link > https://www.youtube.com/watch?v=MIs5DH1wl_k
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/c-programming-intermediate-lecture-11-multithreading-by-using-tasks/
 
 [![C# Programming (Intermediate) - Lecture 11: Multithreading by Using Tasks, Thread Safety, Locking](https://img.youtube.com/vi/MIs5DH1wl_k/sddefault.jpg)](https://www.youtube.com/watch?v=MIs5DH1wl_k "C# Programming (Intermediate) - Lecture 11: Multithreading by Using Tasks, Thread Safety, Locking")
 

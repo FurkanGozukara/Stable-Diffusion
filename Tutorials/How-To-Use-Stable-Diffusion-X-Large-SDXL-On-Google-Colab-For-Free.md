@@ -1,6 +1,7 @@
 # How To Use Stable Diffusion X-Large (SDXL) On Google Colab For Free
 
 ## Full tutorial link > https://www.youtube.com/watch?v=s2MQqmv6yAg
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/use-sdxl-0-9-for-free-on-google-colab-the-4-minute-setup-guide-2023/
 
 [![How To Use Stable Diffusion X-Large (SDXL) On Google Colab For Free](https://img.youtube.com/vi/s2MQqmv6yAg/sddefault.jpg)](https://www.youtube.com/watch?v=s2MQqmv6yAg "How To Use Stable Diffusion X-Large (SDXL) On Google Colab For Free")
 

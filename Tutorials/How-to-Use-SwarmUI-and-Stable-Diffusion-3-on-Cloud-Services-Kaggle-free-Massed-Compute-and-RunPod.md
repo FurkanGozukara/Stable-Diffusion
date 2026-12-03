@@ -1,6 +1,7 @@
 # How to Use SwarmUI & Stable Diffusion 3 on Cloud Services Kaggle (free), Massed Compute & RunPod
 
 ## Full tutorial link > https://www.youtube.com/watch?v=XFUZof6Skkw
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/no-gpu-run-stable-diffusion-3-in-swarmui-on-a-cloud-gpu-or-a-free/
 
 [![How to Use SwarmUI & Stable Diffusion 3 on Cloud Services Kaggle (free), Massed Compute & RunPod](https://img.youtube.com/vi/XFUZof6Skkw/sddefault.jpg)](https://www.youtube.com/watch?v=XFUZof6Skkw "How to Use SwarmUI & Stable Diffusion 3 on Cloud Services Kaggle (free), Massed Compute & RunPod")
 

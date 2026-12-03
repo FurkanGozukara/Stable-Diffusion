@@ -1,6 +1,7 @@
 # Google I/O 2023: NEW Gmail Help Me Write and Google Immersive View For Routes
 
 ## Full tutorial link > https://www.youtube.com/watch?v=oWEVLT9j_vY
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/gmail-help-me-write-demo-at-google-i-o-2023-a-full-refund-email/
 
 [![Google I/O 2023: NEW Gmail Help Me Write and Google Immersive View For Routes](https://img.youtube.com/vi/oWEVLT9j_vY/sddefault.jpg)](https://www.youtube.com/watch?v=oWEVLT9j_vY "Google I/O 2023: NEW Gmail Help Me Write and Google Immersive View For Routes")
 

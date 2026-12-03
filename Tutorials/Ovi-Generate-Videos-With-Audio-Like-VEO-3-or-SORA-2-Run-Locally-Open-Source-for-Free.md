@@ -1,6 +1,7 @@
 # Ovi - Generate Videos With Audio Like VEO 3 or SORA 2 - Run Locally - Open Source for Free
 
 ## Full tutorial link > https://www.youtube.com/watch?v=uE0QabiHmRw
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/every-voice-and-clip-in-this-video-is-ai-ovi-makes-talking-videos/
 
 [![Ovi - Generate Videos With Audio Like VEO 3 or SORA 2 - Run Locally - Open Source for Free](https://img.youtube.com/vi/uE0QabiHmRw/sddefault.jpg)](https://www.youtube.com/watch?v=uE0QabiHmRw "Ovi - Generate Videos With Audio Like VEO 3 or SORA 2 - Run Locally - Open Source for Free")
 

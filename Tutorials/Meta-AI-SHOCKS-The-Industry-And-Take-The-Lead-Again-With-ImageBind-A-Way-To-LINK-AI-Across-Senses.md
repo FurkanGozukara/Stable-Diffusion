@@ -1,6 +1,7 @@
 # Meta AI SHOCKS The Industry And Take The Lead Again With ImageBind: A Way To LINK AI Across Senses
 
 ## Full tutorial link > https://www.youtube.com/watch?v=IMLIXfLMjSk
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/play-a-sound-get-matching-pictures-meta-s-imagebind-links-6-senses-in/
 
 [![Meta AI SHOCKS The Industry And Take The Lead Again With ImageBind: A Way To LINK AI Across Senses](https://img.youtube.com/vi/IMLIXfLMjSk/sddefault.jpg)](https://www.youtube.com/watch?v=IMLIXfLMjSk "Meta AI SHOCKS The Industry And Take The Lead Again With ImageBind: A Way To LINK AI Across Senses")
 

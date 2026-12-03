@@ -1,6 +1,7 @@
 # Never Hunt for AI Model Files Again: One Click Fills SwarmUI With Every Model
 
 ## Full tutorial link > https://www.youtube.com/watch?v=w10uzlEo_2Y
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/stop-hunting-for-ai-model-files-one-click-fills-swarmui-with-every/
 
 [![Never Hunt for AI Model Files Again: One Click Fills SwarmUI With Every Model](https://i.ytimg.com/vi_webp/w10uzlEo_2Y/maxresdefault.webp)](https://www.youtube.com/watch?v=w10uzlEo_2Y "Never Hunt for AI Model Files Again: One Click Fills SwarmUI With Every Model")
 

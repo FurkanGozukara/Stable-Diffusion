@@ -1,6 +1,7 @@
 # Mind-Blowing Deepfake Tutorial: Turn Anyone into Your Fav Movie Star! Better than Roop & Face Fusion
 
 ## Full tutorial link > https://www.youtube.com/watch?v=RdWKOUlenaY
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/mind-blowing-deepfake-tutorial-turn-anyone-into-your-fav-movie-star/
 
 [![Mind-Blowing Deepfake Tutorial: Turn Anyone into Your Fav Movie Star! Better than Roop & Face Fusion](https://img.youtube.com/vi/RdWKOUlenaY/sddefault.jpg)](https://www.youtube.com/watch?v=RdWKOUlenaY "Mind-Blowing Deepfake Tutorial: Turn Anyone into Your Fav Movie Star! Better than Roop & Face Fusion")
 

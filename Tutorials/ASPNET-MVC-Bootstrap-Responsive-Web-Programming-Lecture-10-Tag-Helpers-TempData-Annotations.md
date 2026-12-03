@@ -1,6 +1,7 @@
 # ASP.NET - MVC - Bootstrap Responsive Web Programming, Lecture 10: Tag Helpers, TempData, Annotations
 
 ## Full tutorial link > https://www.youtube.com/watch?v=Jo6gQ7Od0tM
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/asp-net-mvc-bootstrap-responsive-web-programming-lecture-10-tag/
 
 [![ASP.NET - MVC - Bootstrap Responsive Web Programming, Lecture 10: Tag Helpers, TempData, Annotations](https://i.ytimg.com/vi_webp/Jo6gQ7Od0tM/maxresdefault.webp)](https://www.youtube.com/watch?v=Jo6gQ7Od0tM "ASP.NET - MVC - Bootstrap Responsive Web Programming, Lecture 10: Tag Helpers, TempData, Annotations")
 

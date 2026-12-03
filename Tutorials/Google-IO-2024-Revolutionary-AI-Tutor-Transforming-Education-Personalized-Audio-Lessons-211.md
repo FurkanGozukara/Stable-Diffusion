@@ -1,6 +1,7 @@
 # Google I/O 2024 - Revolutionary AI Tutor: Transforming Education Personalized Audio Lessons - 2/11
 
 ## Full tutorial link > https://www.youtube.com/watch?v=473j4PMgsvY
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/notebooklm-turns-study-materials-into-a-spoken-ai-discussion-audio/
 
 [![Google I/O 2024 - Revolutionary AI Tutor: Transforming Education Personalized Audio Lessons - 2/11](https://img.youtube.com/vi/473j4PMgsvY/sddefault.jpg)](https://www.youtube.com/watch?v=473j4PMgsvY "Google I/O 2024 - Revolutionary AI Tutor: Transforming Education Personalized Audio Lessons - 2/11")
 

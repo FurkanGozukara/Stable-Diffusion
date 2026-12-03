@@ -1,6 +1,7 @@
 # #Security of #Information #Systems - Lecture 14: OWASP Top 10, Injection, XSS, Authentication Attack
 
 ## Full tutorial link > https://www.youtube.com/watch?v=qOvo-ULPZ3o
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/security-of-information-systems-lecture-14-owasp-top-10-injection-xss/
 
 [![#Security of #Information #Systems - Lecture 14: OWASP Top 10, Injection, XSS, Authentication Attack](https://i.ytimg.com/vi_webp/qOvo-ULPZ3o/maxresdefault.webp)](https://www.youtube.com/watch?v=qOvo-ULPZ3o "#Security of #Information #Systems - Lecture 14: OWASP Top 10, Injection, XSS, Authentication Attack")
 

@@ -1,6 +1,7 @@
 # Full Stable Diffusion SD & XL Fine Tuning Tutorial With OneTrainer On Windows & Cloud - Zero To Hero
 
 ## Full tutorial link > https://www.youtube.com/watch?v=0t5l6CP9eBg
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/train-stable-diffusion-on-15-photos-of-your-face-full-sdxl-fine/
 
 [![Full Stable Diffusion SD & XL Fine Tuning Tutorial With OneTrainer On Windows & Cloud - Zero To Hero](https://i.ytimg.com/vi_webp/0t5l6CP9eBg/maxresdefault.webp)](https://www.youtube.com/watch?v=0t5l6CP9eBg "Full Stable Diffusion SD & XL Fine Tuning Tutorial With OneTrainer On Windows & Cloud - Zero To Hero")
 

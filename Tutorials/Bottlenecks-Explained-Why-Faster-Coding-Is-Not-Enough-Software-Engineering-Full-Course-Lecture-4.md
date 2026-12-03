@@ -1,6 +1,7 @@
 # Bottlenecks Explained: Why Faster Coding Is Not Enough | Software Engineering Full Course, Lecture 4
 
 ## Full tutorial link > https://www.youtube.com/watch?v=SQ6TDGisaC0
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/bottlenecks-explained-why-faster-coding-is-not-enough-software/
 
 [![Bottlenecks Explained: Why Faster Coding Is Not Enough | Software Engineering Full Course, Lecture 4](https://i.ytimg.com/vi/SQ6TDGisaC0/maxresdefault.jpg)](https://www.youtube.com/watch?v=SQ6TDGisaC0 "Bottlenecks Explained: Why Faster Coding Is Not Enough | Software Engineering Full Course, Lecture 4")
 

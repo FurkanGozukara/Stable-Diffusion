@@ -1,6 +1,7 @@
 # LTX 2 & Z Image Base Full Tutorial + Audio to Video Lip Sync + ComfyUI + SwarmUI + Windows + Cloud
 
 ## Full tutorial link > https://www.youtube.com/watch?v=SkXrYezeEDc
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/make-any-image-sing-or-talk-45-second-lip-sync-videos-with-ltx-2/
 
 [![LTX 2 & Z Image Base Full Tutorial + Audio to Video Lip Sync + ComfyUI + SwarmUI + Windows + Cloud](https://img.youtube.com/vi/SkXrYezeEDc/sddefault.jpg)](https://www.youtube.com/watch?v=SkXrYezeEDc "LTX 2 & Z Image Base Full Tutorial + Audio to Video Lip Sync + ComfyUI + SwarmUI + Windows + Cloud")
 

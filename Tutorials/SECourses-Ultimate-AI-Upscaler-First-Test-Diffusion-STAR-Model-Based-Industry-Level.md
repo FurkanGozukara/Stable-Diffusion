@@ -1,6 +1,7 @@
 # SECourses Ultimate AI Upscaler First Test - Diffusion STAR Model Based - Industry Level
 
 ## Full tutorial link > https://www.youtube.com/watch?v=F9ct8JIbx-U
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/can-ai-upscale-a-tiny-192x288-video-4x-star-diffusion-upscaler-first/
 
 [![SECourses Ultimate AI Upscaler First Test - Diffusion STAR Model Based - Industry Level](https://img.youtube.com/vi/F9ct8JIbx-U/sddefault.jpg)](https://www.youtube.com/watch?v=F9ct8JIbx-U "SECourses Ultimate AI Upscaler First Test - Diffusion STAR Model Based - Industry Level")
 

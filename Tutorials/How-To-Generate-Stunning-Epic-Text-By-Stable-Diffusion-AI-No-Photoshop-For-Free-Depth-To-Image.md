@@ -1,6 +1,7 @@
 # How To Generate Stunning Epic Text By Stable Diffusion AI - No Photoshop - For Free - Depth-To-Image
 
 ## Full tutorial link > https://www.youtube.com/watch?v=TBq1bhY8BOc
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/how-to-generate-stunning-epic-text-by-stable-diffusion-ai-no/
 
 [![How To Generate Stunning Epic Text By Stable Diffusion AI - No Photoshop - For Free - Depth-To-Image](https://img.youtube.com/vi/TBq1bhY8BOc/sddefault.jpg)](https://www.youtube.com/watch?v=TBq1bhY8BOc "How To Generate Stunning Epic Text By Stable Diffusion AI - No Photoshop - For Free - Depth-To-Image")
 

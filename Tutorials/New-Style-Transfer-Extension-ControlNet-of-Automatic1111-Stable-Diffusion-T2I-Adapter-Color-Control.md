@@ -1,6 +1,7 @@
 # New Style Transfer Extension, ControlNet of Automatic1111 Stable Diffusion T2I-Adapter Color Control
 
 ## Full tutorial link > https://www.youtube.com/watch?v=tXaQAkOgezQ
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/new-style-transfer-extension-controlnet-of-automatic1111-stable/
 
 [![New Style Transfer Extension, ControlNet of Automatic1111 Stable Diffusion T2I-Adapter Color Control](https://img.youtube.com/vi/tXaQAkOgezQ/sddefault.jpg)](https://www.youtube.com/watch?v=tXaQAkOgezQ "New Style Transfer Extension, ControlNet of Automatic1111 Stable Diffusion T2I-Adapter Color Control")
 

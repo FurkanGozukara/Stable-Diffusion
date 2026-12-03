@@ -1,6 +1,7 @@
 # Skip Hours of Setup: 1 Click Sets 30+ Values for AI Images, Video and Lip Sync in SwarmUI
 
 ## Full tutorial link > https://www.youtube.com/watch?v=yg3v55Y_F8w
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/skip-hours-of-setup-1-click-sets-30-values-for-ai-lip-sync-and-person/
 
 [![Skip Hours of Setup: 1 Click Sets 30+ Values for AI Images, Video and Lip Sync in SwarmUI](https://i.ytimg.com/vi_webp/yg3v55Y_F8w/maxresdefault.webp)](https://www.youtube.com/watch?v=yg3v55Y_F8w "Skip Hours of Setup: 1 Click Sets 30+ Values for AI Images, Video and Lip Sync in SwarmUI")
 

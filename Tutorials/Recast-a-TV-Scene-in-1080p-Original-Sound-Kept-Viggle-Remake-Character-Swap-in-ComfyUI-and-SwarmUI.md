@@ -1,6 +1,7 @@
 # Recast a TV Scene in 1080p, Original Sound Kept: Viggle Remake Character Swap in ComfyUI and SwarmUI
 
 ## Full tutorial link > https://www.youtube.com/watch?v=lC_1tQV6M4k
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/recast-a-tv-scene-in-1080p-original-sound-kept-viggle-remake/
 
 [![Recast a TV Scene in 1080p, Original Sound Kept: Viggle Remake Character Swap in ComfyUI and SwarmUI](https://i.ytimg.com/vi_webp/lC_1tQV6M4k/maxresdefault.webp)](https://www.youtube.com/watch?v=lC_1tQV6M4k "Recast a TV Scene in 1080p, Original Sound Kept: Viggle Remake Character Swap in ComfyUI and SwarmUI")
 

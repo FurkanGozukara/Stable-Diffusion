@@ -1,6 +1,7 @@
 # My Husky Learned to Dance With AI: Motion Transfer From Any Video in Henge (Local Windows or Cloud)
 
 ## Full tutorial link > https://www.youtube.com/watch?v=yysvBBZEskM
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/my-husky-learned-to-dance-with-ai-motion-transfer-from-any-video-in/
 
 [![My Husky Learned to Dance With AI: Motion Transfer From Any Video in Henge (Local Windows or Cloud)](https://i.ytimg.com/vi_webp/yysvBBZEskM/maxresdefault.webp)](https://www.youtube.com/watch?v=yysvBBZEskM "My Husky Learned to Dance With AI: Motion Transfer From Any Video in Henge (Local Windows or Cloud)")
 

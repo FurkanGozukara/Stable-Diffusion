@@ -1,6 +1,7 @@
 # Qwen Image 2512 & 2511 Training Results Are Next Level + 33 ComfyUI Presets for Image & Video Gen
 
 ## Full tutorial link > https://www.youtube.com/watch?v=RcoXd9v1t_c
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/i-trained-qwen-image-2512-and-the-realism-jump-is-next-level-vs-the/
 
 [![Qwen Image 2512 & 2511 Training Results Are Next Level + 33 ComfyUI Presets for Image & Video Gen](https://img.youtube.com/vi/RcoXd9v1t_c/sddefault.jpg)](https://www.youtube.com/watch?v=RcoXd9v1t_c "Qwen Image 2512 & 2511 Training Results Are Next Level + 33 ComfyUI Presets for Image & Video Gen")
 

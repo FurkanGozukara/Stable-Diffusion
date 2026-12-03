@@ -1,6 +1,7 @@
 # How to Use SwarmUI Presets & Workflows in ComfyUI + Custom Model Paths Setup for ComfyUI & SwarmUI
 
 ## Full tutorial link > https://www.youtube.com/watch?v=EqFilBM3i7s
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/how-to-use-swarmui-presets-workflows-in-comfyui-custom-model-paths/
 
 [![How to Use SwarmUI Presets & Workflows in ComfyUI + Custom Model Paths Setup for ComfyUI & SwarmUI](https://img.youtube.com/vi/EqFilBM3i7s/sddefault.jpg)](https://www.youtube.com/watch?v=EqFilBM3i7s "How to Use SwarmUI Presets & Workflows in ComfyUI + Custom Model Paths Setup for ComfyUI & SwarmUI")
 

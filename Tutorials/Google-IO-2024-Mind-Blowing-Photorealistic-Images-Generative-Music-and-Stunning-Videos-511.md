@@ -1,6 +1,7 @@
 # Google I/O 2024 - Mind-Blowing: Photorealistic Images, Generative Music, and Stunning Videos - 5/11
 
 ## Full tutorial link > https://www.youtube.com/watch?v=W4EGp1vcKMs
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/google-s-veo-debut-at-i-o-2024-1080p-ai-video-from-text-plus-imagen-3/
 
 [![Google I/O 2024 - Mind-Blowing: Photorealistic Images, Generative Music, and Stunning Videos - 5/11](https://img.youtube.com/vi/W4EGp1vcKMs/sddefault.jpg)](https://www.youtube.com/watch?v=W4EGp1vcKMs "Google I/O 2024 - Mind-Blowing: Photorealistic Images, Generative Music, and Stunning Videos - 5/11")
 

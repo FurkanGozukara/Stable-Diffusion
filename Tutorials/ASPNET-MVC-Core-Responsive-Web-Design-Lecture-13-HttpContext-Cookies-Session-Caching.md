@@ -1,6 +1,7 @@
 # ASP.NET - MVC - Core - Responsive Web Design - Lecture 13: HttpContext, Cookies, Session, Caching
 
 ## Full tutorial link > https://www.youtube.com/watch?v=C24nuva9dkU
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/asp-net-mvc-core-responsive-web-design-lecture-13-httpcontext-cookies/
 
 [![ASP.NET - MVC - Core - Responsive Web Design - Lecture 13: HttpContext, Cookies, Session, Caching](https://i.ytimg.com/vi_webp/C24nuva9dkU/maxresdefault.webp)](https://www.youtube.com/watch?v=C24nuva9dkU "ASP.NET - MVC - Core - Responsive Web Design - Lecture 13: HttpContext, Cookies, Session, Caching")
 

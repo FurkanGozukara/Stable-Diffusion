@@ -1,6 +1,7 @@
 # FLUX LoRA: Free Hollywood-Quality Art at Home on Your PC - Unleash Your Imagination & Become a Hero
 
 ## Full tutorial link > https://www.youtube.com/watch?v=aVwu2Faw8Iw
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/are-these-photos-real-a-flux-lora-trained-on-one-man-s-face-made-them/
 
 [![FLUX LoRA: Free Hollywood-Quality Art at Home on Your PC - Unleash Your Imagination & Become a Hero](https://img.youtube.com/vi/aVwu2Faw8Iw/sddefault.jpg)](https://www.youtube.com/watch?v=aVwu2Faw8Iw "FLUX LoRA: Free Hollywood-Quality Art at Home on Your PC - Unleash Your Imagination & Become a Hero")
 

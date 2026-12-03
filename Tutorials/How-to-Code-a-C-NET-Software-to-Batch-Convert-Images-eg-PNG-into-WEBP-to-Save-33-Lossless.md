@@ -1,6 +1,7 @@
 # How to Code a C# .NET Software to Batch Convert Images (e.g. PNG) into WEBP to Save 33% - Lossless
 
 ## Full tutorial link > https://www.youtube.com/watch?v=_nKwisL8dTs
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/how-to-code-a-c-net-software-to-batch-convert-images-e-g-png-into/
 
 [![How to Code a C# .NET Software to Batch Convert Images (e.g. PNG) into WEBP to Save 33% - Lossless](https://img.youtube.com/vi/_nKwisL8dTs/sddefault.jpg)](https://www.youtube.com/watch?v=_nKwisL8dTs "How to Code a C# .NET Software to Batch Convert Images (e.g. PNG) into WEBP to Save 33% - Lossless")
 

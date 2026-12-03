@@ -1,6 +1,7 @@
 # #Yazılım​ #Mühendisliği​ - Ders 1 : Profesyonel Yazılım Geliştirme, Yazılım Mühendisliği Etiği
 
 ## Full tutorial link > https://www.youtube.com/watch?v=Eg-tP2nuAZs
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/yazlm-muhendisligi-ders-1-profesyonel-yazlm-gelistirme-yazlm/
 
 [![#Yazılım​ #Mühendisliği​ - Ders 1 : Profesyonel Yazılım Geliştirme, Yazılım Mühendisliği Etiği](https://i.ytimg.com/vi_webp/Eg-tP2nuAZs/maxresdefault.webp)](https://www.youtube.com/watch?v=Eg-tP2nuAZs "#Yazılım​ #Mühendisliği​ - Ders 1 : Profesyonel Yazılım Geliştirme, Yazılım Mühendisliği Etiği")
 

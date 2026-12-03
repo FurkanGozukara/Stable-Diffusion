@@ -1,6 +1,7 @@
 # How to Precompute Pathfinding for 2D Tile Maps for Multiple Goals - For an Actual Game MonsterMMORPG
 
 ## Full tutorial link > https://www.youtube.com/watch?v=jRTA0iLjv6M
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/instant-pathfinding-no-runtime-calculation-precompute-every-tile-of-a/
 
 [![How to Precompute Pathfinding for 2D Tile Maps for Multiple Goals - For an Actual Game MonsterMMORPG](https://i.ytimg.com/vi_webp/jRTA0iLjv6M/maxresdefault.webp)](https://www.youtube.com/watch?v=jRTA0iLjv6M "How to Precompute Pathfinding for 2D Tile Maps for Multiple Goals - For an Actual Game MonsterMMORPG")
 

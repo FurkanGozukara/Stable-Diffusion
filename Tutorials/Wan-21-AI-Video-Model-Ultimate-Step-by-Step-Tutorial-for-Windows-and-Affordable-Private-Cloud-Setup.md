@@ -1,6 +1,7 @@
 # Wan 2.1 AI Video Model: Ultimate Step-by-Step Tutorial for Windows & Affordable Private Cloud Setup
 
 ## Full tutorial link > https://www.youtube.com/watch?v=hnAhveNy-8s
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/wan-2-1-ai-video-model-ultimate-step-by-step-tutorial-for-windows/
 
 [![Wan 2.1 AI Video Model: Ultimate Step-by-Step Tutorial for Windows & Affordable Private Cloud Setup](https://img.youtube.com/vi/hnAhveNy-8s/sddefault.jpg)](https://www.youtube.com/watch?v=hnAhveNy-8s "Wan 2.1 AI Video Model: Ultimate Step-by-Step Tutorial for Windows & Affordable Private Cloud Setup")
 

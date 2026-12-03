@@ -1,6 +1,7 @@
 # Google I/O 2024 - Revolutionary: Gemini Transforms Workspace and Introduces Virtual Teammates - 7/11
 
 ## Full tutorial link > https://www.youtube.com/watch?v=GrHShIIZXu0
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/google-i-o-2024-revolutionary-gemini-transforms-workspace-and/
 
 [![Google I/O 2024 - Revolutionary: Gemini Transforms Workspace and Introduces Virtual Teammates - 7/11](https://img.youtube.com/vi/GrHShIIZXu0/sddefault.jpg)](https://www.youtube.com/watch?v=GrHShIIZXu0 "Google I/O 2024 - Revolutionary: Gemini Transforms Workspace and Introduces Virtual Teammates - 7/11")
 

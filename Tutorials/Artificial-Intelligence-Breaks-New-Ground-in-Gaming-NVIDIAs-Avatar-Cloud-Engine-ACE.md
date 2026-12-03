@@ -1,6 +1,7 @@
 # Artificial Intelligence Breaks New Ground in Gaming: NVIDIA's Avatar Cloud Engine (ACE)
 
 ## Full tutorial link > https://www.youtube.com/watch?v=jMk5RHq8N1g
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/an-ai-game-character-answers-with-no-script-nvidia-ace-demo-from-the/
 
 [![Artificial Intelligence Breaks New Ground in Gaming: NVIDIA's Avatar Cloud Engine (ACE)](https://img.youtube.com/vi/jMk5RHq8N1g/sddefault.jpg)](https://www.youtube.com/watch?v=jMk5RHq8N1g "Artificial Intelligence Breaks New Ground in Gaming: NVIDIA's Avatar Cloud Engine (ACE)")
 

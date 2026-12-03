@@ -1,6 +1,7 @@
 # The END of Photography - Use AI to Make Your Own Studio Photos, FREE Via DreamBooth Training
 
 ## Full tutorial link > https://www.youtube.com/watch?v=g0wXIcRhkJk
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/skip-the-photo-studio-make-studio-quality-images-of-yourself-with/
 
 [![The END of Photography - Use AI to Make Your Own Studio Photos, FREE Via DreamBooth Training](https://img.youtube.com/vi/g0wXIcRhkJk/sddefault.jpg)](https://www.youtube.com/watch?v=g0wXIcRhkJk "The END of Photography - Use AI to Make Your Own Studio Photos, FREE Via DreamBooth Training")
 

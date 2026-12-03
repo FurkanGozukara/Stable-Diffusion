@@ -1,6 +1,7 @@
 # ASP.NET Core 5 - MVC - Bootstrap - Responsive Web Programming - Lecture 5: Layout, ViewStart, Import
 
 ## Full tutorial link > https://www.youtube.com/watch?v=GPMIJp2xHts
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/asp-net-core-5-mvc-bootstrap-responsive-web-programming-lecture-5/
 
 [![ASP.NET Core 5 - MVC - Bootstrap - Responsive Web Programming - Lecture 5: Layout, ViewStart, Import](https://i.ytimg.com/vi_webp/GPMIJp2xHts/maxresdefault.webp)](https://www.youtube.com/watch?v=GPMIJp2xHts "ASP.NET Core 5 - MVC - Bootstrap - Responsive Web Programming - Lecture 5: Layout, ViewStart, Import")
 

@@ -1,6 +1,7 @@
 # C# Programming (Intermediate) - Lecture 10: Entity Framework Search, Multithreading Synchronization
 
 ## Full tutorial link > https://www.youtube.com/watch?v=OQYZL5jH7gs
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/c-programming-intermediate-lecture-10-entity-framework-search/
 
 [![C# Programming (Intermediate) - Lecture 10: Entity Framework Search, Multithreading Synchronization](https://i.ytimg.com/vi_webp/OQYZL5jH7gs/maxresdefault.webp)](https://www.youtube.com/watch?v=OQYZL5jH7gs "C# Programming (Intermediate) - Lecture 10: Entity Framework Search, Multithreading Synchronization")
 

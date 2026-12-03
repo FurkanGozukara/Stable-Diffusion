@@ -1,6 +1,7 @@
 # Turn Blurry Videos Into Sharp 4K on Your Own PC: Install SECourses Upscaler Pro in One Click
 
 ## Full tutorial link > https://www.youtube.com/watch?v=Ahx8bfa5Cb0
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/turn-blurry-videos-into-sharp-4k-on-your-own-pc-install-secourses/
 
 [![Turn Blurry Videos Into Sharp 4K on Your Own PC: Install SECourses Upscaler Pro in One Click](https://i.ytimg.com/vi_webp/Ahx8bfa5Cb0/maxresdefault.webp)](https://www.youtube.com/watch?v=Ahx8bfa5Cb0 "Turn Blurry Videos Into Sharp 4K on Your Own PC: Install SECourses Upscaler Pro in One Click")
 

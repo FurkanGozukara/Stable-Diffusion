@@ -1,6 +1,7 @@
 # GenTube: Make Stunning AI Art in 2 seconds - New Free Image Generation Platform Review & Tutorial
 
 ## Full tutorial link > https://www.youtube.com/watch?v=9qPNjIOdpnc
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/this-ai-draws-your-picture-while-you-are-still-typing-gentube-review/
 
 [![GenTube: Make Stunning AI Art in 2 seconds - New Free Image Generation Platform Review & Tutorial](https://img.youtube.com/vi/9qPNjIOdpnc/sddefault.jpg)](https://www.youtube.com/watch?v=9qPNjIOdpnc "GenTube: Make Stunning AI Art in 2 seconds - New Free Image Generation Platform Review & Tutorial")
 

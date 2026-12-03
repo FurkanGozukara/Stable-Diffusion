@@ -1,6 +1,7 @@
 # Monolith or Microservices? Follow One Lost Answer | Software Engineering Full Course, Lecture 6
 
 ## Full tutorial link > https://www.youtube.com/watch?v=r3lQevA-vtY
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/monolith-or-microservices-follow-one-lost-answer-software-engineering/
 
 [![Monolith or Microservices? Follow One Lost Answer | Software Engineering Full Course, Lecture 6](https://i.ytimg.com/vi_webp/r3lQevA-vtY/maxresdefault.webp)](https://www.youtube.com/watch?v=r3lQevA-vtY "Monolith or Microservices? Follow One Lost Answer | Software Engineering Full Course, Lecture 6")
 

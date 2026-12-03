@@ -1,6 +1,7 @@
 # SUPIR Online - Ultimate Image Upscaler by Official Developers - Full Tutorial - SUPIR 2 Incoming
 
 ## Full tutorial link > https://www.youtube.com/watch?v=JajPVWMt2Lk
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/from-330-pixels-to-3960-upscale-tiny-images-with-supir-online-full/
 
 [![SUPIR Online - Ultimate Image Upscaler by Official Developers - Full Tutorial - SUPIR 2 Incoming](https://img.youtube.com/vi/JajPVWMt2Lk/sddefault.jpg)](https://www.youtube.com/watch?v=JajPVWMt2Lk "SUPIR Online - Ultimate Image Upscaler by Official Developers - Full Tutorial - SUPIR 2 Incoming")
 

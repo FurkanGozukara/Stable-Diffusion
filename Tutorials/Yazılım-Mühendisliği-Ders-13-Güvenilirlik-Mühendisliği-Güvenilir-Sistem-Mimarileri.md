@@ -1,6 +1,7 @@
 # #Yazılım​​ #Mühendisliği​​ - Ders 13: Güvenilirlik Mühendisliği, Güvenilir Sistem Mimarileri
 
 ## Full tutorial link > https://www.youtube.com/watch?v=2tL0ylDPtgo
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/yazlm-muhendisligi-ders-13-guvenilirlik-muhendisligi-guvenilir-sistem/
 
 [![#Yazılım​​ #Mühendisliği​​ - Ders 13: Güvenilirlik Mühendisliği, Güvenilir Sistem Mimarileri](https://img.youtube.com/vi/2tL0ylDPtgo/sddefault.jpg)](https://www.youtube.com/watch?v=2tL0ylDPtgo "#Yazılım​​ #Mühendisliği​​ - Ders 13: Güvenilirlik Mühendisliği, Güvenilir Sistem Mimarileri")
 

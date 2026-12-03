@@ -1,6 +1,7 @@
 # Generative AI Full Course - Lecture 2: Build a ComfyUI Workflow from Scratch with Z-Image Turbo
 
 ## Full tutorial link > https://www.youtube.com/watch?v=T2_z7ZaffyI
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/generative-ai-full-course-lecture-2-build-a-comfyui-workflow-from/
 
 [![Generative AI Full Course - Lecture 2: Build a ComfyUI Workflow from Scratch with Z-Image Turbo](https://i.ytimg.com/vi_webp/T2_z7ZaffyI/maxresdefault.webp)](https://www.youtube.com/watch?v=T2_z7ZaffyI "Generative AI Full Course - Lecture 2: Build a ComfyUI Workflow from Scratch with Z-Image Turbo")
 

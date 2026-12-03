@@ -1,6 +1,7 @@
 # MSI RTX 5090 TRIO FurMark Benchmarking + Overclocking + Noise Testing and Comparing with RTX 3090 TI
 
 ## Full tutorial link > https://www.youtube.com/watch?v=uV3oqdILOmA
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/msi-rtx-5090-trio-furmark-benchmarking-overclocking-noise-testing-and/
 
 [![MSI RTX 5090 TRIO FurMark Benchmarking + Overclocking + Noise Testing and Comparing with RTX 3090 TI](https://img.youtube.com/vi/uV3oqdILOmA/sddefault.jpg)](https://www.youtube.com/watch?v=uV3oqdILOmA "MSI RTX 5090 TRIO FurMark Benchmarking + Overclocking + Noise Testing and Comparing with RTX 3090 TI")
 

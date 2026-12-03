@@ -1,6 +1,7 @@
 # First Ever SDXL Training With Kohya LoRA - Stable Diffusion XL Training Will Replace Older Models
 
 ## Full tutorial link > https://www.youtube.com/watch?v=AY6DMBCIZ3A
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/real-or-ai-i-trained-sdxl-on-my-own-face-with-kohya-lora-2023-tutorial/
 
 [![First Ever SDXL Training With Kohya LoRA - Stable Diffusion XL Training Will Replace Older Models](https://img.youtube.com/vi/AY6DMBCIZ3A/sddefault.jpg)](https://www.youtube.com/watch?v=AY6DMBCIZ3A "First Ever SDXL Training With Kohya LoRA - Stable Diffusion XL Training Will Replace Older Models")
 

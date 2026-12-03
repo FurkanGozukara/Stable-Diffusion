@@ -1,6 +1,7 @@
 # #Yazılım​​ #Mühendisliği​​ - Ders 4: Gereksinim Mühendisliği, İşlevsel & İşlevsel Olmayan Gereksinim
 
 ## Full tutorial link > https://www.youtube.com/watch?v=EI6e_Q4YW5U
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/yazlm-muhendisligi-ders-4-gereksinim-muhendisligi-islevsel-islevsel/
 
 [![#Yazılım​​ #Mühendisliği​​ - Ders 4: Gereksinim Mühendisliği, İşlevsel & İşlevsel Olmayan Gereksinim](https://i.ytimg.com/vi_webp/EI6e_Q4YW5U/maxresdefault.webp)](https://www.youtube.com/watch?v=EI6e_Q4YW5U "#Yazılım​​ #Mühendisliği​​ - Ders 4: Gereksinim Mühendisliği, İşlevsel & İşlevsel Olmayan Gereksinim")
 

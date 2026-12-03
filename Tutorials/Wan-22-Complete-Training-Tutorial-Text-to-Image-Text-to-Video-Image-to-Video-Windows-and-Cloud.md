@@ -1,6 +1,7 @@
 # Wan 2.2 Complete Training Tutorial - Text to Image, Text to Video, Image to Video, Windows & Cloud
 
 ## Full tutorial link > https://www.youtube.com/watch?v=ocEkhAsPOs4
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/wan-2-2-complete-training-tutorial-text-to-image-text-to-video-image/
 
 [![Wan 2.2 Complete Training Tutorial - Text to Image, Text to Video, Image to Video, Windows & Cloud](https://img.youtube.com/vi/ocEkhAsPOs4/sddefault.jpg)](https://www.youtube.com/watch?v=ocEkhAsPOs4 "Wan 2.2 Complete Training Tutorial - Text to Image, Text to Video, Image to Video, Windows & Cloud")
 

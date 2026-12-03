@@ -1,6 +1,7 @@
 # Turn Your Photo and Voice Into a Talking Video on Your Own GPU With LongCat
 
 ## Full tutorial link > https://www.youtube.com/watch?v=6LkyNG0Xq9A
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/turn-your-photo-and-voice-into-a-talking-video-on-your-own-gpu-with/
 
 [![Turn Your Photo and Voice Into a Talking Video on Your Own GPU With LongCat](https://i.ytimg.com/vi_webp/6LkyNG0Xq9A/maxresdefault.webp)](https://www.youtube.com/watch?v=6LkyNG0Xq9A "Turn Your Photo and Voice Into a Talking Video on Your Own GPU With LongCat")
 

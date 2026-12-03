@@ -1,6 +1,7 @@
 # Ultimate RunPod Tutorial For Stable Diffusion - Automatic1111 - Data Transfers, Extensions, CivitAI
 
 ## Full tutorial link > https://www.youtube.com/watch?v=QN1vdGhjcRc
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/ultimate-runpod-tutorial-for-stable-diffusion-automatic1111-data/
 
 [![Ultimate RunPod Tutorial For Stable Diffusion - Automatic1111 - Data Transfers, Extensions, CivitAI](https://img.youtube.com/vi/QN1vdGhjcRc/sddefault.jpg)](https://www.youtube.com/watch?v=QN1vdGhjcRc "Ultimate RunPod Tutorial For Stable Diffusion - Automatic1111 - Data Transfers, Extensions, CivitAI")
 

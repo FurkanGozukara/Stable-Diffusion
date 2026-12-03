@@ -1,6 +1,7 @@
 # Now You Can Edit Word Documents and Excel Spreadsheets With Claude AI and Wan Training Has Arrived
 
 ## Full tutorial link > https://www.youtube.com/watch?v=6cH-6JaBMnM
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/give-claude-ai-your-raw-sales-data-get-a-full-report-and-excel-model/
 
 [![Now You Can Edit Word Documents and Excel Spreadsheets With Claude AI and Wan Training Has Arrived](https://img.youtube.com/vi/6cH-6JaBMnM/sddefault.jpg)](https://www.youtube.com/watch?v=6cH-6JaBMnM "Now You Can Edit Word Documents and Excel Spreadsheets With Claude AI and Wan Training Has Arrived")
 

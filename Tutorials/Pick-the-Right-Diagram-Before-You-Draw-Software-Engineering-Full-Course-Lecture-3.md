@@ -1,6 +1,7 @@
 # Pick the Right Diagram Before You Draw | Software Engineering Full Course, Lecture 3
 
 ## Full tutorial link > https://www.youtube.com/watch?v=0zo0d3tKydU
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/pick-the-right-diagram-before-you-draw-software-engineering-full/
 
 [![Pick the Right Diagram Before You Draw | Software Engineering Full Course, Lecture 3](https://i.ytimg.com/vi_webp/0zo0d3tKydU/maxresdefault.webp)](https://www.youtube.com/watch?v=0zo0d3tKydU "Pick the Right Diagram Before You Draw | Software Engineering Full Course, Lecture 3")
 

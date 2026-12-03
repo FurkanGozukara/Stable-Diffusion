@@ -1,6 +1,7 @@
 # How to Publish an ASP .NET Core 6 Website / APP on a Windows OS and Fix Database Connection Problem
 
 ## Full tutorial link > https://www.youtube.com/watch?v=9xoIEbVdiZc
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/asp-net-core-6-app-works-in-debug-but-fails-after-publishing-to-iis/
 
 [![How to Publish an ASP .NET Core 6 Website / APP on a Windows OS and Fix Database Connection Problem](https://img.youtube.com/vi/9xoIEbVdiZc/sddefault.jpg)](https://www.youtube.com/watch?v=9xoIEbVdiZc "How to Publish an ASP .NET Core 6 Website / APP on a Windows OS and Fix Database Connection Problem")
 

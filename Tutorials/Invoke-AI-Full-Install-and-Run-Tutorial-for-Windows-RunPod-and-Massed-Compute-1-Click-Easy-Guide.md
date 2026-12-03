@@ -1,6 +1,7 @@
 # Invoke AI Full Install and Run Tutorial for Windows, RunPod and Massed Compute - 1-Click Easy Guide
 
 ## Full tutorial link > https://www.youtube.com/watch?v=BuxFBYAUGIY
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/your-own-ai-image-generator-on-windows-or-a-cloud-gpu-invoke-ai/
 
 [![Invoke AI Full Install and Run Tutorial for Windows, RunPod and Massed Compute - 1-Click Easy Guide](https://img.youtube.com/vi/BuxFBYAUGIY/sddefault.jpg)](https://www.youtube.com/watch?v=BuxFBYAUGIY "Invoke AI Full Install and Run Tutorial for Windows, RunPod and Massed Compute - 1-Click Easy Guide")
 

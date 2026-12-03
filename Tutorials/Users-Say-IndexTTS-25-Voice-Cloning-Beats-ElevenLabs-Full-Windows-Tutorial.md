@@ -1,6 +1,7 @@
 # Users Say IndexTTS 2.5 Voice Cloning Beats ElevenLabs | Full Windows Tutorial
 
 ## Full tutorial link > https://www.youtube.com/watch?v=jf5IlYaJvdc
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/make-your-voice-say-words-you-never-recorded-indextts-2-5-voice/
 
 [![Users Say IndexTTS 2.5 Voice Cloning Beats ElevenLabs | Full Windows Tutorial](https://i.ytimg.com/vi_webp/jf5IlYaJvdc/maxresdefault.webp)](https://www.youtube.com/watch?v=jf5IlYaJvdc "Users Say IndexTTS 2.5 Voice Cloning Beats ElevenLabs | Full Windows Tutorial")
 

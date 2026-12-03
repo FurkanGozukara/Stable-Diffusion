@@ -1,6 +1,7 @@
 # Turn Stakeholder Requests into Verifiable Requirements | Full Course, Lecture 2
 
 ## Full tutorial link > https://www.youtube.com/watch?v=wJibevFLxqg
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/turn-stakeholder-requests-into-verifiable-requirements-full-course/
 
 [![Turn Stakeholder Requests into Verifiable Requirements | Full Course, Lecture 2](https://i.ytimg.com/vi_webp/wJibevFLxqg/maxresdefault.webp)](https://www.youtube.com/watch?v=wJibevFLxqg "Turn Stakeholder Requests into Verifiable Requirements | Full Course, Lecture 2")
 

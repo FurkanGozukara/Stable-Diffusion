@@ -1,6 +1,7 @@
 # 1 MP vs 16 MP: See Every Whisker With MiniMax H3 Image in ComfyUI, Text to Image in 6 Steps
 
 ## Full tutorial link > https://www.youtube.com/watch?v=xCtDQOn2zWQ
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/minimax-h3-image-is-here-16-mp-images-and-edits-in-6-steps-running/
 
 [![1 MP vs 16 MP: See Every Whisker With MiniMax H3 Image in ComfyUI, Text to Image in 6 Steps](https://i.ytimg.com/vi/xCtDQOn2zWQ/maxresdefault.jpg)](https://www.youtube.com/watch?v=xCtDQOn2zWQ "1 MP vs 16 MP: See Every Whisker With MiniMax H3 Image in ComfyUI, Text to Image in 6 Steps")
 

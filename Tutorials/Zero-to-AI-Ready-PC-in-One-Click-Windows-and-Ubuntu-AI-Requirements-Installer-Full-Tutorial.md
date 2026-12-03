@@ -1,6 +1,7 @@
 # Zero to AI-Ready PC in One Click: Windows & Ubuntu AI Requirements Installer Full Tutorial
 
 ## Full tutorial link > https://www.youtube.com/watch?v=ptuLL0C72Ms
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/stop-installing-cuda-and-python-by-hand-one-click-gets-your-pc-ready/
 
 [![Zero to AI-Ready PC in One Click: Windows & Ubuntu AI Requirements Installer Full Tutorial](https://i.ytimg.com/vi_webp/ptuLL0C72Ms/maxresdefault.webp)](https://www.youtube.com/watch?v=ptuLL0C72Ms "Zero to AI-Ready PC in One Click: Windows & Ubuntu AI Requirements Installer Full Tutorial")
 

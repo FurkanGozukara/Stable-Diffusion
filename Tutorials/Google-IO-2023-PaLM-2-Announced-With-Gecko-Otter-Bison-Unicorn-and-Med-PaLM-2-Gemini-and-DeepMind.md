@@ -1,6 +1,7 @@
 # Google I/O 2023: PaLM 2 Announced With Gecko, Otter, Bison, Unicorn & Med-PaLM 2, Gemini & DeepMind
 
 ## Full tutorial link > https://www.youtube.com/watch?v=1UvUjTaJRz0
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/gemini-still-in-training-google-announces-palm-2-and-its-next-model/
 
 [![Google I/O 2023: PaLM 2 Announced With Gecko, Otter, Bison, Unicorn & Med-PaLM 2, Gemini & DeepMind](https://img.youtube.com/vi/1UvUjTaJRz0/sddefault.jpg)](https://www.youtube.com/watch?v=1UvUjTaJRz0 "Google I/O 2023: PaLM 2 Announced With Gecko, Otter, Bison, Unicorn & Med-PaLM 2, Gemini & DeepMind")
 

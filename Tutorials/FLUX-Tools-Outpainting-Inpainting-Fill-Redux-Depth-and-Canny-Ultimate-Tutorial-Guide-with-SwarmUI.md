@@ -1,6 +1,7 @@
 # FLUX Tools Outpainting, Inpainting (Fill), Redux, Depth & Canny Ultimate Tutorial Guide with SwarmUI
 
 ## Full tutorial link > https://www.youtube.com/watch?v=hewDdVJEqOQ
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/expand-any-image-beyond-its-edges-flux-1-fill-outpainting-and/
 
 [![FLUX Tools Outpainting, Inpainting (Fill), Redux, Depth & Canny Ultimate Tutorial Guide with SwarmUI](https://img.youtube.com/vi/hewDdVJEqOQ/sddefault.jpg)](https://www.youtube.com/watch?v=hewDdVJEqOQ "FLUX Tools Outpainting, Inpainting (Fill), Redux, Depth & Canny Ultimate Tutorial Guide with SwarmUI")
 

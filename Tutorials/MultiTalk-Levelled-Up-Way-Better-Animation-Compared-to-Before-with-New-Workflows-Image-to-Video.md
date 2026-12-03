@@ -1,6 +1,7 @@
 # MultiTalk Levelled Up - Way Better Animation Compared to Before with New Workflows - Image to Video
 
 ## Full tutorial link > https://www.youtube.com/watch?v=wgCtUeog41g
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/make-a-photo-sing-and-talk-multitalk-for-wan-2-1-with-upgraded/
 
 [![MultiTalk Levelled Up - Way Better Animation Compared to Before with New Workflows - Image to Video](https://img.youtube.com/vi/wgCtUeog41g/sddefault.jpg)](https://www.youtube.com/watch?v=wgCtUeog41g "MultiTalk Levelled Up - Way Better Animation Compared to Before with New Workflows - Image to Video")
 

@@ -1,6 +1,7 @@
 # Generative AI Full Course - Lecture 8: How ComfyUI Custom Nodes Work - Read a Node Pack's Code
 
 ## Full tutorial link > https://www.youtube.com/watch?v=RTVazGmuLJs
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/generative-ai-full-course-lecture-8-how-comfyui-custom-nodes-work/
 
 [![Generative AI Full Course - Lecture 8: How ComfyUI Custom Nodes Work - Read a Node Pack's Code](https://i.ytimg.com/vi_webp/RTVazGmuLJs/maxresdefault.webp)](https://www.youtube.com/watch?v=RTVazGmuLJs "Generative AI Full Course - Lecture 8: How ComfyUI Custom Nodes Work - Read a Node Pack's Code")
 

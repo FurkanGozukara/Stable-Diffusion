@@ -1,6 +1,7 @@
 # Don't Reinstall ComfyUI: Update ComfyUI, SwarmUI, Models and Presets the Right Way (V147)
 
 ## Full tutorial link > https://www.youtube.com/watch?v=sdD3--WbHZk
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/don-t-reinstall-comfyui-update-comfyui-swarmui-models-and-presets-the/
 
 [![Don't Reinstall ComfyUI: Update ComfyUI, SwarmUI, Models and Presets the Right Way (V147)](https://i.ytimg.com/vi_webp/sdD3--WbHZk/maxresdefault.webp)](https://www.youtube.com/watch?v=sdD3--WbHZk "Don't Reinstall ComfyUI: Update ComfyUI, SwarmUI, Models and Presets the Right Way (V147)")
 

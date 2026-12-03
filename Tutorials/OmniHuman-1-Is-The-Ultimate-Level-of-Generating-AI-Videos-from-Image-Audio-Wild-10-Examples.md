@@ -1,6 +1,7 @@
 # OmniHuman-1 Is The Ultimate Level of Generating AI Videos from Image + Audio - Wild 10 Examples
 
 ## Full tutorial link > https://www.youtube.com/watch?v=K7d3c8zLqpM
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/one-photo-audio-a-talking-human-video-omnihuman-1-research-demos-2025/
 
 [![OmniHuman-1 Is The Ultimate Level of Generating AI Videos from Image + Audio - Wild 10 Examples](https://img.youtube.com/vi/K7d3c8zLqpM/sddefault.jpg)](https://www.youtube.com/watch?v=K7d3c8zLqpM "OmniHuman-1 Is The Ultimate Level of Generating AI Videos from Image + Audio - Wild 10 Examples")
 

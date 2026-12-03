@@ -1,6 +1,7 @@
 # Google I/O 2024 - 🤯 Google AI Can Now Do YOUR CHORES! (Gemini AI Agents Revealed - 3/11
 
 ## Full tutorial link > https://www.youtube.com/watch?v=w7-znNfVeg8
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/google-i-o-2024-google-ai-can-now-do-your-chores-gemini-ai-agents/
 
 [![Google I/O 2024 - 🤯 Google AI Can Now Do YOUR CHORES! (Gemini AI Agents Revealed - 3/11](https://img.youtube.com/vi/w7-znNfVeg8/sddefault.jpg)](https://www.youtube.com/watch?v=w7-znNfVeg8 "Google I/O 2024 - 🤯 Google AI Can Now Do YOUR CHORES! (Gemini AI Agents Revealed - 3/11")
 

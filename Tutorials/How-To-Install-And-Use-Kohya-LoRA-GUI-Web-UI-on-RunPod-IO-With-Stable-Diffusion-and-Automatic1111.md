@@ -1,6 +1,7 @@
 # How To Install And Use Kohya LoRA GUI / Web UI on RunPod IO With Stable Diffusion & Automatic1111
 
 ## Full tutorial link > https://www.youtube.com/watch?v=3uzCNrQao3o
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/how-to-install-and-use-kohya-lora-gui-web-ui-on-runpod-io-with-stable/
 
 [![How To Install And Use Kohya LoRA GUI / Web UI on RunPod IO With Stable Diffusion & Automatic1111](https://img.youtube.com/vi/3uzCNrQao3o/sddefault.jpg)](https://www.youtube.com/watch?v=3uzCNrQao3o "How To Install And Use Kohya LoRA GUI / Web UI on RunPod IO With Stable Diffusion & Automatic1111")
 

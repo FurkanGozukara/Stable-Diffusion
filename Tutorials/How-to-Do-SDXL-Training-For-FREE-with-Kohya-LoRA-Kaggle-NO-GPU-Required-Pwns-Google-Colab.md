@@ -1,6 +1,7 @@
 # How to Do SDXL Training For FREE with Kohya LoRA - Kaggle - NO GPU Required - Pwns Google Colab
 
 ## Full tutorial link > https://www.youtube.com/watch?v=JF2P7BIUpIU
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/train-sdxl-on-your-own-face-for-free-no-gpu-needed-kohya-lora-on/
 
 [![How to Do SDXL Training For FREE with Kohya LoRA - Kaggle - NO GPU Required - Pwns Google Colab](https://img.youtube.com/vi/JF2P7BIUpIU/sddefault.jpg)](https://www.youtube.com/watch?v=JF2P7BIUpIU "How to Do SDXL Training For FREE with Kohya LoRA - Kaggle - NO GPU Required - Pwns Google Colab")
 

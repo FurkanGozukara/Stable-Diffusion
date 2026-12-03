@@ -1,6 +1,7 @@
 # #Yazılım​​ #Mühendisliği​​ - Ders 11: Güvenlik ve Güvenilebilirlik, Emniyet, Kullanılabilirlik
 
 ## Full tutorial link > https://www.youtube.com/watch?v=NYlwD4XScuQ
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/yazlm-muhendisligi-ders-11-guvenlik-ve-guvenilebilirlik-emniyet/
 
 [![#Yazılım​​ #Mühendisliği​​ - Ders 11: Güvenlik ve Güvenilebilirlik, Emniyet, Kullanılabilirlik](https://img.youtube.com/vi/NYlwD4XScuQ/sddefault.jpg)](https://www.youtube.com/watch?v=NYlwD4XScuQ "#Yazılım​​ #Mühendisliği​​ - Ders 11: Güvenlik ve Güvenilebilirlik, Emniyet, Kullanılabilirlik")
 

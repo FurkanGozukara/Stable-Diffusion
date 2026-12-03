@@ -1,6 +1,7 @@
 # Generative AI Full Course - Lecture 3: Civitai Models & Watercolor LoRAs in ComfyUI
 
 ## Full tutorial link > https://www.youtube.com/watch?v=A6s6Qhl9YBk
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/generative-ai-full-course-lecture-3-control-ai-images-with-prompts/
 
 [![Generative AI Full Course - Lecture 3: Civitai Models & Watercolor LoRAs in ComfyUI](https://i.ytimg.com/vi_webp/A6s6Qhl9YBk/maxresdefault.webp)](https://www.youtube.com/watch?v=A6s6Qhl9YBk "Generative AI Full Course - Lecture 3: Civitai Models & Watercolor LoRAs in ComfyUI")
 

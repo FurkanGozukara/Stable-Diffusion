@@ -1,6 +1,7 @@
 # Massive OpenAI Spring Update GPT-4o - Amazing New Features - All 22 Videos - RTX Super Res Upscaled
 
 ## Full tutorial link > https://www.youtube.com/watch?v=niYxlneRSk8
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/gpt-4o-launch-demos-from-may-2024-all-22-openai-spring-update-videos/
 
 [![Massive OpenAI Spring Update GPT-4o - Amazing New Features - All 22 Videos - RTX Super Res Upscaled](https://img.youtube.com/vi/niYxlneRSk8/sddefault.jpg)](https://www.youtube.com/watch?v=niYxlneRSk8 "Massive OpenAI Spring Update GPT-4o - Amazing New Features - All 22 Videos - RTX Super Res Upscaled")
 

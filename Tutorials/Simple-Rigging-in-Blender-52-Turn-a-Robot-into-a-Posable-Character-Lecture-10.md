@@ -1,6 +1,7 @@
 # Simple Rigging in Blender 5.2: Turn a Robot into a Posable Character | Lecture 10
 
 ## Full tutorial link > https://www.youtube.com/watch?v=-1j6Az8skZA
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/simple-rigging-in-blender-5-2-turn-a-robot-into-a-posable-character/
 
 [![Simple Rigging in Blender 5.2: Turn a Robot into a Posable Character | Lecture 10](https://i.ytimg.com/vi_webp/-1j6Az8skZA/maxresdefault.webp)](https://www.youtube.com/watch?v=-1j6Az8skZA "Simple Rigging in Blender 5.2: Turn a Robot into a Posable Character | Lecture 10")
 

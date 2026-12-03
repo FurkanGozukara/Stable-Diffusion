@@ -1,6 +1,7 @@
 # IDM-VTON: The Most Amazing Virtual Clothing Try On Application - RunPod - Massed Compute - Kaggle
 
 ## Full tutorial link > https://www.youtube.com/watch?v=LeHfgq_lAXU
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/idm-vton-the-most-amazing-virtual-clothing-try-on-application-runpod/
 
 [![IDM-VTON: The Most Amazing Virtual Clothing Try On Application - RunPod - Massed Compute - Kaggle](https://img.youtube.com/vi/LeHfgq_lAXU/sddefault.jpg)](https://www.youtube.com/watch?v=LeHfgq_lAXU "IDM-VTON: The Most Amazing Virtual Clothing Try On Application - RunPod - Massed Compute - Kaggle")
 

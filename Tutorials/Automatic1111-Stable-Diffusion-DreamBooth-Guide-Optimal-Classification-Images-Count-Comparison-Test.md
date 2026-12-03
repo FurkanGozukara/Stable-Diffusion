@@ -1,6 +1,7 @@
 # Automatic1111 Stable Diffusion DreamBooth Guide: Optimal Classification Images Count Comparison Test
 
 ## Full tutorial link > https://www.youtube.com/watch?v=Tb4IYIYm4os
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/automatic1111-stable-diffusion-dreambooth-guide-optimal/
 
 [![Automatic1111 Stable Diffusion DreamBooth Guide: Optimal Classification Images Count Comparison Test](https://img.youtube.com/vi/Tb4IYIYm4os/sddefault.jpg)](https://www.youtube.com/watch?v=Tb4IYIYm4os "Automatic1111 Stable Diffusion DreamBooth Guide: Optimal Classification Images Count Comparison Test")
 

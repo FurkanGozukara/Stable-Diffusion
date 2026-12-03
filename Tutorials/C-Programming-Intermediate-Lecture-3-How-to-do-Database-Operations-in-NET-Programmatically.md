@@ -1,6 +1,7 @@
 # C# Programming (Intermediate) - Lecture 3: How to do Database Operations in .NET (Programmatically)
 
 ## Full tutorial link > https://www.youtube.com/watch?v=ZC5IjQ8G0fU
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/c-programming-intermediate-lecture-3-how-to-do-database-operations-in/
 
 [![C# Programming (Intermediate) - Lecture 3: How to do Database Operations in .NET (Programmatically)](https://i.ytimg.com/vi/ZC5IjQ8G0fU/maxresdefault.jpg)](https://www.youtube.com/watch?v=ZC5IjQ8G0fU "C# Programming (Intermediate) - Lecture 3: How to do Database Operations in .NET (Programmatically)")
 

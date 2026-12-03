@@ -1,6 +1,7 @@
 # The ULTIMATE Guide to AI Voice Cloning: RVC WebUI (Zero to Hero)
 
 ## Full tutorial link > https://www.youtube.com/watch?v=ZRrzvD4wNys
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/the-ultimate-guide-to-ai-voice-cloning-rvc-webui-zero-to-hero/
 
 [![The ULTIMATE Guide to AI Voice Cloning: RVC WebUI (Zero to Hero)](https://github.com/user-attachments/assets/dfd4e350-5961-4ae5-83b5-7fa783169e9c)](https://www.youtube.com/watch?v=ZRrzvD4wNys "The ULTIMATE Guide to AI Voice Cloning: RVC WebUI (Zero to Hero)")
 

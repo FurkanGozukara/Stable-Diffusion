@@ -1,6 +1,7 @@
 # #Yazılım​​ #Mühendisliği​​ - Ders 8: Yazılım Testi, Geliştirme Testi, Test Odaklı Geliştirme
 
 ## Full tutorial link > https://www.youtube.com/watch?v=1KI5yfMeMoY
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/yazlm-muhendisligi-ders-8-yazlm-testi-gelistirme-testi-test-odakl/
 
 [![#Yazılım​​ #Mühendisliği​​ - Ders 8: Yazılım Testi, Geliştirme Testi, Test Odaklı Geliştirme](https://i.ytimg.com/vi_webp/1KI5yfMeMoY/maxresdefault.webp)](https://www.youtube.com/watch?v=1KI5yfMeMoY "#Yazılım​​ #Mühendisliği​​ - Ders 8: Yazılım Testi, Geliştirme Testi, Test Odaklı Geliştirme")
 

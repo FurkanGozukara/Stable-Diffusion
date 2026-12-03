@@ -1,6 +1,7 @@
 # #AI & #ML Lecture 15: Unsupervised Learning, Clustering Algorithms, Hierarchical Clustering, K-Means
 
 ## Full tutorial link > https://www.youtube.com/watch?v=mwUoRp9aJd4
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/ai-ml-lecture-15-unsupervised-learning-clustering-algorithms/
 
 [![#AI & #ML Lecture 15: Unsupervised Learning, Clustering Algorithms, Hierarchical Clustering, K-Means](https://i.ytimg.com/vi_webp/mwUoRp9aJd4/maxresdefault.webp)](https://www.youtube.com/watch?v=mwUoRp9aJd4 "#AI & #ML Lecture 15: Unsupervised Learning, Clustering Algorithms, Hierarchical Clustering, K-Means")
 

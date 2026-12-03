@@ -1,6 +1,7 @@
 # Ice Cream, Pizza and Burger Ads at 16 MP With Exact Text: MiniMax H3 Image in SwarmUI
 
 ## Full tutorial link > https://www.youtube.com/watch?v=hXWmevpFbzg
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/minimax-h3-image-is-here-for-swarmui-real-16-mp-ai-images-and-photo/
 
 [![Ice Cream, Pizza and Burger Ads at 16 MP With Exact Text: MiniMax H3 Image in SwarmUI](https://i.ytimg.com/vi/hXWmevpFbzg/maxresdefault.jpg)](https://www.youtube.com/watch?v=hXWmevpFbzg "Ice Cream, Pizza and Burger Ads at 16 MP With Exact Text: MiniMax H3 Image in SwarmUI")
 

@@ -1,6 +1,7 @@
 # ComfyUI Tutorial - How to Install ComfyUI on Windows, RunPod & Google Colab | Stable Diffusion SDXL
 
 ## Full tutorial link > https://www.youtube.com/watch?v=FnMHbhvWUhE
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/comfyui-for-beginners-2023-install-it-and-run-sdxl-on-your-pc-free/
 
 [![ComfyUI Tutorial - How to Install ComfyUI on Windows, RunPod & Google Colab | Stable Diffusion SDXL](https://img.youtube.com/vi/FnMHbhvWUhE/sddefault.jpg)](https://www.youtube.com/watch?v=FnMHbhvWUhE "ComfyUI Tutorial - How to Install ComfyUI on Windows, RunPod & Google Colab | Stable Diffusion SDXL")
 

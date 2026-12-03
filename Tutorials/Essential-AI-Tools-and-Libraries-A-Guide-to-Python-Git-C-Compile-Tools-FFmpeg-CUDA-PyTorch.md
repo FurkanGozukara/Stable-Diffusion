@@ -1,6 +1,7 @@
 # Essential AI Tools and Libraries: A Guide to Python, Git, C++ Compile Tools, FFmpeg, CUDA, PyTorch
 
 ## Full tutorial link > https://www.youtube.com/watch?v=-NjNy7afOQ0
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/fix-microsoft-visual-c-14-0-or-greater-is-required-and-other-ai/
 
 [![Essential AI Tools and Libraries: A Guide to Python, Git, C++ Compile Tools, FFmpeg, CUDA, PyTorch](https://img.youtube.com/vi/-NjNy7afOQ0/sddefault.jpg)](https://www.youtube.com/watch?v=-NjNy7afOQ0 "Essential AI Tools and Libraries: A Guide to Python, Git, C++ Compile Tools, FFmpeg, CUDA, PyTorch")
 

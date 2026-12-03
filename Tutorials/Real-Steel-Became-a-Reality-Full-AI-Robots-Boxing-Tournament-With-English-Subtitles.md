@@ -1,6 +1,7 @@
 # Real Steel Became a Reality - Full AI Robots Boxing Tournament - With English Subtitles
 
 ## Full tutorial link > https://www.youtube.com/watch?v=fw2yezpn_bo
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/who-wins-when-ai-robots-box-cmg-world-robot-competition-mecha/
 
 [![Real Steel Became a Reality - Full AI Robots Boxing Tournament - With English Subtitles](https://img.youtube.com/vi/fw2yezpn_bo/sddefault.jpg)](https://www.youtube.com/watch?v=fw2yezpn_bo "Real Steel Became a Reality - Full AI Robots Boxing Tournament - With English Subtitles")
 

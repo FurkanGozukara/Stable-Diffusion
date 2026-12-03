@@ -1,6 +1,7 @@
 # C# Programming (Intermediate) - Lecture 14: Globally Logging Exceptions, Multi-Threaded Web Crawler
 
 ## Full tutorial link > https://www.youtube.com/watch?v=PQ1N-rXn7Vk
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/c-programming-intermediate-lecture-14-globally-logging-exceptions/
 
 [![C# Programming (Intermediate) - Lecture 14: Globally Logging Exceptions, Multi-Threaded Web Crawler](https://img.youtube.com/vi/PQ1N-rXn7Vk/sddefault.jpg)](https://www.youtube.com/watch?v=PQ1N-rXn7Vk "C# Programming (Intermediate) - Lecture 14: Globally Logging Exceptions, Multi-Threaded Web Crawler")
 

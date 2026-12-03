@@ -1,6 +1,7 @@
 # ASP.NET Core 5 - MVC - Bootstrap - Responsive Web Programming - Lecture 2 : Views and Controllers
 
 ## Full tutorial link > https://www.youtube.com/watch?v=Nh3d_EG-wAk
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/asp-net-core-5-mvc-bootstrap-responsive-web-programming-lecture-2/
 
 [![ASP.NET Core 5 - MVC - Bootstrap - Responsive Web Programming - Lecture 2 : Views and Controllers](https://i.ytimg.com/vi/Nh3d_EG-wAk/maxresdefault.jpg)](https://www.youtube.com/watch?v=Nh3d_EG-wAk "ASP.NET Core 5 - MVC - Bootstrap - Responsive Web Programming - Lecture 2 : Views and Controllers")
 

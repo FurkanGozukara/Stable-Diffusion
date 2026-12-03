@@ -1,6 +1,7 @@
 # How to Debug Your Python Code Properly by Using Visual Studio Community 2023 - Python Debugging
 
 ## Full tutorial link > https://www.youtube.com/watch?v=eWN4Ng08Y4U
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/can-t-find-the-bug-in-your-python-code-debug-it-step-by-step-in/
 
 [![How to Debug Your Python Code Properly by Using Visual Studio Community 2023 - Python Debugging](https://img.youtube.com/vi/eWN4Ng08Y4U/sddefault.jpg)](https://www.youtube.com/watch?v=eWN4Ng08Y4U "How to Debug Your Python Code Properly by Using Visual Studio Community 2023 - Python Debugging")
 

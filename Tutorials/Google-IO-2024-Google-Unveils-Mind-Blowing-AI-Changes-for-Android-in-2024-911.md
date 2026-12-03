@@ -1,6 +1,7 @@
 # Google I/O 2024 - Google Unveils Mind-Blowing AI Changes for Android in 2024 - 9/11
 
 ## Full tutorial link > https://www.youtube.com/watch?v=DFkYs6_PKhM
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/android-reimagined-with-gemini-at-the-core-circle-to-search-gemini/
 
 [![Google I/O 2024 - Google Unveils Mind-Blowing AI Changes for Android in 2024 - 9/11](https://img.youtube.com/vi/DFkYs6_PKhM/sddefault.jpg)](https://www.youtube.com/watch?v=DFkYs6_PKhM "Google I/O 2024 - Google Unveils Mind-Blowing AI Changes for Android in 2024 - 9/11")
 

@@ -1,6 +1,7 @@
 # Solid Principles Full Tutorial In C# - Interview Answers - Design Patterns In .NET - Coding Examples
 
 ## Full tutorial link > https://www.youtube.com/watch?v=034zM9MQdkU
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/solid-principles-full-tutorial-in-c-interview-answers-design-patterns/
 
 [![Solid Principles Full Tutorial In C# - Interview Answers - Design Patterns In .NET - Coding Examples](https://img.youtube.com/vi/034zM9MQdkU/sddefault.jpg)](https://www.youtube.com/watch?v=034zM9MQdkU "Solid Principles Full Tutorial In C# - Interview Answers - Design Patterns In .NET - Coding Examples")
 

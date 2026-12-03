@@ -1,6 +1,7 @@
 # Code Generation and Architecture Enforcement with Metalama
 
 ## Full tutorial link > https://www.youtube.com/watch?v=DJDFXWRRuNQ
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/stop-writing-boilerplate-c-metalama-generates-repetitive-net-code-at/
 
 [![Code Generation and Architecture Enforcement with Metalama](https://img.youtube.com/vi/DJDFXWRRuNQ/sddefault.jpg)](https://www.youtube.com/watch?v=DJDFXWRRuNQ "Code Generation and Architecture Enforcement with Metalama")
 

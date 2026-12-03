@@ -1,6 +1,7 @@
 # Voicebox From Meta AI Gonna Change Voice Generation & Editing Forever - Can Eliminate ElevenLabs
 
 ## Full tutorial link > https://www.youtube.com/watch?v=STpc8otMN2M
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/meta-ai-voicebox-2023-fix-misspoken-words-in-a-recording-without-re/
 
 [![Voicebox From Meta AI Gonna Change Voice Generation & Editing Forever - Can Eliminate ElevenLabs](https://img.youtube.com/vi/STpc8otMN2M/sddefault.jpg)](https://www.youtube.com/watch?v=STpc8otMN2M "Voicebox From Meta AI Gonna Change Voice Generation & Editing Forever - Can Eliminate ElevenLabs")
 

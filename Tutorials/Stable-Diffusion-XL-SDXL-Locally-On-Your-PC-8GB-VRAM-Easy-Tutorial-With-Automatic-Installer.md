@@ -1,6 +1,7 @@
 # Stable Diffusion XL (SDXL) Locally On Your PC - 8GB VRAM - Easy Tutorial With Automatic Installer
 
 ## Full tutorial link > https://www.youtube.com/watch?v=__7VNmnn5iU
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/run-sdxl-on-your-own-pc-with-only-8-gb-vram-local-install-tutorial/
 
 [![Stable Diffusion XL (SDXL) Locally On Your PC - 8GB VRAM - Easy Tutorial With Automatic Installer](https://img.youtube.com/vi/__7VNmnn5iU/sddefault.jpg)](https://www.youtube.com/watch?v=__7VNmnn5iU "Stable Diffusion XL (SDXL) Locally On Your PC - 8GB VRAM - Easy Tutorial With Automatic Installer")
 

@@ -1,6 +1,7 @@
 # Zoom In at 16 MP: A Real Ratchet Instead of a Fake Tool With the New MiniMax H3 Image Preset
 
 ## Full tutorial link > https://www.youtube.com/watch?v=0EkDXouIiDA
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/new-minimax-h3-image-preset-makes-details-massively-better-in-comfyui/
 
 [![Zoom In at 16 MP: A Real Ratchet Instead of a Fake Tool With the New MiniMax H3 Image Preset](https://i.ytimg.com/vi_webp/0EkDXouIiDA/maxresdefault.webp)](https://www.youtube.com/watch?v=0EkDXouIiDA "Zoom In at 16 MP: A Real Ratchet Instead of a Fake Tool With the New MiniMax H3 Image Preset")
 

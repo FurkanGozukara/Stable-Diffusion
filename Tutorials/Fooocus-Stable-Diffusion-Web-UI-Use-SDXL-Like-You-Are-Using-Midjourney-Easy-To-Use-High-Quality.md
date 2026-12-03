@@ -1,6 +1,7 @@
 # Fooocus Stable Diffusion Web UI - Use SDXL Like You Are Using Midjourney - Easy To Use High Quality
 
 ## Full tutorial link > https://www.youtube.com/watch?v=jHTkVm2mcfs
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/fooocus-stable-diffusion-web-ui-use-sdxl-like-you-are-using/
 
 [![Fooocus Stable Diffusion Web UI - Use SDXL Like You Are Using Midjourney - Easy To Use High Quality](https://img.youtube.com/vi/jHTkVm2mcfs/sddefault.jpg)](https://www.youtube.com/watch?v=jHTkVm2mcfs "Fooocus Stable Diffusion Web UI - Use SDXL Like You Are Using Midjourney - Easy To Use High Quality")
 

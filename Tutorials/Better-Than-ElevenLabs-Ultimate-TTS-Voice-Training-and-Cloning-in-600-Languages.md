@@ -1,6 +1,7 @@
 # Better Than ElevenLabs? Ultimate TTS Voice Training & Cloning in 600+ Languages
 
 ## Full tutorial link > https://www.youtube.com/watch?v=ivppvgjqAtg
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/i-trained-my-own-ai-voice-on-my-pc-and-users-rate-it-above-elevenlabs/
 
 [![Better Than ElevenLabs? Ultimate TTS Voice Training & Cloning in 600+ Languages](https://i.ytimg.com/vi_webp/ivppvgjqAtg/maxresdefault.webp)](https://www.youtube.com/watch?v=ivppvgjqAtg "Better Than ElevenLabs? Ultimate TTS Voice Training & Cloning in 600+ Languages")
 

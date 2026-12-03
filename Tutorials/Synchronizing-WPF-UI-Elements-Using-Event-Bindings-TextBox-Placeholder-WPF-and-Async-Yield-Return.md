@@ -1,6 +1,7 @@
 # Synchronizing WPF UI Elements Using Event Bindings, TextBox Placeholder WPF, and Async Yield Return
 
 ## Full tutorial link > https://www.youtube.com/watch?v=_sQv3WWtsNY
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/synchronizing-wpf-ui-elements-using-event-bindings-textbox/
 
 [![Synchronizing WPF UI Elements Using Event Bindings, TextBox Placeholder WPF, and Async Yield Return](https://img.youtube.com/vi/_sQv3WWtsNY/sddefault.jpg)](https://www.youtube.com/watch?v=_sQv3WWtsNY "Synchronizing WPF UI Elements Using Event Bindings, TextBox Placeholder WPF, and Async Yield Return")
 

@@ -1,6 +1,7 @@
 # How To Do Stable Diffusion LORA Training By Using Web UI On Different Models - Tested SD 1.5, SD 2.1
 
 ## Full tutorial link > https://www.youtube.com/watch?v=mfaqqL5yOO4
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/how-to-do-stable-diffusion-lora-training-by-using-web-ui-on-different/
 
 [![How To Do Stable Diffusion LORA Training By Using Web UI On Different Models - Tested SD 1.5, SD 2.1](https://img.youtube.com/vi/mfaqqL5yOO4/sddefault.jpg)](https://www.youtube.com/watch?v=mfaqqL5yOO4 "How To Do Stable Diffusion LORA Training By Using Web UI On Different Models - Tested SD 1.5, SD 2.1")
 

@@ -1,6 +1,7 @@
 # ComfyUI Biggest Frontend Update Since June, Subgraph, New Manager UI, Mini Map and More
 
 ## Full tutorial link > https://www.youtube.com/watch?v=Dnk_Vsd95Nc
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/tame-messy-comfyui-workflows-with-subgraphs-the-0-3-51-frontend/
 
 [![ComfyUI Biggest Frontend Update Since June, Subgraph, New Manager UI, Mini Map and More](https://img.youtube.com/vi/Dnk_Vsd95Nc/sddefault.jpg)](https://www.youtube.com/watch?v=Dnk_Vsd95Nc "ComfyUI Biggest Frontend Update Since June, Subgraph, New Manager UI, Mini Map and More")
 

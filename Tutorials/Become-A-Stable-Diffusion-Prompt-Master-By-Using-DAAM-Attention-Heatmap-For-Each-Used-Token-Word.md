@@ -1,6 +1,7 @@
 # Become A Stable Diffusion Prompt Master By Using DAAM - Attention Heatmap For Each Used Token - Word
 
 ## Full tutorial link > https://www.youtube.com/watch?v=XiKyEKJrTLQ
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/become-a-stable-diffusion-prompt-master-by-using-daam-attention/
 
 [![Become A Stable Diffusion Prompt Master By Using DAAM - Attention Heatmap For Each Used Token - Word](https://img.youtube.com/vi/XiKyEKJrTLQ/sddefault.jpg)](https://www.youtube.com/watch?v=XiKyEKJrTLQ "Become A Stable Diffusion Prompt Master By Using DAAM - Attention Heatmap For Each Used Token - Word")
 

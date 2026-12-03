@@ -1,6 +1,7 @@
 # Zero to Hero Stable Diffusion 3 Tutorial with Amazing SwarmUI SD Web UI that Utilizes ComfyUI
 
 ## Full tutorial link > https://www.youtube.com/watch?v=HKX8_F1Er_w
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/zero-to-hero-stable-diffusion-3-tutorial-with-amazing-swarmui-sd-web/
 
 [![Zero to Hero Stable Diffusion 3 Tutorial with Amazing SwarmUI SD Web UI that Utilizes ComfyUI](https://img.youtube.com/vi/HKX8_F1Er_w/sddefault.jpg)](https://www.youtube.com/watch?v=HKX8_F1Er_w "Zero to Hero Stable Diffusion 3 Tutorial with Amazing SwarmUI SD Web UI that Utilizes ComfyUI")
 

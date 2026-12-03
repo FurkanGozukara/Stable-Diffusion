@@ -1,6 +1,7 @@
 # Build Better Blender Shaders: Nodes, Mapping and Reusable Material Groups | Lecture 5
 
 ## Full tutorial link > https://www.youtube.com/watch?v=yW_8-3yHAjU
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/build-better-blender-shaders-nodes-mapping-and-reusable-material/
 
 [![Build Better Blender Shaders: Nodes, Mapping and Reusable Material Groups | Lecture 5](https://i.ytimg.com/vi_webp/yW_8-3yHAjU/maxresdefault.webp)](https://www.youtube.com/watch?v=yW_8-3yHAjU "Build Better Blender Shaders: Nodes, Mapping and Reusable Material Groups | Lecture 5")
 

@@ -1,6 +1,7 @@
 # Forget Suno: Run the Ultimate AI Music Studio LOCALLY (100% Free)
 
 ## Full tutorial link > https://www.youtube.com/watch?v=9C_6qNKjgpA
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/this-new-all-in-one-ai-audio-app-changes-everything/
 
 [![Forget Suno: Run the Ultimate AI Music Studio LOCALLY (100% Free)](https://i.ytimg.com/vi/9C_6qNKjgpA/maxresdefault.jpg)](https://www.youtube.com/watch?v=9C_6qNKjgpA "Forget Suno: Run the Ultimate AI Music Studio LOCALLY (100% Free)")
 

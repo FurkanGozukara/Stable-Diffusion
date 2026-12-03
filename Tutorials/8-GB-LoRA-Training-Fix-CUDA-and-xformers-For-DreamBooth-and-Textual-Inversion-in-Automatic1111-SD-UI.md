@@ -1,6 +1,7 @@
 # 8 GB LoRA Training - Fix CUDA & xformers For DreamBooth and Textual Inversion in Automatic1111 SD UI
 
 ## Full tutorial link > https://www.youtube.com/watch?v=O01BrQwOd-Q
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/8-gb-lora-training-fix-cuda-xformers-for-dreambooth-and-textual/
 
 [![8 GB LoRA Training - Fix CUDA & xformers For DreamBooth and Textual Inversion in Automatic1111 SD UI](https://img.youtube.com/vi/O01BrQwOd-Q/sddefault.jpg)](https://www.youtube.com/watch?v=O01BrQwOd-Q "8 GB LoRA Training - Fix CUDA & xformers For DreamBooth and Textual Inversion in Automatic1111 SD UI")
 

@@ -1,6 +1,7 @@
 # Roll Back to v1? It Can't Read the 300 New Records | Software Engineering Full Course, Lecture 10
 
 ## Full tutorial link > https://www.youtube.com/watch?v=JY5ktB31Evo
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/roll-back-to-v1-it-can-t-read-the-300-new-records-software/
 
 [![Roll Back to v1? It Can't Read the 300 New Records | Software Engineering Full Course, Lecture 10](https://i.ytimg.com/vi_webp/JY5ktB31Evo/maxresdefault.webp)](https://www.youtube.com/watch?v=JY5ktB31Evo "Roll Back to v1? It Can't Read the 300 New Records | Software Engineering Full Course, Lecture 10")
 

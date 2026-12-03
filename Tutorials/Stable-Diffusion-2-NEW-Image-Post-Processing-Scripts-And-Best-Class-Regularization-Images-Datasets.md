@@ -1,6 +1,7 @@
 # Stable Diffusion 2 NEW Image Post Processing Scripts And Best Class / Regularization Images Datasets
 
 ## Full tutorial link > https://www.youtube.com/watch?v=olX1mySE8HA
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/double-faces-in-your-stable-diffusion-images-2-scripts-sort-them-out/
 
 [![Stable Diffusion 2 NEW Image Post Processing Scripts And Best Class / Regularization Images Datasets](https://img.youtube.com/vi/olX1mySE8HA/sddefault.jpg)](https://www.youtube.com/watch?v=olX1mySE8HA "Stable Diffusion 2 NEW Image Post Processing Scripts And Best Class / Regularization Images Datasets")
 

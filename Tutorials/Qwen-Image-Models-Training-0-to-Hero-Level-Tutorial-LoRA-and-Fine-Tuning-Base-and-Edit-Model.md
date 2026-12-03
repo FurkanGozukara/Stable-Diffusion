@@ -1,6 +1,7 @@
 # Qwen Image Models Training - 0 to Hero Level Tutorial - LoRA & Fine Tuning - Base & Edit Model
 
 ## Full tutorial link > https://www.youtube.com/watch?v=DPX3eBTuO_Y
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/qwen-image-models-training-0-to-hero-level-tutorial-lora-fine-tuning/
 
 [![Qwen Image Models Training - 0 to Hero Level Tutorial - LoRA & Fine Tuning - Base & Edit Model](https://img.youtube.com/vi/DPX3eBTuO_Y/sddefault.jpg)](https://www.youtube.com/watch?v=DPX3eBTuO_Y "Qwen Image Models Training - 0 to Hero Level Tutorial - LoRA & Fine Tuning - Base & Edit Model")
 

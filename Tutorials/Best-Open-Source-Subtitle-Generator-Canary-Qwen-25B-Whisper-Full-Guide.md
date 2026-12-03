@@ -1,6 +1,7 @@
 # Best Open Source Subtitle Generator? Canary Qwen 2.5B + Whisper Full Guide
 
 ## Full tutorial link > https://www.youtube.com/watch?v=4lAk6sf1qF8
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/the-new-best-ai-subtitle-model-canary-qwen-2-5b-tested-against/
 
 [![Best Open Source Subtitle Generator? Canary Qwen 2.5B + Whisper Full Guide](https://img.youtube.com/vi/4lAk6sf1qF8/sddefault.jpg)](https://www.youtube.com/watch?v=4lAk6sf1qF8 "Best Open Source Subtitle Generator? Canary Qwen 2.5B + Whisper Full Guide")
 

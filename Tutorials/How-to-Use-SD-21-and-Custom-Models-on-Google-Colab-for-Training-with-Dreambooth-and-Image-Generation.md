@@ -1,6 +1,7 @@
 # How to Use SD 2.1 & Custom Models on Google Colab for Training with Dreambooth & Image Generation
 
 ## Full tutorial link > https://www.youtube.com/watch?v=2yGGorOxtbA
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/how-to-use-sd-2-1-custom-models-on-google-colab-for-training-with/
 
 [![How to Use SD 2.1 & Custom Models on Google Colab for Training with Dreambooth & Image Generation](https://img.youtube.com/vi/2yGGorOxtbA/sddefault.jpg)](https://www.youtube.com/watch?v=2yGGorOxtbA "How to Use SD 2.1 & Custom Models on Google Colab for Training with Dreambooth & Image Generation")
 

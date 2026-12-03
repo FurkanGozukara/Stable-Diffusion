@@ -1,6 +1,7 @@
 # C# Programming (Intermediate) - Lecture 13: Stack, Heap, Value vs Reference Type, Generics, Events
 
 ## Full tutorial link > https://www.youtube.com/watch?v=vjCdeJyO7kU
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/c-programming-intermediate-lecture-13-stack-heap-value-vs-reference/
 
 [![C# Programming (Intermediate) - Lecture 13: Stack, Heap, Value vs Reference Type, Generics, Events](https://i.ytimg.com/vi/vjCdeJyO7kU/maxresdefault.jpg)](https://www.youtube.com/watch?v=vjCdeJyO7kU "C# Programming (Intermediate) - Lecture 13: Stack, Heap, Value vs Reference Type, Generics, Events")
 

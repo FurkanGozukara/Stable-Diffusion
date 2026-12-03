@@ -1,6 +1,7 @@
 # SECourses LeVo Song Generator Upgraded to Next Level - Massive VRAM and Quality Improvements
 
 ## Full tutorial link > https://www.youtube.com/watch?v=t_uJ50LZVss
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/this-whole-song-was-made-by-ai-on-my-pc-levo-2-song-generator-with/
 
 [![SECourses LeVo Song Generator Upgraded to Next Level - Massive VRAM and Quality Improvements](https://i.ytimg.com/vi/t_uJ50LZVss/maxresdefault.jpg)](https://www.youtube.com/watch?v=t_uJ50LZVss "SECourses LeVo Song Generator Upgraded to Next Level - Massive VRAM and Quality Improvements")
 

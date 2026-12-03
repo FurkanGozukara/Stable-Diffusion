@@ -1,6 +1,7 @@
 # #Yazılım​​ #Mühendisliği​​ - Ders 10: Sosyoteknik Sistemler, Sistem Mühendisliği, Sistem Geliştirme
 
 ## Full tutorial link > https://www.youtube.com/watch?v=F8gvDDBi4l0
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/yazlm-muhendisligi-ders-10-sosyoteknik-sistemler-sistem-muhendisligi/
 
 [![#Yazılım​​ #Mühendisliği​​ - Ders 10: Sosyoteknik Sistemler, Sistem Mühendisliği, Sistem Geliştirme](https://i.ytimg.com/vi_webp/F8gvDDBi4l0/maxresdefault.webp)](https://www.youtube.com/watch?v=F8gvDDBi4l0 "#Yazılım​​ #Mühendisliği​​ - Ders 10: Sosyoteknik Sistemler, Sistem Mühendisliği, Sistem Geliştirme")
 

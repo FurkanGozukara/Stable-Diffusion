@@ -1,6 +1,7 @@
 # TOP SECRET: META AI's Mind-Blowing ROBOT Workers Revealed!
 
 ## Full tutorial link > https://www.youtube.com/watch?v=hYcnA9E1xw8
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/meta-ai-s-robot-fetches-objects-from-plain-english-commands-2023/
 
 [![TOP SECRET: META AI's Mind-Blowing ROBOT Workers Revealed!](https://img.youtube.com/vi/hYcnA9E1xw8/sddefault.jpg)](https://www.youtube.com/watch?v=hYcnA9E1xw8 "TOP SECRET: META AI's Mind-Blowing ROBOT Workers Revealed!")
 

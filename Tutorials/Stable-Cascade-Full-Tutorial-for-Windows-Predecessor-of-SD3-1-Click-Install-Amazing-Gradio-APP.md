@@ -1,6 +1,7 @@
 # Stable Cascade Full Tutorial for Windows - Predecessor of SD3 - 1-Click Install Amazing Gradio APP
 
 ## Full tutorial link > https://www.youtube.com/watch?v=q0cYhalUUsc
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/stable-cascade-runs-on-a-5-gb-gpu-stability-ai-s-2024-image-model-on/
 
 [![Stable Cascade Full Tutorial for Windows - Predecessor of SD3 - 1-Click Install Amazing Gradio APP](https://img.youtube.com/vi/q0cYhalUUsc/sddefault.jpg)](https://www.youtube.com/watch?v=q0cYhalUUsc "Stable Cascade Full Tutorial for Windows - Predecessor of SD3 - 1-Click Install Amazing Gradio APP")
 

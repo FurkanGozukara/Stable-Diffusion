@@ -1,6 +1,7 @@
 # #Software #Engineering - Lecture 14: Security Engineering, Management, Risk Assessment & Design
 
 ## Full tutorial link > https://www.youtube.com/watch?v=eS1U8Qrgcg4
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/software-engineering-lecture-14-security-engineering-management-risk/
 
 [![#Software #Engineering - Lecture 14: Security Engineering, Management, Risk Assessment & Design](https://i.ytimg.com/vi_webp/eS1U8Qrgcg4/maxresdefault.webp)](https://www.youtube.com/watch?v=eS1U8Qrgcg4 "#Software #Engineering - Lecture 14: Security Engineering, Management, Risk Assessment & Design")
 

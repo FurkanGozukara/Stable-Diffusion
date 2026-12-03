@@ -1,6 +1,7 @@
 # How to Automate Image Processing in Photoshop By Recording Actions and Batch Scripts
 
 ## Full tutorial link > https://www.youtube.com/watch?v=j3BeppKuYu4
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/stop-editing-images-one-by-one-automate-a-whole-folder-with-photoshop/
 
 [![How to Automate Image Processing in Photoshop By Recording Actions and Batch Scripts](https://img.youtube.com/vi/j3BeppKuYu4/sddefault.jpg)](https://www.youtube.com/watch?v=j3BeppKuYu4 "How to Automate Image Processing in Photoshop By Recording Actions and Batch Scripts")
 

@@ -1,6 +1,7 @@
 # Blender Volumetric Lighting: Haze, Light Beams and Depth of Field Explained | Lecture 7
 
 ## Full tutorial link > https://www.youtube.com/watch?v=03T-CArVSW4
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/blender-volumetric-lighting-haze-light-beams-and-depth-of-field/
 
 [![Blender Volumetric Lighting: Haze, Light Beams and Depth of Field Explained | Lecture 7](https://i.ytimg.com/vi_webp/03T-CArVSW4/maxresdefault.webp)](https://www.youtube.com/watch?v=03T-CArVSW4 "Blender Volumetric Lighting: Haze, Light Beams and Depth of Field Explained | Lecture 7")
 

@@ -1,6 +1,7 @@
 # ASP.NET Core 5 - MVC - Bootstrap - Responsive Web Programming, Lecture 6: Routing, Attribute Routing
 
 ## Full tutorial link > https://www.youtube.com/watch?v=152Oyy96GpY
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/asp-net-core-5-mvc-bootstrap-responsive-web-programming-lecture-6/
 
 [![ASP.NET Core 5 - MVC - Bootstrap - Responsive Web Programming, Lecture 6: Routing, Attribute Routing](https://i.ytimg.com/vi/152Oyy96GpY/maxresdefault.jpg)](https://www.youtube.com/watch?v=152Oyy96GpY "ASP.NET Core 5 - MVC - Bootstrap - Responsive Web Programming, Lecture 6: Routing, Attribute Routing")
 

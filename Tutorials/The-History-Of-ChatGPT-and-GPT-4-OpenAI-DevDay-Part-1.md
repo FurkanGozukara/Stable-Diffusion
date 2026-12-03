@@ -1,6 +1,7 @@
 # The History Of ChatGPT & GPT-4 - OpenAI DevDay Part 1
 
 ## Full tutorial link > https://www.youtube.com/watch?v=ypZLlWMb6SA
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/about-100-million-weekly-chatgpt-users-in-its-first-year-the-openai/
 
 [![The History Of ChatGPT & GPT-4 - OpenAI DevDay Part 1](https://img.youtube.com/vi/ypZLlWMb6SA/sddefault.jpg)](https://www.youtube.com/watch?v=ypZLlWMb6SA "The History Of ChatGPT & GPT-4 - OpenAI DevDay Part 1")
 

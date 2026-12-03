@@ -1,6 +1,7 @@
 # How ChatGPT (LLMs) Works - Excellent Graphical Illustration Video
 
 ## Full tutorial link > https://www.youtube.com/watch?v=cigddCCLJRI
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/how-do-language-models-understand-a-sentence-self-attention-animated/
 
 [![How ChatGPT (LLMs) Works - Excellent Graphical Illustration Video](https://img.youtube.com/vi/cigddCCLJRI/sddefault.jpg)](https://www.youtube.com/watch?v=cigddCCLJRI "How ChatGPT (LLMs) Works - Excellent Graphical Illustration Video")
 

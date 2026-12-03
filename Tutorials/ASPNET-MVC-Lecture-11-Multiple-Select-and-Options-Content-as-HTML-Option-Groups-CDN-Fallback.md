@@ -1,6 +1,7 @@
 # ASP.NET - MVC - Lecture 11: Multiple Select & Options, Content as HTML, Option Groups, CDN Fallback
 
 ## Full tutorial link > https://www.youtube.com/watch?v=05VUaQ2zv1s
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/asp-net-mvc-lecture-11-multiple-select-options-content-as-html-option/
 
 [![ASP.NET - MVC - Lecture 11: Multiple Select & Options, Content as HTML, Option Groups, CDN Fallback](https://i.ytimg.com/vi_webp/05VUaQ2zv1s/maxresdefault.webp)](https://www.youtube.com/watch?v=05VUaQ2zv1s "ASP.NET - MVC - Lecture 11: Multiple Select & Options, Content as HTML, Option Groups, CDN Fallback")
 

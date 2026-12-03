@@ -1,6 +1,7 @@
 # 🤯 Build Your Own Custom GPT with ChatGPT - Tutorial - Upload Document As A Knowledge Base - EASY
 
 ## Full tutorial link > https://www.youtube.com/watch?v=Lbdu3Iq0_00
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/build-a-custom-gpt-without-writing-code-the-gpt-builder-demo-from/
 
 [![🤯 Build Your Own Custom GPT with ChatGPT - Tutorial - Upload Document As A Knowledge Base - EASY](https://img.youtube.com/vi/Lbdu3Iq0_00/sddefault.jpg)](https://www.youtube.com/watch?v=Lbdu3Iq0_00 "🤯 Build Your Own Custom GPT with ChatGPT - Tutorial - Upload Document As A Knowledge Base - EASY")
 

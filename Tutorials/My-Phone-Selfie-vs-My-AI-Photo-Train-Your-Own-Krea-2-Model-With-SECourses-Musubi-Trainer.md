@@ -1,6 +1,7 @@
 # My Phone Selfie vs My AI Photo: Train Your Own Krea 2 Model With SECourses Musubi Trainer
 
 ## Full tutorial link > https://www.youtube.com/watch?v=NMpPYpA0Vso
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/my-phone-selfie-vs-my-ai-photo-train-your-own-krea-2-model-with/
 
 [![My Phone Selfie vs My AI Photo: Train Your Own Krea 2 Model With SECourses Musubi Trainer](https://i.ytimg.com/vi/NMpPYpA0Vso/maxresdefault.jpg)](https://www.youtube.com/watch?v=NMpPYpA0Vso "My Phone Selfie vs My AI Photo: Train Your Own Krea 2 Model With SECourses Musubi Trainer")
 

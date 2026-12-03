@@ -1,6 +1,7 @@
 # Zero To Hero Stable Diffusion DreamBooth Tutorial By Using Automatic1111 Web UI - Ultra Detailed
 
 ## Full tutorial link > https://www.youtube.com/watch?v=Bdl-jWR3Ukc
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/zero-to-hero-stable-diffusion-dreambooth-tutorial-by-using/
 
 [![Zero To Hero Stable Diffusion DreamBooth Tutorial By Using Automatic1111 Web UI - Ultra Detailed](https://img.youtube.com/vi/Bdl-jWR3Ukc/sddefault.jpg)](https://www.youtube.com/watch?v=Bdl-jWR3Ukc "Zero To Hero Stable Diffusion DreamBooth Tutorial By Using Automatic1111 Web UI - Ultra Detailed")
 

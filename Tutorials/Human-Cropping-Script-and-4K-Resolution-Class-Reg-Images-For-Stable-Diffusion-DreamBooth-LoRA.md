@@ -1,6 +1,7 @@
 # Human Cropping Script & 4K+ Resolution Class / Reg Images For Stable Diffusion DreamBooth / LoRA
 
 ## Full tutorial link > https://www.youtube.com/watch?v=QTYX0tgA5ho
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/human-cropping-script-4k-resolution-class-reg-images-for-stable/
 
 [![Human Cropping Script & 4K+ Resolution Class / Reg Images For Stable Diffusion DreamBooth / LoRA](https://img.youtube.com/vi/QTYX0tgA5ho/sddefault.jpg)](https://www.youtube.com/watch?v=QTYX0tgA5ho "Human Cropping Script & 4K+ Resolution Class / Reg Images For Stable Diffusion DreamBooth / LoRA")
 

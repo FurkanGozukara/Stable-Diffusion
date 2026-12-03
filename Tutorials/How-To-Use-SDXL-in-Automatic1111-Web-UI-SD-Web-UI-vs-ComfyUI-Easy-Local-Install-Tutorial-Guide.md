@@ -1,6 +1,7 @@
 # How To Use SDXL in Automatic1111 Web UI - SD Web UI vs ComfyUI - Easy Local Install Tutorial / Guide
 
 ## Full tutorial link > https://www.youtube.com/watch?v=eY_v5IR4dUQ
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/automatic1111-vs-comfyui-for-sdxl-which-is-faster-speed-test-and-side/
 
 [![How To Use SDXL in Automatic1111 Web UI - SD Web UI vs ComfyUI - Easy Local Install Tutorial / Guide](https://img.youtube.com/vi/eY_v5IR4dUQ/sddefault.jpg)](https://www.youtube.com/watch?v=eY_v5IR4dUQ "How To Use SDXL in Automatic1111 Web UI - SD Web UI vs ComfyUI - Easy Local Install Tutorial / Guide")
 

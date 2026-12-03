@@ -1,6 +1,7 @@
 # Kingston NV2 M.2 NVMe SSD Review, Multiple Benchmarks and Speed Tests & VS SanDisk Ultra M.2 NVMe 3D
 
 ## Full tutorial link > https://www.youtube.com/watch?v=NwkC-wgcZ5M
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/kingston-nv2-m-2-nvme-ssd-review-multiple-benchmarks-and-speed-tests/
 
 [![Kingston NV2 M.2 NVMe SSD Review, Multiple Benchmarks and Speed Tests & VS SanDisk Ultra M.2 NVMe 3D](https://img.youtube.com/vi/NwkC-wgcZ5M/sddefault.jpg)](https://www.youtube.com/watch?v=NwkC-wgcZ5M "Kingston NV2 M.2 NVMe SSD Review, Multiple Benchmarks and Speed Tests & VS SanDisk Ultra M.2 NVMe 3D")
 

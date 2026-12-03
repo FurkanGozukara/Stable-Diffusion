@@ -1,6 +1,7 @@
 # How to use Stable Diffusion V2.1 and Different Models in the Web UI - SD 1.5 vs 2.1 vs Anything V3
 
 ## Full tutorial link > https://www.youtube.com/watch?v=aAyvsX-EpG4
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/how-to-use-stable-diffusion-v2-1-and-different-models-in-the-web-ui/
 
 [![How to use Stable Diffusion V2.1 and Different Models in the Web UI - SD 1.5 vs 2.1 vs Anything V3](https://img.youtube.com/vi/aAyvsX-EpG4/sddefault.jpg)](https://www.youtube.com/watch?v=aAyvsX-EpG4 "How to use Stable Diffusion V2.1 and Different Models in the Web UI - SD 1.5 vs 2.1 vs Anything V3")
 

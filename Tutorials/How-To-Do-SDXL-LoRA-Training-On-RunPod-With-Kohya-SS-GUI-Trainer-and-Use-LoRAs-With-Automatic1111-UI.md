@@ -1,6 +1,7 @@
 # How To Do SDXL LoRA Training On RunPod With Kohya SS GUI Trainer & Use LoRAs With Automatic1111 UI
 
 ## Full tutorial link > https://www.youtube.com/watch?v=-xEwaQ54DI4
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/train-an-sdxl-lora-in-2-hours-on-a-35-cent-per-hour-cloud-gpu-kohya/
 
 [![How To Do SDXL LoRA Training On RunPod With Kohya SS GUI Trainer & Use LoRAs With Automatic1111 UI](https://img.youtube.com/vi/-xEwaQ54DI4/sddefault.jpg)](https://www.youtube.com/watch?v=-xEwaQ54DI4 "How To Do SDXL LoRA Training On RunPod With Kohya SS GUI Trainer & Use LoRAs With Automatic1111 UI")
 

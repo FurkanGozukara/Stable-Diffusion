@@ -1,6 +1,7 @@
 # SwarmUI free Kaggle Account Notebook Full Tutorial - SD 1.5, SDXL, SD 3.5, FLUX, Hunyuan, SkyReels
 
 ## Full tutorial link > https://www.youtube.com/watch?v=VR1s7LxK5ZU
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/no-gpu-run-flux-and-sdxl-free-on-kaggle-with-swarmui-30-gpu-hours-a/
 
 [![SwarmUI free Kaggle Account Notebook Full Tutorial - SD 1.5, SDXL, SD 3.5, FLUX, Hunyuan, SkyReels](https://img.youtube.com/vi/VR1s7LxK5ZU/sddefault.jpg)](https://www.youtube.com/watch?v=VR1s7LxK5ZU "SwarmUI free Kaggle Account Notebook Full Tutorial - SD 1.5, SDXL, SD 3.5, FLUX, Hunyuan, SkyReels")
 

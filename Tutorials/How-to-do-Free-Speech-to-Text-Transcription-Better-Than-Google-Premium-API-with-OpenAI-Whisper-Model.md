@@ -1,6 +1,7 @@
 # How to do Free Speech-to-Text Transcription Better Than Google Premium API with OpenAI Whisper Model
 
 ## Full tutorial link > https://www.youtube.com/watch?v=msj3wuYf3d8
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/how-to-do-free-speech-to-text-transcription-better-than-google/
 
 [![How to do Free Speech-to-Text Transcription Better Than Google Premium API with OpenAI Whisper Model](https://img.youtube.com/vi/msj3wuYf3d8/sddefault.jpg)](https://www.youtube.com/watch?v=msj3wuYf3d8 "How to do Free Speech-to-Text Transcription Better Than Google Premium API with OpenAI Whisper Model")
 

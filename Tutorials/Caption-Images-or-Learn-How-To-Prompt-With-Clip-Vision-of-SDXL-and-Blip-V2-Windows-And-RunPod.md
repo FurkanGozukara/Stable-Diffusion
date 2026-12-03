@@ -1,6 +1,7 @@
 # Caption Images or Learn How To Prompt With Clip Vision of SDXL and Blip V2 - Windows And RunPod
 
 ## Full tutorial link > https://www.youtube.com/watch?v=PNA9p94JmtY
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/caption-images-or-learn-how-to-prompt-with-clip-vision-of-sdxl-and/
 
 [![Caption Images or Learn How To Prompt With Clip Vision of SDXL and Blip V2 - Windows And RunPod](https://img.youtube.com/vi/PNA9p94JmtY/sddefault.jpg)](https://www.youtube.com/watch?v=PNA9p94JmtY "Caption Images or Learn How To Prompt With Clip Vision of SDXL and Blip V2 - Windows And RunPod")
 

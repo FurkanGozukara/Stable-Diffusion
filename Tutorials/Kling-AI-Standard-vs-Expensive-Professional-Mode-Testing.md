@@ -1,6 +1,7 @@
 # Kling AI Standard vs Expensive Professional Mode Testing
 
 ## Full tutorial link > https://www.youtube.com/watch?v=OJc3QwJ3U1E
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/kling-ai-professional-vs-standard-mode-is-pro-worth-it-side-by-side/
 
 [![Kling AI Standard vs Expensive Professional Mode Testing](https://img.youtube.com/vi/OJc3QwJ3U1E/sddefault.jpg)](https://www.youtube.com/watch?v=OJc3QwJ3U1E "Kling AI Standard vs Expensive Professional Mode Testing")
 

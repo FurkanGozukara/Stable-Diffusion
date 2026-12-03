@@ -1,6 +1,7 @@
 # DeepFloyd IF By Stability AI - Is It Stable Diffusion XL or Version 3? We Review and Show How To Use
 
 ## Full tutorial link > https://www.youtube.com/watch?v=R2fEocf-MU8
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/deepfloyd-if-by-stability-ai-is-it-stable-diffusion-xl-or-version-3/
 
 [![DeepFloyd IF By Stability AI - Is It Stable Diffusion XL or Version 3? We Review and Show How To Use](https://img.youtube.com/vi/R2fEocf-MU8/sddefault.jpg)](https://www.youtube.com/watch?v=R2fEocf-MU8 "DeepFloyd IF By Stability AI - Is It Stable Diffusion XL or Version 3? We Review and Show How To Use")
 

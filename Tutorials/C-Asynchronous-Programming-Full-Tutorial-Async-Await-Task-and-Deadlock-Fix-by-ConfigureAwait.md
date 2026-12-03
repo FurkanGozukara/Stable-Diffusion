@@ -1,6 +1,7 @@
 # C# Asynchronous Programming Full Tutorial : Async / Await / Task and Deadlock Fix by ConfigureAwait
 
 ## Full tutorial link > https://www.youtube.com/watch?v=I4cnX_odC1M
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/from-frozen-ui-to-fully-responsive-c-async-await-and-task-in-a-net-7/
 
 [![C# Asynchronous Programming Full Tutorial : Async / Await / Task and Deadlock Fix by ConfigureAwait](https://img.youtube.com/vi/I4cnX_odC1M/sddefault.jpg)](https://www.youtube.com/watch?v=I4cnX_odC1M "C# Asynchronous Programming Full Tutorial : Async / Await / Task and Deadlock Fix by ConfigureAwait")
 

@@ -1,6 +1,7 @@
 # WAN 2.1 FusionX is the New Best of Local Video Generation with Only 8 Steps + FLUX Upscaling Guide
 
 ## Full tutorial link > https://www.youtube.com/watch?v=Xbn93GRQKsQ
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/image-to-video-in-only-8-steps-wan-2-1-fusionx-hd-clip-in-3-minutes/
 
 [![WAN 2.1 FusionX is the New Best of Local Video Generation with Only 8 Steps + FLUX Upscaling Guide](https://img.youtube.com/vi/Xbn93GRQKsQ/sddefault.jpg)](https://www.youtube.com/watch?v=Xbn93GRQKsQ "WAN 2.1 FusionX is the New Best of Local Video Generation with Only 8 Steps + FLUX Upscaling Guide")
 

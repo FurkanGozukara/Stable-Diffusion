@@ -1,6 +1,7 @@
 # MMAudio from Sony AI Full Tutorial - Open Source AI Audio Generator for Videos, Images and Text
 
 ## Full tutorial link > https://www.youtube.com/watch?v=504f8S4MLTw
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/mmaudio-from-sony-ai-full-tutorial-open-source-ai-audio-generator-for/
 
 [![MMAudio from Sony AI Full Tutorial - Open Source AI Audio Generator for Videos, Images and Text](https://img.youtube.com/vi/504f8S4MLTw/sddefault.jpg)](https://www.youtube.com/watch?v=504f8S4MLTw "MMAudio from Sony AI Full Tutorial - Open Source AI Audio Generator for Videos, Images and Text")
 

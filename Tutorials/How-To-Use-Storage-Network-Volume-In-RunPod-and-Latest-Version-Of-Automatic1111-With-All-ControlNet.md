@@ -1,6 +1,7 @@
 # How To Use Storage Network Volume In RunPod & Latest Version Of Automatic1111 With All ControlNet
 
 ## Full tutorial link > https://www.youtube.com/watch?v=8Qf4x3-DFf4
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/no-gpu-run-automatic1111-and-every-controlnet-model-on-a-cheap-runpod/
 
 [![How To Use Storage Network Volume In RunPod & Latest Version Of Automatic1111 With All ControlNet](https://img.youtube.com/vi/8Qf4x3-DFf4/sddefault.jpg)](https://www.youtube.com/watch?v=8Qf4x3-DFf4 "How To Use Storage Network Volume In RunPod & Latest Version Of Automatic1111 With All ControlNet")
 

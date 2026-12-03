@@ -1,6 +1,7 @@
 # GPT-6.1 Sol: Near-Astra Intelligence at 1/5 the Price? Benchmarks Explained
 
 ## Full tutorial link > https://www.youtube.com/watch?v=704mUnbHjAQ
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/gpt-6-1-sol-astra-or-luna-which-openai-model-should-you-use-for/
 
 [![GPT-6.1 Sol: Near-Astra Intelligence at 1/5 the Price? Benchmarks Explained](https://i.ytimg.com/vi_webp/704mUnbHjAQ/maxresdefault.webp)](https://www.youtube.com/watch?v=704mUnbHjAQ "GPT-6.1 Sol: Near-Astra Intelligence at 1/5 the Price? Benchmarks Explained")
 

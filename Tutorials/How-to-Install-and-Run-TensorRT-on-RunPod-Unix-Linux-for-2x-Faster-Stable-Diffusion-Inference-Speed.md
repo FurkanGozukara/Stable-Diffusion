@@ -1,6 +1,7 @@
 # How to Install & Run TensorRT on RunPod, Unix, Linux for 2x Faster Stable Diffusion Inference Speed
 
 ## Full tutorial link > https://www.youtube.com/watch?v=eKnMVXVjVoU
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/same-sdxl-images-66-faster-i-tested-tensorrt-on-two-identical-runpod/
 
 [![How to Install & Run TensorRT on RunPod, Unix, Linux for 2x Faster Stable Diffusion Inference Speed](https://img.youtube.com/vi/eKnMVXVjVoU/sddefault.jpg)](https://www.youtube.com/watch?v=eKnMVXVjVoU "How to Install & Run TensorRT on RunPod, Unix, Linux for 2x Faster Stable Diffusion Inference Speed")
 

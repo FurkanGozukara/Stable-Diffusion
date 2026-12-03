@@ -1,6 +1,7 @@
 # Whisper-WebUI Premium Transcribes a 10-Minute Video in 4 Seconds: Full Windows Guide
 
 ## Full tutorial link > https://www.youtube.com/watch?v=yzNhkC3aQuA
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/turn-any-video-into-subtitles-in-seconds-on-your-pc-whisper-webui/
 
 [![Whisper-WebUI Premium Transcribes a 10-Minute Video in 4 Seconds: Full Windows Guide](https://i.ytimg.com/vi_webp/yzNhkC3aQuA/maxresdefault.webp)](https://www.youtube.com/watch?v=yzNhkC3aQuA "Whisper-WebUI Premium Transcribes a 10-Minute Video in 4 Seconds: Full Windows Guide")
 

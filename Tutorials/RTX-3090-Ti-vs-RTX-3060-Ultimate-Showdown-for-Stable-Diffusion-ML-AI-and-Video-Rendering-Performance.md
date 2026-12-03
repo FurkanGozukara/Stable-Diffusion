@@ -1,6 +1,7 @@
 # RTX 3090 Ti vs RTX 3060 Ultimate Showdown for Stable Diffusion, ML, AI & Video Rendering Performance
 
 ## Full tutorial link > https://www.youtube.com/watch?v=lgP1LNnaUaQ
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/rtx-3090-ti-vs-rtx-3060-ultimate-showdown-for-stable-diffusion-ml-ai/
 
 [![RTX 3090 Ti vs RTX 3060 Ultimate Showdown for Stable Diffusion, ML, AI & Video Rendering Performance](https://img.youtube.com/vi/lgP1LNnaUaQ/sddefault.jpg)](https://www.youtube.com/watch?v=lgP1LNnaUaQ "RTX 3090 Ti vs RTX 3060 Ultimate Showdown for Stable Diffusion, ML, AI & Video Rendering Performance")
 

@@ -1,6 +1,7 @@
 # SECourses Upscaler Pro Beating Topaz AI by Far With Specalized FlashVSR+ & SeedVR2.5 - Local Windows
 
 ## Full tutorial link > https://www.youtube.com/watch?v=_WT4C78j5-c
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/this-local-ai-video-upscaler-adds-far-more-detail-than-topaz-ai/
 
 [![SECourses Upscaler Pro Beating Topaz AI by Far With Specalized FlashVSR+ & SeedVR2.5 - Local Windows](https://img.youtube.com/vi/_WT4C78j5-c/sddefault.jpg)](https://www.youtube.com/watch?v=_WT4C78j5-c "SECourses Upscaler Pro Beating Topaz AI by Far With Specalized FlashVSR+ & SeedVR2.5 - Local Windows")
 

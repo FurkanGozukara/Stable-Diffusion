@@ -1,6 +1,7 @@
 # Zero to Hero ControlNet Tutorial: Stable Diffusion Web UI Extension | Complete Feature Guide
 
 ## Full tutorial link > https://www.youtube.com/watch?v=3E5fhFQUVLo
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/scannable-qr-code-art-object-removal-and-outpainting-stable-diffusion/
 
 [![Zero to Hero ControlNet Tutorial: Stable Diffusion Web UI Extension | Complete Feature Guide](https://img.youtube.com/vi/3E5fhFQUVLo/sddefault.jpg)](https://www.youtube.com/watch?v=3E5fhFQUVLo "Zero to Hero ControlNet Tutorial: Stable Diffusion Web UI Extension | Complete Feature Guide")
 

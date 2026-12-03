@@ -1,6 +1,7 @@
 # FramePack Full Tutorial: 1-Click to Install on Windows - Up to 120 Second Image-to-Videos with 6GB
 
 ## Full tutorial link > https://www.youtube.com/watch?v=HwMngohRmHg
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/framepack-full-tutorial-1-click-to-install-on-windows-up-to-120/
 
 [![FramePack Full Tutorial: 1-Click to Install on Windows - Up to 120 Second Image-to-Videos with 6GB](https://img.youtube.com/vi/HwMngohRmHg/sddefault.jpg)](https://www.youtube.com/watch?v=HwMngohRmHg "FramePack Full Tutorial: 1-Click to Install on Windows - Up to 120 Second Image-to-Videos with 6GB")
 

@@ -1,6 +1,7 @@
 # ASP.NET Core 5 - MVC - Bootstrap - Responsive Web Programming, Lecture 7: Model Binding, Entity FMWK
 
 ## Full tutorial link > https://www.youtube.com/watch?v=pQDGk5sQRKI
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/asp-net-core-5-mvc-bootstrap-responsive-web-programming-lecture-7/
 
 [![ASP.NET Core 5 - MVC - Bootstrap - Responsive Web Programming, Lecture 7: Model Binding, Entity FMWK](https://i.ytimg.com/vi_webp/pQDGk5sQRKI/maxresdefault.webp)](https://www.youtube.com/watch?v=pQDGk5sQRKI "ASP.NET Core 5 - MVC - Bootstrap - Responsive Web Programming, Lecture 7: Model Binding, Entity FMWK")
 

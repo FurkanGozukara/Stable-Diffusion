@@ -1,6 +1,7 @@
 # Pika H3 Flex Is Here: Cinematic AI Video With Its Own Sound, Running Locally on Your PC
 
 ## Full tutorial link > https://www.youtube.com/watch?v=tlIjQ8m6mr8
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/pika-h3-flex-is-here-cinematic-ai-video-with-its-own-sound-running/
 
 [![Pika H3 Flex Is Here: Cinematic AI Video With Its Own Sound, Running Locally on Your PC](https://i.ytimg.com/vi_webp/tlIjQ8m6mr8/maxresdefault.webp)](https://www.youtube.com/watch?v=tlIjQ8m6mr8 "Pika H3 Flex Is Here: Cinematic AI Video With Its Own Sound, Running Locally on Your PC")
 

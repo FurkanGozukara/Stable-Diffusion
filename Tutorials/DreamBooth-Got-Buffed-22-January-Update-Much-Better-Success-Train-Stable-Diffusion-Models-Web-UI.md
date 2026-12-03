@@ -1,6 +1,7 @@
 # DreamBooth Got Buffed - 22 January Update - Much Better Success Train Stable Diffusion Models Web UI
 
 ## Full tutorial link > https://www.youtube.com/watch?v=KwxNcGhHuLY
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/dreambooth-got-buffed-22-january-update-much-better-success-train/
 
 [![DreamBooth Got Buffed - 22 January Update - Much Better Success Train Stable Diffusion Models Web UI](https://img.youtube.com/vi/KwxNcGhHuLY/sddefault.jpg)](https://www.youtube.com/watch?v=KwxNcGhHuLY "DreamBooth Got Buffed - 22 January Update - Much Better Success Train Stable Diffusion Models Web UI")
 

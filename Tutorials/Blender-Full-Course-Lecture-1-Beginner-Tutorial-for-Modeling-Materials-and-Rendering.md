@@ -1,6 +1,7 @@
 # Blender Full Course - Lecture 1: Beginner Tutorial for Modeling, Materials and Rendering
 
 ## Full tutorial link > https://www.youtube.com/watch?v=Sk-4ol8IvQc
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/blender-full-course-lecture-1-beginner-tutorial-for-modeling/
 
 [![Blender Full Course - Lecture 1: Beginner Tutorial for Modeling, Materials and Rendering](https://i.ytimg.com/vi/Sk-4ol8IvQc/maxresdefault.jpg)](https://www.youtube.com/watch?v=Sk-4ol8IvQc "Blender Full Course - Lecture 1: Beginner Tutorial for Modeling, Materials and Rendering")
 

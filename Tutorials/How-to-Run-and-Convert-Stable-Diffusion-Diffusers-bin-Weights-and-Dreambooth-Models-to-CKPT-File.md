@@ -1,6 +1,7 @@
 # How to Run and Convert Stable Diffusion Diffusers (.bin  Weights) & Dreambooth Models to CKPT File
 
 ## Full tutorial link > https://www.youtube.com/watch?v=-6CA18MS0pY
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/how-to-run-and-convert-stable-diffusion-diffusers-bin-weights/
 
 [![How to Run and Convert Stable Diffusion Diffusers (.bin  Weights) & Dreambooth Models to CKPT File](https://img.youtube.com/vi/-6CA18MS0pY/sddefault.jpg)](https://www.youtube.com/watch?v=-6CA18MS0pY "How to Run and Convert Stable Diffusion Diffusers (.bin  Weights) & Dreambooth Models to CKPT File")
 

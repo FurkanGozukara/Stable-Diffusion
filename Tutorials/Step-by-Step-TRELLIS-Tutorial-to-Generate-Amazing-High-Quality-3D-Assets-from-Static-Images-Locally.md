@@ -1,6 +1,7 @@
 # Step by Step TRELLIS Tutorial to Generate Amazing High-Quality 3D Assets from Static Images Locally
 
 ## Full tutorial link > https://www.youtube.com/watch?v=EhU7Jil9WAk
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/step-by-step-trellis-tutorial-to-generate-amazing-high-quality-3d/
 
 [![Step by Step TRELLIS Tutorial to Generate Amazing High-Quality 3D Assets from Static Images Locally](https://img.youtube.com/vi/EhU7Jil9WAk/sddefault.jpg)](https://www.youtube.com/watch?v=EhU7Jil9WAk "Step by Step TRELLIS Tutorial to Generate Amazing High-Quality 3D Assets from Static Images Locally")
 

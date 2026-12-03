@@ -1,6 +1,7 @@
 # Stable Diffusion Google Colab, Continue, Directory, Transfer, Clone, Custom Models, CKPT SafeTensors
 
 ## Full tutorial link > https://www.youtube.com/watch?v=kIyqAdd_i10
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/stable-diffusion-google-colab-continue-directory-transfer-clone/
 
 [![Stable Diffusion Google Colab, Continue, Directory, Transfer, Clone, Custom Models, CKPT SafeTensors](https://img.youtube.com/vi/kIyqAdd_i10/sddefault.jpg)](https://www.youtube.com/watch?v=kIyqAdd_i10 "Stable Diffusion Google Colab, Continue, Directory, Transfer, Clone, Custom Models, CKPT SafeTensors")
 

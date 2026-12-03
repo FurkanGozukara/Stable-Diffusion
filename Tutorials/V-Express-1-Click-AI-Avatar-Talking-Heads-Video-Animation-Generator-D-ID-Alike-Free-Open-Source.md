@@ -1,6 +1,7 @@
 # V-Express: 1-Click AI Avatar Talking Heads Video Animation Generator - D-ID Alike - Free Open Source
 
 ## Full tutorial link > https://www.youtube.com/watch?v=xLqDTVWUSec
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/v-express-1-click-ai-avatar-talking-heads-video-animation-generator-d/
 
 [![V-Express: 1-Click AI Avatar Talking Heads Video Animation Generator - D-ID Alike - Free Open Source](https://img.youtube.com/vi/xLqDTVWUSec/sddefault.jpg)](https://www.youtube.com/watch?v=xLqDTVWUSec "V-Express: 1-Click AI Avatar Talking Heads Video Animation Generator - D-ID Alike - Free Open Source")
 

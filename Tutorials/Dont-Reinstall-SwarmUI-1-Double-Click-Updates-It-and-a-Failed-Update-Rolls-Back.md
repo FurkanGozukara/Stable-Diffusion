@@ -1,6 +1,7 @@
 # Don't Reinstall SwarmUI: 1 Double-Click Updates It, and a Failed Update Rolls Back
 
 ## Full tutorial link > https://www.youtube.com/watch?v=6sziAyrCSDQ
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/don-t-reinstall-swarmui-1-double-click-updates-it-and-a-failed-update/
 
 [![Don't Reinstall SwarmUI: 1 Double-Click Updates It, and a Failed Update Rolls Back](https://i.ytimg.com/vi_webp/6sziAyrCSDQ/maxresdefault.webp)](https://www.youtube.com/watch?v=6sziAyrCSDQ "Don't Reinstall SwarmUI: 1 Double-Click Updates It, and a Failed Update Rolls Back")
 

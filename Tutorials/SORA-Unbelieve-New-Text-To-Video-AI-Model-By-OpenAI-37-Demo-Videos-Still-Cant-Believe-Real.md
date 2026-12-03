@@ -1,6 +1,7 @@
 # SORA : Unbelieve New Text To Video AI Model By OpenAI - 37 Demo Videos - Still Can't Believe Real
 
 ## Full tutorial link > https://www.youtube.com/watch?v=VlJYmHNRQZQ
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/100-ai-from-a-text-prompt-all-37-original-openai-sora-demo-videos-in/
 
 [![SORA : Unbelieve New Text To Video AI Model By OpenAI - 37 Demo Videos - Still Can't Believe Real](https://img.youtube.com/vi/VlJYmHNRQZQ/sddefault.jpg)](https://www.youtube.com/watch?v=VlJYmHNRQZQ "SORA : Unbelieve New Text To Video AI Model By OpenAI - 37 Demo Videos - Still Can't Believe Real")
 

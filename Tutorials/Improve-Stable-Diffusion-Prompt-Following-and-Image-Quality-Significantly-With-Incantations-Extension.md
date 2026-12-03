@@ -1,6 +1,7 @@
 # Improve Stable Diffusion Prompt Following & Image Quality Significantly With Incantations Extension
 
 ## Full tutorial link > https://www.youtube.com/watch?v=lMQ7DIPmrfI
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/better-hands-and-details-in-stable-diffusion-with-1-free-extension/
 
 [![Improve Stable Diffusion Prompt Following & Image Quality Significantly With Incantations Extension](https://img.youtube.com/vi/lMQ7DIPmrfI/sddefault.jpg)](https://www.youtube.com/watch?v=lMQ7DIPmrfI "Improve Stable Diffusion Prompt Following & Image Quality Significantly With Incantations Extension")
 

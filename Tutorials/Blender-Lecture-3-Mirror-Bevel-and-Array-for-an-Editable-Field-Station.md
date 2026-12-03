@@ -1,6 +1,7 @@
 # Blender Lecture 3: Mirror, Bevel and Array for an Editable Field Station
 
 ## Full tutorial link > https://www.youtube.com/watch?v=0B55Vf_1PEw
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/blender-full-course-3-build-a-courier-with-separate-parts-and-useful/
 
 [![Blender Lecture 3: Mirror, Bevel and Array for an Editable Field Station](https://i.ytimg.com/vi/0B55Vf_1PEw/maxresdefault.jpg)](https://www.youtube.com/watch?v=0B55Vf_1PEw "Blender Lecture 3: Mirror, Bevel and Array for an Editable Field Station")
 

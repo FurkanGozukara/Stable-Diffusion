@@ -1,6 +1,7 @@
 # C# Programming (Intermediate) - Lecture 5: Entity Framework in .NET Core, SQLite, DataGrid Binding
 
 ## Full tutorial link > https://www.youtube.com/watch?v=SukirVOphnI
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/c-programming-intermediate-lecture-5-entity-framework-in-net-core/
 
 [![C# Programming (Intermediate) - Lecture 5: Entity Framework in .NET Core, SQLite, DataGrid Binding](https://i.ytimg.com/vi_webp/SukirVOphnI/maxresdefault.webp)](https://www.youtube.com/watch?v=SukirVOphnI "C# Programming (Intermediate) - Lecture 5: Entity Framework in .NET Core, SQLite, DataGrid Binding")
 

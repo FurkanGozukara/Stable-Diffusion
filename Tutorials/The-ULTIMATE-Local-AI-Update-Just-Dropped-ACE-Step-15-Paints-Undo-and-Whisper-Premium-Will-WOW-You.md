@@ -1,6 +1,7 @@
 # The ULTIMATE Local AI Update Just Dropped! ACE-Step 1.5, Paints-Undo & Whisper Premium Will WOW You
 
 ## Full tutorial link > https://www.youtube.com/watch?v=hzKSt5WUAm0
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/the-ultimate-local-ai-update-just-dropped-ace-step-1-5-paints-undo/
 
 [![The ULTIMATE Local AI Update Just Dropped! ACE-Step 1.5, Paints-Undo & Whisper Premium Will WOW You](https://i.ytimg.com/vi/hzKSt5WUAm0/maxresdefault.jpg)](https://www.youtube.com/watch?v=hzKSt5WUAm0 "The ULTIMATE Local AI Update Just Dropped! ACE-Step 1.5, Paints-Undo & Whisper Premium Will WOW You")
 

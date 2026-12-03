@@ -1,6 +1,7 @@
 # Easiest Way to Install & Run Stable Diffusion Web UI on PC by Using Open Source Automatic Installer
 
 ## Full tutorial link > https://www.youtube.com/watch?v=AZg6vzWHOTA
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/easiest-way-to-install-run-stable-diffusion-web-ui-on-pc-by-using/
 
 [![Easiest Way to Install & Run Stable Diffusion Web UI on PC by Using Open Source Automatic Installer](https://img.youtube.com/vi/AZg6vzWHOTA/sddefault.jpg)](https://www.youtube.com/watch?v=AZg6vzWHOTA "Easiest Way to Install & Run Stable Diffusion Web UI on PC by Using Open Source Automatic Installer")
 

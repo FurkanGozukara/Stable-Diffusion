@@ -1,6 +1,7 @@
 # Blender Hair Curves for Grass: Groom One Tuft and Scatter It with Geometry Nodes | Lecture 8
 
 ## Full tutorial link > https://www.youtube.com/watch?v=OnPH84B2ePo
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/blender-hair-curves-for-grass-groom-one-tuft-and-scatter-it-with/
 
 [![Blender Hair Curves for Grass: Groom One Tuft and Scatter It with Geometry Nodes | Lecture 8](https://i.ytimg.com/vi_webp/OnPH84B2ePo/maxresdefault.webp)](https://www.youtube.com/watch?v=OnPH84B2ePo "Blender Hair Curves for Grass: Groom One Tuft and Scatter It with Geometry Nodes | Lecture 8")
 

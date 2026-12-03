@@ -1,6 +1,7 @@
 # VEO 3 FLOW Full Tutorial - How To Use VEO3 in FLOW Guide
 
 ## Full tutorial link > https://www.youtube.com/watch?v=AoEmQPU2gtg
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/veo-3-flow-full-tutorial-how-to-use-veo3-in-flow-guide/
 
 [![VEO 3 FLOW Full Tutorial - How To Use VEO3 in FLOW Guide](https://img.youtube.com/vi/AoEmQPU2gtg/sddefault.jpg)](https://www.youtube.com/watch?v=AoEmQPU2gtg "VEO 3 FLOW Full Tutorial - How To Use VEO3 in FLOW Guide")
 

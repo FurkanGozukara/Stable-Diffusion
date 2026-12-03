@@ -1,6 +1,7 @@
 # Stop Guessing Your AI Image Settings: Steps, CFG, Seed and Sampler Explained With Real Tests
 
 ## Full tutorial link > https://www.youtube.com/watch?v=-rNdSwa5mGs
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/stop-guessing-your-ai-image-settings-steps-cfg-seed-and-sampler/
 
 [![Stop Guessing Your AI Image Settings: Steps, CFG, Seed and Sampler Explained With Real Tests](https://i.ytimg.com/vi_webp/-rNdSwa5mGs/maxresdefault.webp)](https://www.youtube.com/watch?v=-rNdSwa5mGs "Stop Guessing Your AI Image Settings: Steps, CFG, Seed and Sampler Explained With Real Tests")
 

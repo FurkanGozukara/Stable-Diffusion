@@ -1,6 +1,7 @@
 # Kling AI Video is FINALLY Public (All Countries), Free to Use and MIND BLOWING - Full Tutorial
 
 ## Full tutorial link > https://www.youtube.com/watch?v=zcpqAxYV1_w
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/free-ai-video-generator-tested-kling-ai-text-and-image-to-video-not/
 
 [![Kling AI Video is FINALLY Public (All Countries), Free to Use and MIND BLOWING - Full Tutorial](https://img.youtube.com/vi/zcpqAxYV1_w/sddefault.jpg)](https://www.youtube.com/watch?v=zcpqAxYV1_w "Kling AI Video is FINALLY Public (All Countries), Free to Use and MIND BLOWING - Full Tutorial")
 

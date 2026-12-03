@@ -1,6 +1,7 @@
 # Wan 2.1 Text-to-Video T2V & Image-to-Video I2V Tutorial for SwarmUI with CausVid LoRA Extreme Speed
 
 ## Full tutorial link > https://www.youtube.com/watch?v=XNcn845UXdw
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/image-to-video-in-under-a-minute-on-an-rtx-5090-wan-2-1-causvid-lora/
 
 [![Wan 2.1 Text-to-Video T2V & Image-to-Video I2V Tutorial for SwarmUI with CausVid LoRA Extreme Speed](https://img.youtube.com/vi/XNcn845UXdw/sddefault.jpg)](https://www.youtube.com/watch?v=XNcn845UXdw "Wan 2.1 Text-to-Video T2V & Image-to-Video I2V Tutorial for SwarmUI with CausVid LoRA Extreme Speed")
 

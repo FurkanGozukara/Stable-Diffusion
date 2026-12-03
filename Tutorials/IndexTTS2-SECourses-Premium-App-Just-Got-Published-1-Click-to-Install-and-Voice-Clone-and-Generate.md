@@ -1,6 +1,7 @@
 # IndexTTS2 SECourses Premium App Just Got Published - 1-Click to Install and Voice Clone and Generate
 
 ## Full tutorial link > https://www.youtube.com/watch?v=YbgFVKWB7hs
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/this-video-s-narration-is-a-cloned-voice-indextts2-0-shot-voice/
 
 [![IndexTTS2 SECourses Premium App Just Got Published - 1-Click to Install and Voice Clone and Generate](https://img.youtube.com/vi/YbgFVKWB7hs/sddefault.jpg)](https://www.youtube.com/watch?v=YbgFVKWB7hs "IndexTTS2 SECourses Premium App Just Got Published - 1-Click to Install and Voice Clone and Generate")
 

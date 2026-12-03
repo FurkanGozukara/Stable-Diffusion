@@ -1,6 +1,7 @@
 # Let Gemini Write Your AI Image Prompts for Free: Short Idea In, Stunning FLUX 3 Klein Image Out
 
 ## Full tutorial link > https://www.youtube.com/watch?v=GYU2cWhDxeQ
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/let-gemini-write-your-ai-image-prompts-for-free-short-idea-in/
 
 [![Let Gemini Write Your AI Image Prompts for Free: Short Idea In, Stunning FLUX 3 Klein Image Out](https://i.ytimg.com/vi_webp/GYU2cWhDxeQ/maxresdefault.webp)](https://www.youtube.com/watch?v=GYU2cWhDxeQ "Let Gemini Write Your AI Image Prompts for Free: Short Idea In, Stunning FLUX 3 Klein Image Out")
 

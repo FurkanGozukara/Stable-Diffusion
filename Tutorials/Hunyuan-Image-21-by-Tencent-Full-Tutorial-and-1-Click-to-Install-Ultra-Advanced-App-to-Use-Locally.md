@@ -1,6 +1,7 @@
 # Hunyuan Image 2.1 by Tencent Full Tutorial and 1-Click to Install Ultra Advanced App to Use Locally
 
 ## Full tutorial link > https://www.youtube.com/watch?v=dNeA5mJ36hA
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/native-2k-ai-images-from-tencent-s-hunyuan-image-2-1-full-setup-and/
 
 [![Hunyuan Image 2.1 by Tencent Full Tutorial and 1-Click to Install Ultra Advanced App to Use Locally](https://img.youtube.com/vi/dNeA5mJ36hA/sddefault.jpg)](https://www.youtube.com/watch?v=dNeA5mJ36hA "Hunyuan Image 2.1 by Tencent Full Tutorial and 1-Click to Install Ultra Advanced App to Use Locally")
 

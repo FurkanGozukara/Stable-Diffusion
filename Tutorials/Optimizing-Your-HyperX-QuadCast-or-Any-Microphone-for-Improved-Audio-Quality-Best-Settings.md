@@ -1,6 +1,7 @@
 # Optimizing Your HyperX QuadCast or Any Microphone for Improved Audio Quality: Best Settings
 
 ## Full tutorial link > https://www.youtube.com/watch?v=kmI5amfgydA
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/optimizing-your-hyperx-quadcast-or-any-microphone-for-improved-audio/
 
 [![Optimizing Your HyperX QuadCast or Any Microphone for Improved Audio Quality: Best Settings](https://img.youtube.com/vi/kmI5amfgydA/sddefault.jpg)](https://www.youtube.com/watch?v=kmI5amfgydA "Optimizing Your HyperX QuadCast or Any Microphone for Improved Audio Quality: Best Settings")
 

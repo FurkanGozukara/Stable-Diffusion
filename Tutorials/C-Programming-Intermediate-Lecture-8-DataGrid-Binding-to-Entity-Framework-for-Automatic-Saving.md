@@ -1,6 +1,7 @@
 # C# Programming (Intermediate) - Lecture 8: DataGrid Binding to Entity Framework for Automatic Saving
 
 ## Full tutorial link > https://www.youtube.com/watch?v=iEHyzpUSP_E
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/c-programming-intermediate-lecture-8-datagrid-binding-to-entity/
 
 [![C# Programming (Intermediate) - Lecture 8: DataGrid Binding to Entity Framework for Automatic Saving](https://i.ytimg.com/vi/iEHyzpUSP_E/maxresdefault.jpg)](https://www.youtube.com/watch?v=iEHyzpUSP_E "C# Programming (Intermediate) - Lecture 8: DataGrid Binding to Entity Framework for Automatic Saving")
 

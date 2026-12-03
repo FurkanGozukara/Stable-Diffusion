@@ -1,6 +1,7 @@
 # Video To Anime - Generate An EPIC Animation From Your Phone Recording By Using Stable Diffusion AI
 
 ## Full tutorial link > https://www.youtube.com/watch?v=kmT-z2lqEPQ
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/video-to-anime-generate-an-epic-animation-from-your-phone-recording/
 
 [![Video To Anime - Generate An EPIC Animation From Your Phone Recording By Using Stable Diffusion AI](https://img.youtube.com/vi/kmT-z2lqEPQ/sddefault.jpg)](https://www.youtube.com/watch?v=kmT-z2lqEPQ "Video To Anime - Generate An EPIC Animation From Your Phone Recording By Using Stable Diffusion AI")
 

@@ -1,6 +1,7 @@
 # Blender Full Course - Lecture 4: Sculpt Terrain, Rocks and Organic Forms
 
 ## Full tutorial link > https://www.youtube.com/watch?v=pq-NTYii6w8
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/blender-full-course-lecture-4-sculpt-terrain-rocks-and-organic-forms/
 
 [![Blender Full Course - Lecture 4: Sculpt Terrain, Rocks and Organic Forms](https://i.ytimg.com/vi/pq-NTYii6w8/maxresdefault.jpg)](https://www.youtube.com/watch?v=pq-NTYii6w8 "Blender Full Course - Lecture 4: Sculpt Terrain, Rocks and Organic Forms")
 

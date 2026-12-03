@@ -1,6 +1,7 @@
 # Complete Guide to SUPIR Enhancing and Upscaling Images Like in Sci-Fi Movies on Your PC
 
 ## Full tutorial link > https://www.youtube.com/watch?v=OYxVEvDf284
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/enhance-images-like-in-sci-fi-movies-on-an-8-gb-gpu-supir-ai-upscaler/
 
 [![Complete Guide to SUPIR Enhancing and Upscaling Images Like in Sci-Fi Movies on Your PC](https://img.youtube.com/vi/OYxVEvDf284/sddefault.jpg)](https://www.youtube.com/watch?v=OYxVEvDf284 "Complete Guide to SUPIR Enhancing and Upscaling Images Like in Sci-Fi Movies on Your PC")
 

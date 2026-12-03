@@ -1,6 +1,7 @@
 # The Mutant Survived and Every Check Passed | Software Engineering Full Course, Lecture 8
 
 ## Full tutorial link > https://www.youtube.com/watch?v=F6rv0ZSmmbs
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/the-mutant-survived-and-every-check-passed-software-engineering-full/
 
 [![The Mutant Survived and Every Check Passed | Software Engineering Full Course, Lecture 8](https://i.ytimg.com/vi_webp/F6rv0ZSmmbs/maxresdefault.webp)](https://www.youtube.com/watch?v=F6rv0ZSmmbs "The Mutant Survived and Every Check Passed | Software Engineering Full Course, Lecture 8")
 

@@ -1,6 +1,7 @@
 # It's Finally Here: The First TRUE Open-Source AI Video & Audio Generator
 
 ## Full tutorial link > https://www.youtube.com/watch?v=T00VmkMQRPQ
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/ai-videos-that-speak-with-sound-on-your-own-pc-ovi-open-source-video/
 
 [![It's Finally Here: The First TRUE Open-Source AI Video & Audio Generator](https://img.youtube.com/vi/T00VmkMQRPQ/sddefault.jpg)](https://www.youtube.com/watch?v=T00VmkMQRPQ "It's Finally Here: The First TRUE Open-Source AI Video & Audio Generator")
 

@@ -1,6 +1,7 @@
 # Stable Diffusion 3 - SD3 Officially Announced and It Is Mind-Blowing - Better Than Dall-E3 Literally
 
 ## Full tutorial link > https://www.youtube.com/watch?v=DJxodszsERo
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/stable-diffusion-3-vs-dall-e-3-which-follows-your-prompt-better-16/
 
 [![Stable Diffusion 3 - SD3 Officially Announced and It Is Mind-Blowing - Better Than Dall-E3 Literally](https://img.youtube.com/vi/DJxodszsERo/sddefault.jpg)](https://www.youtube.com/watch?v=DJxodszsERo "Stable Diffusion 3 - SD3 Officially Announced and It Is Mind-Blowing - Better Than Dall-E3 Literally")
 

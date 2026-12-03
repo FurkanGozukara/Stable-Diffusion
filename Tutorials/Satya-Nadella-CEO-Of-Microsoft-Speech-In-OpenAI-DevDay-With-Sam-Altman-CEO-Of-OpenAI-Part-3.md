@@ -1,6 +1,7 @@
 # Satya Nadella (CEO Of Microsoft) Speech In OpenAI DevDay With Sam Altman (CEO Of OpenAI) - Part 3
 
 ## Full tutorial link > https://www.youtube.com/watch?v=o9CGm7rgilE
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/satya-nadella-ceo-of-microsoft-speech-in-openai-devday-with-sam/
 
 [![Satya Nadella (CEO Of Microsoft) Speech In OpenAI DevDay With Sam Altman (CEO Of OpenAI) - Part 3](https://img.youtube.com/vi/o9CGm7rgilE/sddefault.jpg)](https://www.youtube.com/watch?v=o9CGm7rgilE "Satya Nadella (CEO Of Microsoft) Speech In OpenAI DevDay With Sam Altman (CEO Of OpenAI) - Part 3")
 

@@ -1,6 +1,7 @@
 # Mind-Blowing Deepfake Tutorial: Turn Anyone into Your Favorite Movie Star! PC & Google Colab - roop
 
 ## Full tutorial link > https://www.youtube.com/watch?v=OI1LEN-SgLM
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/mind-blowing-deepfake-tutorial-turn-anyone-into-your-favorite-movie/
 
 [![Mind-Blowing Deepfake Tutorial: Turn Anyone into Your Favorite Movie Star! PC & Google Colab - roop](https://img.youtube.com/vi/OI1LEN-SgLM/sddefault.jpg)](https://www.youtube.com/watch?v=OI1LEN-SgLM "Mind-Blowing Deepfake Tutorial: Turn Anyone into Your Favorite Movie Star! PC & Google Colab - roop")
 

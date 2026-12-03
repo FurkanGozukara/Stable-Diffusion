@@ -1,6 +1,7 @@
 # Google I/O 2023 NEW Workspace Is Collaborating With Duet AI - Capabilities Like ChatGPT & Midjourney
 
 ## Full tutorial link > https://www.youtube.com/watch?v=vbPFeIH1PeA
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/google-i-o-2023-new-workspace-is-collaborating-with-duet-ai/
 
 [![Google I/O 2023 NEW Workspace Is Collaborating With Duet AI - Capabilities Like ChatGPT & Midjourney](https://img.youtube.com/vi/vbPFeIH1PeA/sddefault.jpg)](https://www.youtube.com/watch?v=vbPFeIH1PeA "Google I/O 2023 NEW Workspace Is Collaborating With Duet AI - Capabilities Like ChatGPT & Midjourney")
 

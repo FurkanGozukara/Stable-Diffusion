@@ -1,6 +1,7 @@
 # C# Programming For Beginners - Lecture 1: Introduction to Programming & How to Install Visual Studio
 
 ## Full tutorial link > https://www.youtube.com/watch?v=H-lZ_5DsuTE
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/c-programming-for-beginners-lecture-1-introduction-to-programming-how/
 
 [![C# Programming For Beginners - Lecture 1: Introduction to Programming & How to Install Visual Studio](https://img.youtube.com/vi/H-lZ_5DsuTE/sddefault.jpg)](https://www.youtube.com/watch?v=H-lZ_5DsuTE "C# Programming For Beginners - Lecture 1: Introduction to Programming & How to Install Visual Studio")
 

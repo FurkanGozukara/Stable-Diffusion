@@ -1,6 +1,7 @@
 # Myself Develop Gradio Web UI For Coqui-AI TTSv2 - coming with Full Fine-Tuning Scripts
 
 ## Full tutorial link > https://www.youtube.com/watch?v=FHhLMMEkmOQ
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/coqui-xtts-v2-fine-tuned-model-test-text-to-speech-in-a-gradio-web-ui/
 
 [![Myself Develop Gradio Web UI For Coqui-AI TTSv2 - coming with Full Fine-Tuning Scripts](https://img.youtube.com/vi/FHhLMMEkmOQ/sddefault.jpg)](https://www.youtube.com/watch?v=FHhLMMEkmOQ "Myself Develop Gradio Web UI For Coqui-AI TTSv2 - coming with Full Fine-Tuning Scripts")
 

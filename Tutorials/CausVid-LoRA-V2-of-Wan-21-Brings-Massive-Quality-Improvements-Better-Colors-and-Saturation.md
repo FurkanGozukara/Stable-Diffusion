@@ -1,6 +1,7 @@
 # CausVid LoRA V2 of Wan 2.1 Brings Massive Quality Improvements, Better Colors and Saturation
 
 ## Full tutorial link > https://www.youtube.com/watch?v=1rAwZv0hEcU
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/wan-2-1-video-in-8-steps-instead-of-50-causvid-lora-v2-is-a-huge/
 
 [![CausVid LoRA V2 of Wan 2.1 Brings Massive Quality Improvements, Better Colors and Saturation](https://img.youtube.com/vi/1rAwZv0hEcU/sddefault.jpg)](https://www.youtube.com/watch?v=1rAwZv0hEcU "CausVid LoRA V2 of Wan 2.1 Brings Massive Quality Improvements, Better Colors and Saturation")
 

@@ -1,6 +1,7 @@
 # AI Music Generation Audiocraft & MusicGen Tutorial with Example (Free Text-to-Music Model)
 
 ## Full tutorial link > https://www.youtube.com/watch?v=v-YpvPkhdO4
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/make-ai-music-from-a-text-prompt-on-your-pc-meta-s-musicgen/
 
 [![AI Music Generation Audiocraft & MusicGen Tutorial with Example (Free Text-to-Music Model)](https://img.youtube.com/vi/v-YpvPkhdO4/sddefault.jpg)](https://www.youtube.com/watch?v=v-YpvPkhdO4 "AI Music Generation Audiocraft & MusicGen Tutorial with Example (Free Text-to-Music Model)")
 

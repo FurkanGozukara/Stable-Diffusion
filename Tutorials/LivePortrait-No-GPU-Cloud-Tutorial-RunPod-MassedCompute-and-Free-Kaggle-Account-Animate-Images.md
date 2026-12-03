@@ -1,6 +1,7 @@
 # LivePortrait: No-GPU Cloud Tutorial - RunPod, MassedCompute & Free Kaggle Account - Animate Images
 
 ## Full tutorial link > https://www.youtube.com/watch?v=wG7oPp01COg
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/no-gpu-make-a-photo-copy-your-facial-expressions-on-a-free-kaggle-gpu/
 
 [![LivePortrait: No-GPU Cloud Tutorial - RunPod, MassedCompute & Free Kaggle Account - Animate Images](https://img.youtube.com/vi/wG7oPp01COg/sddefault.jpg)](https://www.youtube.com/watch?v=wG7oPp01COg "LivePortrait: No-GPU Cloud Tutorial - RunPod, MassedCompute & Free Kaggle Account - Animate Images")
 

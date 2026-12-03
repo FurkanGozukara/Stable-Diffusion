@@ -1,6 +1,7 @@
 # How to Inject Your Trained Subject e.g. Your Face Into Any Custom Stable Diffusion Model By Web UI
 
 ## Full tutorial link > https://www.youtube.com/watch?v=s25hcW4zq4M
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/how-to-inject-your-trained-subject-e-g-your-face-into-any-custom/
 
 [![How to Inject Your Trained Subject e.g. Your Face Into Any Custom Stable Diffusion Model By Web UI](https://img.youtube.com/vi/s25hcW4zq4M/sddefault.jpg)](https://www.youtube.com/watch?v=s25hcW4zq4M "How to Inject Your Trained Subject e.g. Your Face Into Any Custom Stable Diffusion Model By Web UI")
 

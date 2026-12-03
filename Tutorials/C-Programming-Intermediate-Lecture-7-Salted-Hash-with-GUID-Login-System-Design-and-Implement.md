@@ -1,6 +1,7 @@
 # C# Programming (Intermediate) - Lecture 7: Salted Hash with GUID, Login System Design & Implement
 
 ## Full tutorial link > https://www.youtube.com/watch?v=0Wl0ooYZ5zY
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/c-programming-intermediate-lecture-7-salted-hash-with-guid-login/
 
 [![C# Programming (Intermediate) - Lecture 7: Salted Hash with GUID, Login System Design & Implement](https://i.ytimg.com/vi/0Wl0ooYZ5zY/maxresdefault.jpg)](https://www.youtube.com/watch?v=0Wl0ooYZ5zY "C# Programming (Intermediate) - Lecture 7: Salted Hash with GUID, Login System Design & Implement")
 

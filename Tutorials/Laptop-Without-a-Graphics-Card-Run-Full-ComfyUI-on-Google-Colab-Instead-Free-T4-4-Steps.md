@@ -1,6 +1,7 @@
 # Laptop Without a Graphics Card? Run Full ComfyUI on Google Colab Instead (Free T4, 4 Steps)
 
 ## Full tutorial link > https://www.youtube.com/watch?v=xZrlD-WVT8s
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/run-full-comfyui-on-any-laptop-with-a-free-google-colab-gpu-nothing/
 
 [![Laptop Without a Graphics Card? Run Full ComfyUI on Google Colab Instead (Free T4, 4 Steps)](https://i.ytimg.com/vi_webp/xZrlD-WVT8s/maxresdefault.webp)](https://www.youtube.com/watch?v=xZrlD-WVT8s "Laptop Without a Graphics Card? Run Full ComfyUI on Google Colab Instead (Free T4, 4 Steps)")
 

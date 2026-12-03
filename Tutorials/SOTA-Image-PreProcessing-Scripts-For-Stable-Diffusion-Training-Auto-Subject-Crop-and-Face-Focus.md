@@ -1,6 +1,7 @@
 # SOTA Image PreProcessing Scripts For Stable Diffusion Training - Auto Subject Crop & Face Focus
 
 ## Full tutorial link > https://www.youtube.com/watch?v=Fbuyu35TkE4
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/stop-training-stable-diffusion-on-raw-images-auto-subject-crop-and/
 
 [![SOTA Image PreProcessing Scripts For Stable Diffusion Training - Auto Subject Crop & Face Focus](https://img.youtube.com/vi/Fbuyu35TkE4/sddefault.jpg)](https://www.youtube.com/watch?v=Fbuyu35TkE4 "SOTA Image PreProcessing Scripts For Stable Diffusion Training - Auto Subject Crop & Face Focus")
 

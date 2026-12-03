@@ -1,6 +1,7 @@
 # Generative AI Full Course - Lecture 6: Stack Depth + Pose for Structural Control
 
 ## Full tutorial link > https://www.youtube.com/watch?v=h4-F5Jx-HQo
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/generative-ai-full-course-lecture-6-stack-depth-pose-for-structural/
 
 [![Generative AI Full Course - Lecture 6: Stack Depth + Pose for Structural Control](https://i.ytimg.com/vi_webp/h4-F5Jx-HQo/maxresdefault.webp)](https://www.youtube.com/watch?v=h4-F5Jx-HQo "Generative AI Full Course - Lecture 6: Stack Depth + Pose for Structural Control")
 

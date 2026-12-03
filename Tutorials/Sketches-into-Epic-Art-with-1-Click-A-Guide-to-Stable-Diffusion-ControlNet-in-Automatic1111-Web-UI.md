@@ -1,6 +1,7 @@
 # Sketches into Epic Art with 1 Click: A Guide to Stable Diffusion ControlNet in Automatic1111 Web UI
 
 ## Full tutorial link > https://www.youtube.com/watch?v=vhqqmkTBMlU
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/sketches-into-epic-art-with-1-click-a-guide-to-stable-diffusion/
 
 [![Sketches into Epic Art with 1 Click: A Guide to Stable Diffusion ControlNet in Automatic1111 Web UI](https://img.youtube.com/vi/vhqqmkTBMlU/sddefault.jpg)](https://www.youtube.com/watch?v=vhqqmkTBMlU "Sketches into Epic Art with 1 Click: A Guide to Stable Diffusion ControlNet in Automatic1111 Web UI")
 

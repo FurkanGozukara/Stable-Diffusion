@@ -1,6 +1,7 @@
 # BF16 vs GGUF, FP8 Scaled, NVFP4 Speed & Quality Compared + ComfyUI CUDA 13 Gains + FLUX 2 Klein 9B
 
 ## Full tutorial link > https://www.youtube.com/watch?v=XDzspWgnzxI
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/stop-using-gguf-for-flux-dev-fp8-scaled-and-nvfp4-run-up-to-2x-faster/
 
 [![BF16 vs GGUF, FP8 Scaled, NVFP4 Speed & Quality Compared + ComfyUI CUDA 13 Gains + FLUX 2 Klein 9B](https://img.youtube.com/vi/XDzspWgnzxI/sddefault.jpg)](https://www.youtube.com/watch?v=XDzspWgnzxI "BF16 vs GGUF, FP8 Scaled, NVFP4 Speed & Quality Compared + ComfyUI CUDA 13 Gains + FLUX 2 Klein 9B")
 

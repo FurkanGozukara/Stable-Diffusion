@@ -1,6 +1,7 @@
 # Ultimate ComfyUI & SwarmUI on RunPod Tutorial with Addition RTX 5000 Series GPUs & 1-Click to Setup
 
 ## Full tutorial link > https://www.youtube.com/watch?v=R02kPf9Y3_w
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/no-big-gpu-run-comfyui-and-swarmui-on-a-rented-96gb-cloud-gpu-runpod/
 
 [![Ultimate ComfyUI & SwarmUI on RunPod Tutorial with Addition RTX 5000 Series GPUs & 1-Click to Setup](https://img.youtube.com/vi/R02kPf9Y3_w/sddefault.jpg)](https://www.youtube.com/watch?v=R02kPf9Y3_w "Ultimate ComfyUI & SwarmUI on RunPod Tutorial with Addition RTX 5000 Series GPUs & 1-Click to Setup")
 

@@ -1,6 +1,7 @@
 # How To Achieve Synchronization In C# While Doing Async Await Multithreaded Programming - .NET Core
 
 ## Full tutorial link > https://www.youtube.com/watch?v=A7EUGpyO6Cw
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/how-to-achieve-synchronization-in-c-while-doing-async-await/
 
 [![How To Achieve Synchronization In C# While Doing Async Await Multithreaded Programming - .NET Core](https://img.youtube.com/vi/A7EUGpyO6Cw/sddefault.jpg)](https://www.youtube.com/watch?v=A7EUGpyO6Cw "How To Achieve Synchronization In C# While Doing Async Await Multithreaded Programming - .NET Core")
 

@@ -1,6 +1,7 @@
 # Google I/O 2023: Bard Gets OVERPOWERED With NEW Coding, Image Generation and Google Apps Integration
 
 ## Full tutorial link > https://www.youtube.com/watch?v=zP8j8lKIHPI
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/google-bard-at-i-o-2023-20-programming-languages-image-prompts-adobe/
 
 [![Google I/O 2023: Bard Gets OVERPOWERED With NEW Coding, Image Generation and Google Apps Integration](https://img.youtube.com/vi/zP8j8lKIHPI/sddefault.jpg)](https://www.youtube.com/watch?v=zP8j8lKIHPI "Google I/O 2023: Bard Gets OVERPOWERED With NEW Coding, Image Generation and Google Apps Integration")
 

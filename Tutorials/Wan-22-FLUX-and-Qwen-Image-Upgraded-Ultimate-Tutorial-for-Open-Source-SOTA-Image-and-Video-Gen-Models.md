@@ -1,6 +1,7 @@
 # Wan 2.2, FLUX & Qwen Image Upgraded: Ultimate Tutorial for Open Source SOTA Image & Video Gen Models
 
 ## Full tutorial link > https://www.youtube.com/watch?v=3BFDcO2Ysu4
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/wan-2-2-vs-wan-2-1-same-prompt-huge-difference-in-ai-video-8-step/
 
 [![Wan 2.2, FLUX & Qwen Image Upgraded: Ultimate Tutorial for Open Source SOTA Image & Video Gen Models](https://img.youtube.com/vi/3BFDcO2Ysu4/sddefault.jpg)](https://www.youtube.com/watch?v=3BFDcO2Ysu4 "Wan 2.2, FLUX & Qwen Image Upgraded: Ultimate Tutorial for Open Source SOTA Image & Video Gen Models")
 

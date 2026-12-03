@@ -1,6 +1,7 @@
 # Can you guess the actor name? #Shorts #Short
 
 ## Full tutorial link > https://www.youtube.com/watch?v=j51Ky5NHYrI
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/can-you-guess-the-actor-name-shorts-short/
 
 [![Can you guess the actor name? #Shorts #Short](https://img.youtube.com/vi/j51Ky5NHYrI/sddefault.jpg)](https://www.youtube.com/watch?v=j51Ky5NHYrI "Can you guess the actor name? #Shorts #Short")
 

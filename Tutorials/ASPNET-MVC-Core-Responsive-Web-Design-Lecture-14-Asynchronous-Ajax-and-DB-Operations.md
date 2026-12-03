@@ -1,6 +1,7 @@
 # ASP.NET - MVC - Core - Responsive Web Design - Lecture 14: Asynchronous Ajax and DB Operations
 
 ## Full tutorial link > https://www.youtube.com/watch?v=4T3aplS2EDw
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/asp-net-mvc-core-responsive-web-design-lecture-14-asynchronous-ajax/
 
 [![ASP.NET - MVC - Core - Responsive Web Design - Lecture 14: Asynchronous Ajax and DB Operations](https://img.youtube.com/vi/4T3aplS2EDw/sddefault.jpg)](https://www.youtube.com/watch?v=4T3aplS2EDw "ASP.NET - MVC - Core - Responsive Web Design - Lecture 14: Asynchronous Ajax and DB Operations")
 

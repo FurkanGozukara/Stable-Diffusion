@@ -1,6 +1,7 @@
 # Animate Static Photos into Talking Videos with LivePortrait AI Compose Perfect Expressions Fast
 
 ## Full tutorial link > https://www.youtube.com/watch?v=FPtpNrmuwXk
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/animate-static-photos-into-talking-videos-with-liveportrait-ai/
 
 [![Animate Static Photos into Talking Videos with LivePortrait AI Compose Perfect Expressions Fast](https://img.youtube.com/vi/FPtpNrmuwXk/sddefault.jpg)](https://www.youtube.com/watch?v=FPtpNrmuwXk "Animate Static Photos into Talking Videos with LivePortrait AI Compose Perfect Expressions Fast")
 

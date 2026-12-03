@@ -1,6 +1,7 @@
 # CPU, Motherboard & Liquid Cooling Installation, Natural Sound, i9 13900K, Gigabyte Z690, Titan 360
 
 ## Full tutorial link > https://www.youtube.com/watch?v=iD8qwlXiSVI
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/my-i9-13900k-build-would-not-start-the-cable-mistake-to-avoid-on-a/
 
 [![CPU, Motherboard & Liquid Cooling Installation, Natural Sound, i9 13900K, Gigabyte Z690, Titan 360](https://img.youtube.com/vi/iD8qwlXiSVI/sddefault.jpg)](https://www.youtube.com/watch?v=iD8qwlXiSVI "CPU, Motherboard & Liquid Cooling Installation, Natural Sound, i9 13900K, Gigabyte Z690, Titan 360")
 

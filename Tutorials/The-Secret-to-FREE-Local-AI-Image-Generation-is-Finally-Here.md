@@ -1,6 +1,7 @@
 # The Secret to FREE, Local AI Image Generation is Finally Here
 
 ## Full tutorial link > https://www.youtube.com/watch?v=c3gEoAyL2IE
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/forget-comfyui-s-complexity-this-tool-changes-everything/
 
 [![The Secret to FREE, Local AI Image Generation is Finally Here](https://img.youtube.com/vi/c3gEoAyL2IE/sddefault.jpg)](https://www.youtube.com/watch?v=c3gEoAyL2IE "The Secret to FREE, Local AI Image Generation is Finally Here")
 

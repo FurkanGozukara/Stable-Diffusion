@@ -1,6 +1,7 @@
 # Master Local AI Art & Video Generation with SwarmUI (ComfyUI Backend): The Ultimate 2025 Tutorial
 
 ## Full tutorial link > https://www.youtube.com/watch?v=fTzlQ0tjxj0
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/comfyui-too-hard-make-ai-images-and-videos-locally-with-swarmui-1/
 
 [![Master Local AI Art & Video Generation with SwarmUI (ComfyUI Backend): The Ultimate 2025 Tutorial](https://img.youtube.com/vi/fTzlQ0tjxj0/sddefault.jpg)](https://www.youtube.com/watch?v=fTzlQ0tjxj0 "Master Local AI Art & Video Generation with SwarmUI (ComfyUI Backend): The Ultimate 2025 Tutorial")
 

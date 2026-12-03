@@ -1,6 +1,7 @@
 # HyperX QuadCast HX MICQC BK Gaming & Streaming Mic Review/Test & HyperX vs Boya BY M1 vs Poco X3 Pro
 
 ## Full tutorial link > https://www.youtube.com/watch?v=W2-SeLW_Mko
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/hyperx-quadcast-vs-boya-by-m1-vs-phone-mic-hear-the-difference-2022/
 
 [![HyperX QuadCast HX MICQC BK Gaming & Streaming Mic Review/Test & HyperX vs Boya BY M1 vs Poco X3 Pro](https://img.youtube.com/vi/W2-SeLW_Mko/sddefault.jpg)](https://www.youtube.com/watch?v=W2-SeLW_Mko "HyperX QuadCast HX MICQC BK Gaming & Streaming Mic Review/Test & HyperX vs Boya BY M1 vs Poco X3 Pro")
 

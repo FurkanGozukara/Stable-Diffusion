@@ -1,6 +1,7 @@
 # MultiTalk Full Tutorial With 1-Click Installer - Make Talking and Singing Videos From Static Images
 
 ## Full tutorial link > https://www.youtube.com/watch?v=8cMIwS9qo4M
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/turn-one-photo-into-a-talking-or-singing-video-multitalk-wan-2-1-full/
 
 [![MultiTalk Full Tutorial With 1-Click Installer - Make Talking and Singing Videos From Static Images](https://img.youtube.com/vi/8cMIwS9qo4M/sddefault.jpg)](https://www.youtube.com/watch?v=8cMIwS9qo4M "MultiTalk Full Tutorial With 1-Click Installer - Make Talking and Singing Videos From Static Images")
 

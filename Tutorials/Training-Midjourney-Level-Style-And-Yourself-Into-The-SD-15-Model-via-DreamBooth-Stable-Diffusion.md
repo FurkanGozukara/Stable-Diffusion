@@ -1,6 +1,7 @@
 # Training Midjourney Level Style And Yourself Into The SD 1.5 Model via DreamBooth Stable Diffusion
 
 ## Full tutorial link > https://www.youtube.com/watch?v=m-UVVY_syP0
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/training-midjourney-level-style-and-yourself-into-the-sd-1-5-model/
 
 [![Training Midjourney Level Style And Yourself Into The SD 1.5 Model via DreamBooth Stable Diffusion](https://img.youtube.com/vi/m-UVVY_syP0/sddefault.jpg)](https://www.youtube.com/watch?v=m-UVVY_syP0 "Training Midjourney Level Style And Yourself Into The SD 1.5 Model via DreamBooth Stable Diffusion")
 

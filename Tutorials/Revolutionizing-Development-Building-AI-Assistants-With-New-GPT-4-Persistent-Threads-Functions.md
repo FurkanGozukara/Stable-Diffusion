@@ -1,6 +1,7 @@
 # Revolutionizing Development: Building AI Assistants With New GPT-4 | Persistent Threads, Functions
 
 ## Full tutorial link > https://www.youtube.com/watch?v=cnVlYm9j9h4
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/openai-s-assistants-api-demo-at-devday-2023-an-ai-assistant-in-your/
 
 [![Revolutionizing Development: Building AI Assistants With New GPT-4 | Persistent Threads, Functions](https://img.youtube.com/vi/cnVlYm9j9h4/sddefault.jpg)](https://www.youtube.com/watch?v=cnVlYm9j9h4 "Revolutionizing Development: Building AI Assistants With New GPT-4 | Persistent Threads, Functions")
 

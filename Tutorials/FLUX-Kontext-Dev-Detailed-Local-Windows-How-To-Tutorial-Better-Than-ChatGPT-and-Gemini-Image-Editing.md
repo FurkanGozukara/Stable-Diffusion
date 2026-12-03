@@ -1,6 +1,7 @@
 # FLUX Kontext Dev Detailed Local Windows How To Tutorial - Better Than ChatGPT & Gemini Image Editing
 
 ## Full tutorial link > https://www.youtube.com/watch?v=adF9X9E0Chs
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/edit-any-photo-by-typing-what-to-change-flux-kontext-dev-on-your-own/
 
 [![FLUX Kontext Dev Detailed Local Windows How To Tutorial - Better Than ChatGPT & Gemini Image Editing](https://img.youtube.com/vi/adF9X9E0Chs/sddefault.jpg)](https://www.youtube.com/watch?v=adF9X9E0Chs "FLUX Kontext Dev Detailed Local Windows How To Tutorial - Better Than ChatGPT & Gemini Image Editing")
 

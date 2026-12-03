@@ -1,6 +1,7 @@
 # How to Setup Private IKEv2 / IPSec MSCHAPv2 VPN on Windows Server to Connect From Android 12+ Phone
 
 ## Full tutorial link > https://www.youtube.com/watch?v=5jzmXwZgx5U
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/how-to-setup-private-ikev2-ipsec-mschapv2-vpn-on-windows-server-to/
 
 [![How to Setup Private IKEv2 / IPSec MSCHAPv2 VPN on Windows Server to Connect From Android 12+ Phone](https://img.youtube.com/vi/5jzmXwZgx5U/sddefault.jpg)](https://www.youtube.com/watch?v=5jzmXwZgx5U "How to Setup Private IKEv2 / IPSec MSCHAPv2 VPN on Windows Server to Connect From Android 12+ Phone")
 

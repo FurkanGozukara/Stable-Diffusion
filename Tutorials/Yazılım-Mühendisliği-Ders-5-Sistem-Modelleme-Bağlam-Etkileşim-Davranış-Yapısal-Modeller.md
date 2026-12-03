@@ -1,6 +1,7 @@
 # #Yazılım​​ #Mühendisliği​​ - Ders 5: Sistem Modelleme, Bağlam, Etkileşim, Davranış, Yapısal Modeller
 
 ## Full tutorial link > https://www.youtube.com/watch?v=ahHY_0g3Z5s
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/yazlm-muhendisligi-ders-5-sistem-modelleme-baglam-etkilesim-davrans/
 
 [![#Yazılım​​ #Mühendisliği​​ - Ders 5: Sistem Modelleme, Bağlam, Etkileşim, Davranış, Yapısal Modeller](https://i.ytimg.com/vi_webp/ahHY_0g3Z5s/maxresdefault.webp)](https://www.youtube.com/watch?v=ahHY_0g3Z5s "#Yazılım​​ #Mühendisliği​​ - Ders 5: Sistem Modelleme, Bağlam, Etkileşim, Davranış, Yapısal Modeller")
 

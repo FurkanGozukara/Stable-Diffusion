@@ -1,6 +1,7 @@
 # How To Install & Use SUPIR : SOTA Image Upscaler On RunPod - 1 Click Easy Install & Run
 
 ## Full tutorial link > https://www.youtube.com/watch?v=RjMJh9fAO10
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/how-to-install-use-supir-sota-image-upscaler-on-runpod-1-click-easy/
 
 [![How To Install & Use SUPIR : SOTA Image Upscaler On RunPod - 1 Click Easy Install & Run](https://img.youtube.com/vi/RjMJh9fAO10/sddefault.jpg)](https://www.youtube.com/watch?v=RjMJh9fAO10 "How To Install & Use SUPIR : SOTA Image Upscaler On RunPod - 1 Click Easy Install & Run")
 

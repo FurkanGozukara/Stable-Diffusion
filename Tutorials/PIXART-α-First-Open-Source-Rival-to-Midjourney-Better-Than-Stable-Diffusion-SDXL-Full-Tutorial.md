@@ -1,6 +1,7 @@
 # PIXART-α : First Open Source Rival to Midjourney - Better Than Stable Diffusion SDXL - Full Tutorial
 
 ## Full tutorial link > https://www.youtube.com/watch?v=ZiUXf_idIR4
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/pixart-first-open-source-rival-to-midjourney-better-than-stable/
 
 [![PIXART-α : First Open Source Rival to Midjourney - Better Than Stable Diffusion SDXL - Full Tutorial](https://img.youtube.com/vi/ZiUXf_idIR4/sddefault.jpg)](https://www.youtube.com/watch?v=ZiUXf_idIR4 "PIXART-α : First Open Source Rival to Midjourney - Better Than Stable Diffusion SDXL - Full Tutorial")
 

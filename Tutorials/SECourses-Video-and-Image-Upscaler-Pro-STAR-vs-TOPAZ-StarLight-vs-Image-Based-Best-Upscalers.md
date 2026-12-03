@@ -1,6 +1,7 @@
 # SECourses Video and Image Upscaler Pro STAR vs TOPAZ StarLight vs Image Based Best Upscalers
 
 ## Full tutorial link > https://www.youtube.com/watch?v=q8QCtxrVK7g
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/topaz-starlight-vs-star-vs-image-upscalers-540p-video-to-4k-side-by/
 
 [![SECourses Video and Image Upscaler Pro STAR vs TOPAZ StarLight vs Image Based Best Upscalers](https://img.youtube.com/vi/q8QCtxrVK7g/sddefault.jpg)](https://www.youtube.com/watch?v=q8QCtxrVK7g "SECourses Video and Image Upscaler Pro STAR vs TOPAZ StarLight vs Image Based Best Upscalers")
 

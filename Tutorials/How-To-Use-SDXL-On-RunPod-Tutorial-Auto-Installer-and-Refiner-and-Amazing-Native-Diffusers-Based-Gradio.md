@@ -1,6 +1,7 @@
 # How To Use SDXL On RunPod Tutorial. Auto Installer & Refiner & Amazing Native Diffusers Based Gradio
 
 ## Full tutorial link > https://www.youtube.com/watch?v=gTdPRm-R-14
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/can-free-sdxl-0-9-match-midjourney-same-prompts-side-by-side-on/
 
 [![How To Use SDXL On RunPod Tutorial. Auto Installer & Refiner & Amazing Native Diffusers Based Gradio](https://img.youtube.com/vi/gTdPRm-R-14/sddefault.jpg)](https://www.youtube.com/watch?v=gTdPRm-R-14 "How To Use SDXL On RunPod Tutorial. Auto Installer & Refiner & Amazing Native Diffusers Based Gradio")
 

@@ -1,6 +1,7 @@
 # SwarmUI Full Tutorial: 1-Click Install, 4 MP Images, Full HD Video with Sound, Lip Sync & Edits
 
 ## Full tutorial link > https://www.youtube.com/watch?v=0HmIeeI1iBo
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/turn-your-pc-into-a-complete-ai-studio-images-video-with-sound-lip/
 
 [![SwarmUI Full Tutorial: 1-Click Install, 4 MP Images, Full HD Video with Sound, Lip Sync & Edits](https://i.ytimg.com/vi/0HmIeeI1iBo/maxresdefault.jpg)](https://www.youtube.com/watch?v=0HmIeeI1iBo "SwarmUI Full Tutorial: 1-Click Install, 4 MP Images, Full HD Video with Sound, Lip Sync & Edits")
 

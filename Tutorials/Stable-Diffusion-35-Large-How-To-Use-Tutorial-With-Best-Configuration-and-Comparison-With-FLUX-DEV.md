@@ -1,6 +1,7 @@
 # Stable Diffusion 3.5 Large How To Use Tutorial With Best Configuration and Comparison With FLUX DEV
 
 ## Full tutorial link > https://www.youtube.com/watch?v=-zOKhoO9a5s
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/stable-diffusion-3-5-large-vs-flux-dev-which-makes-better-images/
 
 [![Stable Diffusion 3.5 Large How To Use Tutorial With Best Configuration and Comparison With FLUX DEV](https://img.youtube.com/vi/-zOKhoO9a5s/sddefault.jpg)](https://www.youtube.com/watch?v=-zOKhoO9a5s "Stable Diffusion 3.5 Large How To Use Tutorial With Best Configuration and Comparison With FLUX DEV")
 

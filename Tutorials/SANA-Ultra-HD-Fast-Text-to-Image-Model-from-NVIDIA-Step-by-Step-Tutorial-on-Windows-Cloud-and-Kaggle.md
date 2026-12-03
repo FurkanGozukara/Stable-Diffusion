@@ -1,6 +1,7 @@
 # SANA: Ultra HD Fast Text to Image Model from NVIDIA Step by Step Tutorial on Windows, Cloud & Kaggle
 
 ## Full tutorial link > https://www.youtube.com/watch?v=KW-MHmoNcqo
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/native-4-mp-ai-images-fast-on-low-vram-nvidia-sana-step-by-step/
 
 [![SANA: Ultra HD Fast Text to Image Model from NVIDIA Step by Step Tutorial on Windows, Cloud & Kaggle](https://img.youtube.com/vi/KW-MHmoNcqo/sddefault.jpg)](https://www.youtube.com/watch?v=KW-MHmoNcqo "SANA: Ultra HD Fast Text to Image Model from NVIDIA Step by Step Tutorial on Windows, Cloud & Kaggle")
 

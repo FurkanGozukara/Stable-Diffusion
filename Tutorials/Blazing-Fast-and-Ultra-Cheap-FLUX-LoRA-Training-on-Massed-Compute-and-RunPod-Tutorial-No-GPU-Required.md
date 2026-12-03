@@ -1,6 +1,7 @@
 # Blazing Fast & Ultra Cheap FLUX LoRA Training on Massed Compute & RunPod Tutorial - No GPU Required!
 
 ## Full tutorial link > https://www.youtube.com/watch?v=-uhL2nW7Ddw
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/no-powerful-gpu-train-a-flux-lora-in-the-cloud-in-under-1-hour-2024/
 
 [![Blazing Fast & Ultra Cheap FLUX LoRA Training on Massed Compute & RunPod Tutorial - No GPU Required!](https://img.youtube.com/vi/-uhL2nW7Ddw/sddefault.jpg)](https://www.youtube.com/watch?v=-uhL2nW7Ddw "Blazing Fast & Ultra Cheap FLUX LoRA Training on Massed Compute & RunPod Tutorial - No GPU Required!")
 

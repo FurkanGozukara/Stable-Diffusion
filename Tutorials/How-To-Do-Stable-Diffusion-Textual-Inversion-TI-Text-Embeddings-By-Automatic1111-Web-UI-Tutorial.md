@@ -1,6 +1,7 @@
 # How To Do Stable Diffusion Textual Inversion (TI) / Text Embeddings By Automatic1111 Web UI Tutorial
 
 ## Full tutorial link > https://www.youtube.com/watch?v=dNOpWt-epdQ
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/how-to-do-stable-diffusion-textual-inversion-ti-text-embeddings-by/
 
 [![How To Do Stable Diffusion Textual Inversion (TI) / Text Embeddings By Automatic1111 Web UI Tutorial](https://img.youtube.com/vi/dNOpWt-epdQ/sddefault.jpg)](https://www.youtube.com/watch?v=dNOpWt-epdQ "How To Do Stable Diffusion Textual Inversion (TI) / Text Embeddings By Automatic1111 Web UI Tutorial")
 

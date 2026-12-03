@@ -1,6 +1,7 @@
 # New Qwen Image Edit Fusion, Re-Light and ReAngle / Multiple Angles LoRAs Tutorial - Easy and Fast
 
 ## Full tutorial link > https://www.youtube.com/watch?v=MLNQkwW_Q8M
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/change-the-camera-angle-of-any-photo-with-ai-qwen-image-edit-multiple/
 
 [![New Qwen Image Edit Fusion, Re-Light and ReAngle / Multiple Angles LoRAs Tutorial - Easy and Fast](https://img.youtube.com/vi/MLNQkwW_Q8M/sddefault.jpg)](https://www.youtube.com/watch?v=MLNQkwW_Q8M "New Qwen Image Edit Fusion, Re-Light and ReAngle / Multiple Angles LoRAs Tutorial - Easy and Fast")
 

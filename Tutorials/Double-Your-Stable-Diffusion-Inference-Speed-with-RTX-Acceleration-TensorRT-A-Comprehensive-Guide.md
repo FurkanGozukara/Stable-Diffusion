@@ -1,6 +1,7 @@
 # Double Your Stable Diffusion Inference Speed with RTX Acceleration TensorRT: A Comprehensive Guide
 
 ## Full tutorial link > https://www.youtube.com/watch?v=kvxX6NrPtEk
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/almost-double-your-stable-diffusion-speed-with-tensorrt-the-full-2023/
 
 [![Double Your Stable Diffusion Inference Speed with RTX Acceleration TensorRT: A Comprehensive Guide](https://img.youtube.com/vi/kvxX6NrPtEk/sddefault.jpg)](https://www.youtube.com/watch?v=kvxX6NrPtEk "Double Your Stable Diffusion Inference Speed with RTX Acceleration TensorRT: A Comprehensive Guide")
 

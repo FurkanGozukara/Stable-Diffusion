@@ -1,6 +1,7 @@
 # Testing Stable Diffusion Inference Performance with Latest NVIDIA Driver including TensorRT ONNX
 
 ## Full tutorial link > https://www.youtube.com/watch?v=TNR2HZRw74E
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/nvidia-driver-555-made-my-stable-diffusion-slower-not-faster-rtx-3090/
 
 [![Testing Stable Diffusion Inference Performance with Latest NVIDIA Driver including TensorRT ONNX](https://img.youtube.com/vi/TNR2HZRw74E/sddefault.jpg)](https://www.youtube.com/watch?v=TNR2HZRw74E "Testing Stable Diffusion Inference Performance with Latest NVIDIA Driver including TensorRT ONNX")
 

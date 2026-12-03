@@ -1,6 +1,7 @@
 # Detailed Comparison of 160+ Best Stable Diffusion 1.5 Custom Models & 1 Click Script to Download All
 
 ## Full tutorial link > https://www.youtube.com/watch?v=G-oZn4H-aHQ
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/i-tested-161-stable-diffusion-1-5-models-best-for-realism-anime-and/
 
 [![Detailed Comparison of 160+ Best Stable Diffusion 1.5 Custom Models & 1 Click Script to Download All](https://img.youtube.com/vi/G-oZn4H-aHQ/sddefault.jpg)](https://www.youtube.com/watch?v=G-oZn4H-aHQ "Detailed Comparison of 160+ Best Stable Diffusion 1.5 Custom Models & 1 Click Script to Download All")
 

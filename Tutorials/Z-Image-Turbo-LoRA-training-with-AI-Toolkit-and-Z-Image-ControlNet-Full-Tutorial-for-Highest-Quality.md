@@ -1,6 +1,7 @@
 # Z-Image Turbo LoRA training with AI Toolkit and Z-Image ControlNet Full Tutorial for Highest Quality
 
 ## Full tutorial link > https://www.youtube.com/watch?v=ezD6QO14kRc
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/train-an-ai-on-your-own-photos-with-an-8gb-gpu-z-image-turbo-lora/
 
 [![Z-Image Turbo LoRA training with AI Toolkit and Z-Image ControlNet Full Tutorial for Highest Quality](https://img.youtube.com/vi/ezD6QO14kRc/sddefault.jpg)](https://www.youtube.com/watch?v=ezD6QO14kRc "Z-Image Turbo LoRA training with AI Toolkit and Z-Image ControlNet Full Tutorial for Highest Quality")
 

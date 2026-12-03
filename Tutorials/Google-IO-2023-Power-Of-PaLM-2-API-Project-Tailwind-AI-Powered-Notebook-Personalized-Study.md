@@ -1,6 +1,7 @@
 # Google I/O 2023: Power Of PaLM 2 API Project Tailwind AI Powered Notebook - Personalized Study
 
 ## Full tutorial link > https://www.youtube.com/watch?v=k_KWTkYXmRw
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/project-tailwind-google-s-ai-notebook-turns-your-drive-notes-into/
 
 [![Google I/O 2023: Power Of PaLM 2 API Project Tailwind AI Powered Notebook - Personalized Study](https://img.youtube.com/vi/k_KWTkYXmRw/sddefault.jpg)](https://www.youtube.com/watch?v=k_KWTkYXmRw "Google I/O 2023: Power Of PaLM 2 API Project Tailwind AI Powered Notebook - Personalized Study")
 

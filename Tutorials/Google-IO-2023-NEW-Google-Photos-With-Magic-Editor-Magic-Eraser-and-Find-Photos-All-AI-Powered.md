@@ -1,6 +1,7 @@
 # Google I/O 2023: NEW Google Photos With Magic Editor, Magic Eraser and Find Photos - All AI Powered
 
 ## Full tutorial link > https://www.youtube.com/watch?v=zvw8RnKRxj0
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/google-photos-magic-editor-shown-at-i-o-2023-move-people-remove/
 
 [![Google I/O 2023: NEW Google Photos With Magic Editor, Magic Eraser and Find Photos - All AI Powered](https://img.youtube.com/vi/zvw8RnKRxj0/sddefault.jpg)](https://www.youtube.com/watch?v=zvw8RnKRxj0 "Google I/O 2023: NEW Google Photos With Magic Editor, Magic Eraser and Find Photos - All AI Powered")
 

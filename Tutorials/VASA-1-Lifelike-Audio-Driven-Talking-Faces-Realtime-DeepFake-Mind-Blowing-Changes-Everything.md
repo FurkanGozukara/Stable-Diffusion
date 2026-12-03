@@ -1,6 +1,7 @@
 # VASA-1: Lifelike Audio-Driven Talking Faces - Realtime DeepFake - Mind Blowing - Changes Everything
 
 ## Full tutorial link > https://www.youtube.com/watch?v=nQ1EuRF5x30
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/1-photo-1-voice-clip-a-lifelike-talking-face-video-microsoft-vasa-1/
 
 [![VASA-1: Lifelike Audio-Driven Talking Faces - Realtime DeepFake - Mind Blowing - Changes Everything](https://img.youtube.com/vi/nQ1EuRF5x30/sddefault.jpg)](https://www.youtube.com/watch?v=nQ1EuRF5x30 "VASA-1: Lifelike Audio-Driven Talking Faces - Realtime DeepFake - Mind Blowing - Changes Everything")
 

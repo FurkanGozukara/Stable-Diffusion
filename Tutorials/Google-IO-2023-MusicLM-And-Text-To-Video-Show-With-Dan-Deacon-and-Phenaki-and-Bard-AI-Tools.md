@@ -1,6 +1,7 @@
 # Google I/O 2023: MusicLM And Text To Video Show With Dan Deacon and Phenaki and Bard AI Tools
 
 ## Full tutorial link > https://www.youtube.com/watch?v=uTE0diuotmw
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/dan-deacon-plays-an-ai-song-made-from-the-one-word-prompt-chiptune-at/
 
 [![Google I/O 2023: MusicLM And Text To Video Show With Dan Deacon and Phenaki and Bard AI Tools](https://img.youtube.com/vi/uTE0diuotmw/sddefault.jpg)](https://www.youtube.com/watch?v=uTE0diuotmw "Google I/O 2023: MusicLM And Text To Video Show With Dan Deacon and Phenaki and Bard AI Tools")
 

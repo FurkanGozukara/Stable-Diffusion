@@ -1,6 +1,7 @@
 # Best Deepfake Open Source App ROPE - So Easy To Use Full HD Feceswap DeepFace, No GPU Required Cloud
 
 ## Full tutorial link > https://www.youtube.com/watch?v=HLWLSszHwEc
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/real-time-ai-face-swap-on-a-cloud-gpu-rope-pearl-deepfake-app/
 
 [![Best Deepfake Open Source App ROPE - So Easy To Use Full HD Feceswap DeepFace, No GPU Required Cloud](https://img.youtube.com/vi/HLWLSszHwEc/sddefault.jpg)](https://www.youtube.com/watch?v=HLWLSszHwEc "Best Deepfake Open Source App ROPE - So Easy To Use Full HD Feceswap DeepFace, No GPU Required Cloud")
 

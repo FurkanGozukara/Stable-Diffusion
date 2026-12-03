@@ -1,6 +1,7 @@
 # C# Programming (Intermediate) - Lecture 4: How to Prevent SQL Injection with Parameterized Queries
 
 ## Full tutorial link > https://www.youtube.com/watch?v=4nax86sau6k
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/c-programming-intermediate-lecture-4-how-to-prevent-sql-injection/
 
 [![C# Programming (Intermediate) - Lecture 4: How to Prevent SQL Injection with Parameterized Queries](https://i.ytimg.com/vi_webp/4nax86sau6k/maxresdefault.webp)](https://www.youtube.com/watch?v=4nax86sau6k "C# Programming (Intermediate) - Lecture 4: How to Prevent SQL Injection with Parameterized Queries")
 

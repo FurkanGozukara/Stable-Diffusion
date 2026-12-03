@@ -1,6 +1,7 @@
 # IDM-VTON: The Most Amazing Virtual Clothing Try On Application - Open Source - 1 Click Install & Use
 
 ## Full tutorial link > https://www.youtube.com/watch?v=m4pcIeAVQD0
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/idm-vton-the-most-amazing-virtual-clothing-try-on-application-open/
 
 [![IDM-VTON: The Most Amazing Virtual Clothing Try On Application - Open Source - 1 Click Install & Use](https://img.youtube.com/vi/m4pcIeAVQD0/sddefault.jpg)](https://www.youtube.com/watch?v=m4pcIeAVQD0 "IDM-VTON: The Most Amazing Virtual Clothing Try On Application - Open Source - 1 Click Install & Use")
 

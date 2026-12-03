@@ -1,6 +1,7 @@
 # Discover How NEW Adobe Firefly Generative AI Revolutionizes Art, Design, and Composition
 
 ## Full tutorial link > https://www.youtube.com/watch?v=x-1MWFoM2fY
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/extend-photos-beyond-their-edges-by-typing-a-few-words-photoshop-beta/
 
 [![Discover How NEW Adobe Firefly Generative AI Revolutionizes Art, Design, and Composition](https://img.youtube.com/vi/x-1MWFoM2fY/sddefault.jpg)](https://www.youtube.com/watch?v=x-1MWFoM2fY "Discover How NEW Adobe Firefly Generative AI Revolutionizes Art, Design, and Composition")
 

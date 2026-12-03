@@ -1,6 +1,7 @@
 # Mind-Blowing Dream-To-Video Could Be Coming With Stable Diffusion Video Rebuild From Brain Activity
 
 ## Full tutorial link > https://www.youtube.com/watch?v=dmzdoMnuloo
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/mind-blowing-dream-to-video-could-be-coming-with-stable-diffusion/
 
 [![Mind-Blowing Dream-To-Video Could Be Coming With Stable Diffusion Video Rebuild From Brain Activity](https://img.youtube.com/vi/dmzdoMnuloo/sddefault.jpg)](https://www.youtube.com/watch?v=dmzdoMnuloo "Mind-Blowing Dream-To-Video Could Be Coming With Stable Diffusion Video Rebuild From Brain Activity")
 

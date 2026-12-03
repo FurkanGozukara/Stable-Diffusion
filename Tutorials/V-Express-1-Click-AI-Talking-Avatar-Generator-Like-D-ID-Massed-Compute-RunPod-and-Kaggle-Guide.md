@@ -1,6 +1,7 @@
 # V-Express 1-Click AI Talking Avatar Generator - Like D-ID - Massed Compute, RunPod & Kaggle Guide
 
 ## Full tutorial link > https://www.youtube.com/watch?v=GXBiqJOc9FE
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/make-a-photo-talk-from-an-audio-clip-v-express-ai-talking-avatar-on/
 
 [![V-Express 1-Click AI Talking Avatar Generator - Like D-ID - Massed Compute, RunPod & Kaggle Guide](https://img.youtube.com/vi/GXBiqJOc9FE/sddefault.jpg)](https://www.youtube.com/watch?v=GXBiqJOc9FE "V-Express 1-Click AI Talking Avatar Generator - Like D-ID - Massed Compute, RunPod & Kaggle Guide")
 

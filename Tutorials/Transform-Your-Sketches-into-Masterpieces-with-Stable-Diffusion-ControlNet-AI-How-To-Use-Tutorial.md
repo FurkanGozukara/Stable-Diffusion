@@ -1,6 +1,7 @@
 # Transform Your Sketches into Masterpieces with Stable Diffusion ControlNet AI - How To Use Tutorial
 
 ## Full tutorial link > https://www.youtube.com/watch?v=YJebdQ30UZQ
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/transform-your-sketches-into-masterpieces-with-stable-diffusion/
 
 [![Transform Your Sketches into Masterpieces with Stable Diffusion ControlNet AI - How To Use Tutorial](https://img.youtube.com/vi/YJebdQ30UZQ/sddefault.jpg)](https://www.youtube.com/watch?v=YJebdQ30UZQ "Transform Your Sketches into Masterpieces with Stable Diffusion ControlNet AI - How To Use Tutorial")
 

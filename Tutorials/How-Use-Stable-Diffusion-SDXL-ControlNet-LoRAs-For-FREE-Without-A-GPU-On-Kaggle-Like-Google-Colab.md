@@ -1,6 +1,7 @@
 # How Use Stable Diffusion, SDXL, ControlNet, LoRAs For FREE Without A GPU On Kaggle Like Google Colab
 
 ## Full tutorial link > https://www.youtube.com/watch?v=dpM02YMj8FY
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/free-ai-images-without-a-gpu-stable-diffusion-sdxl-on-kaggle-even/
 
 [![How Use Stable Diffusion, SDXL, ControlNet, LoRAs For FREE Without A GPU On Kaggle Like Google Colab](https://img.youtube.com/vi/dpM02YMj8FY/sddefault.jpg)](https://www.youtube.com/watch?v=dpM02YMj8FY "How Use Stable Diffusion, SDXL, ControlNet, LoRAs For FREE Without A GPU On Kaggle Like Google Colab")
 

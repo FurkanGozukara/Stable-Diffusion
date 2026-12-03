@@ -1,6 +1,7 @@
 # Claude Opus 5.5 vs GPT-6 Astra: Coding Scores, Costs and the 66.4% Result
 
 ## Full tutorial link > https://www.youtube.com/watch?v=GrqCox0f9E8
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/should-you-switch-to-claude-opus-5-5-where-it-beats-gpt-6-astra-and/
 
 [![Claude Opus 5.5 vs GPT-6 Astra: Coding Scores, Costs and the 66.4% Result](https://i.ytimg.com/vi/GrqCox0f9E8/maxresdefault.jpg)](https://www.youtube.com/watch?v=GrqCox0f9E8 "Claude Opus 5.5 vs GPT-6 Astra: Coding Scores, Costs and the 66.4% Result")
 

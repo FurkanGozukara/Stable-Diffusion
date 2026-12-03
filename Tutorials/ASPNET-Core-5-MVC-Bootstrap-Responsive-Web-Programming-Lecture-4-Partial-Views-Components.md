@@ -1,6 +1,7 @@
 # ASP.NET Core 5 - MVC - Bootstrap - Responsive Web Programming - Lecture 4: Partial Views, Components
 
 ## Full tutorial link > https://www.youtube.com/watch?v=Egiwc3hUvfg
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/asp-net-core-5-mvc-bootstrap-responsive-web-programming-lecture-4/
 
 [![ASP.NET Core 5 - MVC - Bootstrap - Responsive Web Programming - Lecture 4: Partial Views, Components](https://i.ytimg.com/vi_webp/Egiwc3hUvfg/maxresdefault.webp)](https://www.youtube.com/watch?v=Egiwc3hUvfg "ASP.NET Core 5 - MVC - Bootstrap - Responsive Web Programming - Lecture 4: Partial Views, Components")
 

@@ -1,6 +1,7 @@
 # AI Avatar Model Showdown: MiniMax H3, LongCat, LTX-2.5, LiveAvatar and More
 
 ## Full tutorial link > https://www.youtube.com/watch?v=aOM_YEiskLg
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/which-ai-talking-avatar-looks-most-real-minimax-h3-longcat-and-more/
 
 [![AI Avatar Model Showdown: MiniMax H3, LongCat, LTX-2.5, LiveAvatar and More](https://i.ytimg.com/vi/aOM_YEiskLg/maxresdefault.jpg)](https://www.youtube.com/watch?v=aOM_YEiskLg "AI Avatar Model Showdown: MiniMax H3, LongCat, LTX-2.5, LiveAvatar and More")
 

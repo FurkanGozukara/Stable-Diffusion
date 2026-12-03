@@ -1,6 +1,7 @@
 # How to Prevent Cheating and Hacking With Proper Client + Server Based Programming. E.g. Online Game
 
 ## Full tutorial link > https://www.youtube.com/watch?v=MFk6x-r6HEw
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/stop-cheaters-in-your-online-game-keep-the-data-on-the-server-never/
 
 [![How to Prevent Cheating and Hacking With Proper Client + Server Based Programming. E.g. Online Game](https://i.ytimg.com/vi_webp/MFk6x-r6HEw/maxresdefault.webp)](https://www.youtube.com/watch?v=MFk6x-r6HEw "How to Prevent Cheating and Hacking With Proper Client + Server Based Programming. E.g. Online Game")
 

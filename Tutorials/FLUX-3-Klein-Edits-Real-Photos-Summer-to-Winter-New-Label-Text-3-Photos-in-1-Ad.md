@@ -1,6 +1,7 @@
 # FLUX 3 Klein Edits Real Photos: Summer to Winter, New Label Text, 3 Photos in 1 Ad
 
 ## Full tutorial link > https://www.youtube.com/watch?v=oSoD_7dpaog
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/flux-3-klein-edits-real-photos-summer-to-winter-new-label-text-3/
 
 [![FLUX 3 Klein Edits Real Photos: Summer to Winter, New Label Text, 3 Photos in 1 Ad](https://i.ytimg.com/vi_webp/oSoD_7dpaog/maxresdefault.webp)](https://www.youtube.com/watch?v=oSoD_7dpaog "FLUX 3 Klein Edits Real Photos: Summer to Winter, New Label Text, 3 Photos in 1 Ad")
 

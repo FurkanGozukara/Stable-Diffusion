@@ -1,6 +1,7 @@
 # How To Install New DREAMBOOTH & Torch 2 On Automatic1111 Web UI PC For Epic Performance Gains Guide
 
 ## Full tutorial link > https://www.youtube.com/watch?v=pom3nQejaTs
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/how-to-install-new-dreambooth-torch-2-on-automatic1111-web-ui-pc-for/
 
 [![How To Install New DREAMBOOTH & Torch 2 On Automatic1111 Web UI PC For Epic Performance Gains Guide](https://img.youtube.com/vi/pom3nQejaTs/sddefault.jpg)](https://www.youtube.com/watch?v=pom3nQejaTs "How To Install New DREAMBOOTH & Torch 2 On Automatic1111 Web UI PC For Epic Performance Gains Guide")
 

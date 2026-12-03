@@ -1,6 +1,7 @@
 # Transform Your Video Editing Skills with the Ultimate DaVinci Resolve (Free V.) Guide for Beginners
 
 ## Full tutorial link > https://www.youtube.com/watch?v=_-yYRGKyz8E
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/transform-your-video-editing-skills-with-the-ultimate-davinci-resolve/
 
 [![Transform Your Video Editing Skills with the Ultimate DaVinci Resolve (Free V.) Guide for Beginners](https://img.youtube.com/vi/_-yYRGKyz8E/sddefault.jpg)](https://www.youtube.com/watch?v=_-yYRGKyz8E "Transform Your Video Editing Skills with the Ultimate DaVinci Resolve (Free V.) Guide for Beginners")
 

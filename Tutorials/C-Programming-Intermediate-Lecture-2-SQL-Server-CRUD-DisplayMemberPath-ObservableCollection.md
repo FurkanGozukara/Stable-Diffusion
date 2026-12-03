@@ -1,6 +1,7 @@
 # C# Programming (Intermediate) - Lecture 2: SQL Server, CRUD, DisplayMemberPath, ObservableCollection
 
 ## Full tutorial link > https://www.youtube.com/watch?v=qpqFxdyxbJ0
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/c-programming-intermediate-lecture-2-sql-server-crud/
 
 [![C# Programming (Intermediate) - Lecture 2: SQL Server, CRUD, DisplayMemberPath, ObservableCollection](https://i.ytimg.com/vi_webp/qpqFxdyxbJ0/maxresdefault.webp)](https://www.youtube.com/watch?v=qpqFxdyxbJ0 "C# Programming (Intermediate) - Lecture 2: SQL Server, CRUD, DisplayMemberPath, ObservableCollection")
 

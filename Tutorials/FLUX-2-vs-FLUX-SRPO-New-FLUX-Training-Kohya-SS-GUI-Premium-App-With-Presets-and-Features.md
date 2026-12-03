@@ -1,6 +1,7 @@
 # FLUX 2 vs FLUX SRPO, New FLUX Training Kohya SS GUI Premium App With Presets & Features
 
 ## Full tutorial link > https://www.youtube.com/watch?v=RQHmyJVOHXo
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/can-a-flux-model-you-can-train-on-a-6gb-gpu-beat-flux-2-pro-my/
 
 [![FLUX 2 vs FLUX SRPO, New FLUX Training Kohya SS GUI Premium App With Presets & Features](https://img.youtube.com/vi/RQHmyJVOHXo/sddefault.jpg)](https://www.youtube.com/watch?v=RQHmyJVOHXo "FLUX 2 vs FLUX SRPO, New FLUX Training Kohya SS GUI Premium App With Presets & Features")
 

@@ -1,6 +1,7 @@
 # Meta Movie Gen: The Future of Filmmaking is Here
 
 ## Full tutorial link > https://www.youtube.com/watch?v=hnkuuqJVGK0
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/meta-movie-gen-s-2024-ai-video-demos-realistic-clips-made-from-just-a/
 
 [![Meta Movie Gen: The Future of Filmmaking is Here](https://img.youtube.com/vi/hnkuuqJVGK0/sddefault.jpg)](https://www.youtube.com/watch?v=hnkuuqJVGK0 "Meta Movie Gen: The Future of Filmmaking is Here")
 

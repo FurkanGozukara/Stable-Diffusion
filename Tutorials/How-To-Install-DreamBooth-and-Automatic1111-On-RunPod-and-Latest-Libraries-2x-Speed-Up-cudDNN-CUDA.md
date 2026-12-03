@@ -1,6 +1,7 @@
 # How To Install DreamBooth & Automatic1111 On RunPod & Latest Libraries - 2x Speed Up - cudDNN - CUDA
 
 ## Full tutorial link > https://www.youtube.com/watch?v=c_S2kFAefTQ
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/runpod-slow-after-a-restart-one-command-took-stable-diffusion-from-14/
 
 [![How To Install DreamBooth & Automatic1111 On RunPod & Latest Libraries - 2x Speed Up - cudDNN - CUDA](https://img.youtube.com/vi/c_S2kFAefTQ/sddefault.jpg)](https://www.youtube.com/watch?v=c_S2kFAefTQ "How To Install DreamBooth & Automatic1111 On RunPod & Latest Libraries - 2x Speed Up - cudDNN - CUDA")
 

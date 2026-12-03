@@ -1,6 +1,7 @@
 # Transfer Any Clothing Into A New Person & Turn Any Person Into A 3D Figure - ComfyUI Tutorial
 
 ## Full tutorial link > https://www.youtube.com/watch?v=ZzYnhKeaJBs
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/put-any-clothing-on-a-new-ai-person-then-turn-photos-into-3d-figures/
 
 [![Transfer Any Clothing Into A New Person & Turn Any Person Into A 3D Figure - ComfyUI Tutorial](https://img.youtube.com/vi/ZzYnhKeaJBs/sddefault.jpg)](https://www.youtube.com/watch?v=ZzYnhKeaJBs "Transfer Any Clothing Into A New Person & Turn Any Person Into A 3D Figure - ComfyUI Tutorial")
 

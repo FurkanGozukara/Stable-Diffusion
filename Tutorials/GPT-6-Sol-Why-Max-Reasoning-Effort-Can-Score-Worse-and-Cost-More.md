@@ -1,6 +1,7 @@
 # GPT-6 Sol: Why Max Reasoning Effort Can Score Worse and Cost More
 
 ## Full tutorial link > https://www.youtube.com/watch?v=bXLOACwYjcE
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/gpt-6-sol-luna-or-astra-which-one-should-you-use-scores-real-costs/
 
 [![GPT-6 Sol: Why Max Reasoning Effort Can Score Worse and Cost More](https://i.ytimg.com/vi/bXLOACwYjcE/maxresdefault.jpg)](https://www.youtube.com/watch?v=bXLOACwYjcE "GPT-6 Sol: Why Max Reasoning Effort Can Score Worse and Cost More")
 

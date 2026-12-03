@@ -1,6 +1,7 @@
 # Google I/O 2023: Google Search Is SUPERCHARGED With NEW AI-Integrated Search & Price Comparison
 
 ## Full tutorial link > https://www.youtube.com/watch?v=-0MOGCyb_Ns
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/ai-snapshots-in-google-search-sge-first-look-and-live-demo-from/
 
 [![Google I/O 2023: Google Search Is SUPERCHARGED With NEW AI-Integrated Search & Price Comparison](https://img.youtube.com/vi/-0MOGCyb_Ns/sddefault.jpg)](https://www.youtube.com/watch?v=-0MOGCyb_Ns "Google I/O 2023: Google Search Is SUPERCHARGED With NEW AI-Integrated Search & Price Comparison")
 

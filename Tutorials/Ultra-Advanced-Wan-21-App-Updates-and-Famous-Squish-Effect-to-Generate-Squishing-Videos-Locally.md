@@ -1,6 +1,7 @@
 # Ultra Advanced Wan 2.1 App Updates & Famous Squish Effect to Generate Squishing Videos Locally
 
 ## Full tutorial link > https://www.youtube.com/watch?v=ueMrzmbdWBg
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/the-famous-ai-squish-effect-on-your-own-pc-wan-2-1-image-to-video/
 
 [![Ultra Advanced Wan 2.1 App Updates & Famous Squish Effect to Generate Squishing Videos Locally](https://img.youtube.com/vi/ueMrzmbdWBg/sddefault.jpg)](https://www.youtube.com/watch?v=ueMrzmbdWBg "Ultra Advanced Wan 2.1 App Updates & Famous Squish Effect to Generate Squishing Videos Locally")
 

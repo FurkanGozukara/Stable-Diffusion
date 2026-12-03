@@ -1,6 +1,7 @@
 # FREE Suno Killer? I Tested ACE-Step 1.5 XL on My PC
 
 ## Full tutorial link > https://www.youtube.com/watch?v=2PVmRObV6xI
+## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/free-suno-killer-i-tested-ace-step-1-5-xl-on-my-pc/
 
 [![FREE Suno Killer? I Tested ACE-Step 1.5 XL on My PC](https://i.ytimg.com/vi/2PVmRObV6xI/maxresdefault.jpg)](https://www.youtube.com/watch?v=2PVmRObV6xI "FREE Suno Killer? I Tested ACE-Step 1.5 XL on My PC")
 
