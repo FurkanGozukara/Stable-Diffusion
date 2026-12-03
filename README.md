@@ -9,6 +9,9 @@
 
 ## Our Platform Links
 
+#### 🌐 furkangozukara.com: every app, video tutorial (with chapters and full transcript), playlist and Udemy course in one place ⤵️
+#### 🌐 [https://furkangozukara.com](https://furkangozukara.com/)
+---
 #### 1️⃣ SECourses YouTube (48,000+ subscribers) a must follow one ⤵️
 #### 1️⃣ [https://www.youtube.com/@SECourses](https://www.youtube.com/@SECourses)
 ---
