@@ -1,7 +1,9 @@
 # Train FLUX on Your Own Photos With Just a 6 GB GPU: Full Fine-Tuning Course (Kohya, 2024)
 
 ## Full tutorial link > https://www.youtube.com/watch?v=FvpWy1x5etM
+
 ## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/train-flux-on-your-own-photos-with-just-a-6-gb-gpu-full-fine-tuning/
+
 
 [![Train FLUX on Your Own Photos With Just a 6 GB GPU: Full Fine-Tuning Course (Kohya, 2024)](https://i.ytimg.com/vi_webp/FvpWy1x5etM/maxresdefault.webp)](https://www.youtube.com/watch?v=FvpWy1x5etM "Train FLUX on Your Own Photos With Just a 6 GB GPU: Full Fine-Tuning Course (Kohya, 2024)")
 
@@ -9,6 +11,8 @@
 
 
 If you want to train FLUX with maximum possible quality, this is the tutorial looking for. In this comprehensive tutorial, you will learn how to install Kohya GUI and use it to fully Fine-Tune / DreamBooth FLUX model. After that how to use SwarmUI to compare generated checkpoints / models and find the very best one to generate most amazing images ever. Moreover, this tutorial will work on training everything such as training a person, an art style, a pet, an item, an object, or general Fine-Tuning (the post will be updated for this later).
+
+Written guide, chapter notes and full transcript: [https://furkangozukara.com/videos/train-flux-on-your-own-photos-with-just-a-6-gb-gpu-full-fine-tuning/](https://furkangozukara.com/videos/train-flux-on-your-own-photos-with-just-a-6-gb-gpu-full-fine-tuning/)
 
 🔗 Full Instructions, Configs, Installers, Information and Links Shared Post (the one used in the tutorial) ⤵️
 
