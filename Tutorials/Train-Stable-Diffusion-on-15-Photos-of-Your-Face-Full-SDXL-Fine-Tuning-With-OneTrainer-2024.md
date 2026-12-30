@@ -1,7 +1,9 @@
 # Train Stable Diffusion on 15 Photos of Your Face: Full SDXL Fine-Tuning With OneTrainer (2024)
 
 ## Full tutorial link > https://www.youtube.com/watch?v=0t5l6CP9eBg
+
 ## Written guide, chapter notes and full transcript > https://furkangozukara.com/videos/train-stable-diffusion-on-15-photos-of-your-face-full-sdxl-fine/
+
 
 [![Train Stable Diffusion on 15 Photos of Your Face: Full SDXL Fine-Tuning With OneTrainer (2024)](https://i.ytimg.com/vi_webp/0t5l6CP9eBg/maxresdefault.webp)](https://www.youtube.com/watch?v=0t5l6CP9eBg "Train Stable Diffusion on 15 Photos of Your Face: Full SDXL Fine-Tuning With OneTrainer (2024)")
 
@@ -10,7 +12,9 @@
 
 In this tutorial, I am going to show you how to install OneTrainer from scratch on your computer and do a Stable Diffusion SDXL (Full Fine-Tuning 10.3 GB VRAM) and SD 1.5 (Full Fine-Tuning 7GB VRAM) based models training on your computer and also do the same training on a very cheap cloud machine from MassedCompute if you don't have such computer.
 
-SDXL Configs Updated to Better Version After 20 New Experiment ⤵️
+Written guide: [https://furkangozukara.com/v/0t5l6CP9eBg](https://furkangozukara.com/v/0t5l6CP9eBg)
+
+SDXL Configs Improved After 20 New Experiments ⤵️
 
 [https://www.patreon.com/posts/96028218](https://www.patreon.com/posts/96028218)
 
@@ -18,7 +22,7 @@ Tutorial Readme File ⤵️
 
 [https://github.com/FurkanGozukara/Stable-Diffusion/blob/main/Tutorials/OneTrainer-Master-SD-1_5-SDXL-Windows-Cloud-Tutorial.md](https://github.com/FurkanGozukara/Stable-Diffusion/blob/main/Tutorials/OneTrainer-Master-SD-1_5-SDXL-Windows-Cloud-Tutorial.md)
 
-Register Massed Compute From Below Link (could be necessary to use our Special Coupon for A6000 GPU for 31 cents per hour) ⤵️
+Register Massed Compute Below (may be needed for our Special Coupon: A6000 GPU for 31 cents per hour) ⤵️
 
 * [https://bit.ly/SECoursesMassedCompute](https://bit.ly/SECoursesMassedCompute)
 
@@ -72,7 +76,7 @@ Coupon Code for A6000 GPU is : SECourses
 
 [00:35:55](https://youtu.be/0t5l6CP9eBg?t=2155) Explanation of training tab configuration and parameters
 
-[00:41:58](https://youtu.be/0t5l6CP9eBg?t=2518) What does masked training do and how to do masked training and generate masks
+[00:41:58](https://youtu.be/0t5l6CP9eBg?t=2518) What masked training does and how to do it and generate masks
 
 [00:44:53](https://youtu.be/0t5l6CP9eBg?t=2693) Generate samples during training setup
 
@@ -82,7 +86,7 @@ Coupon Code for A6000 GPU is : SECourses
 
 [00:47:22](https://youtu.be/0t5l6CP9eBg?t=2842) How to install and utilize nvitop to see VRAM usage
 
-[00:48:06](https://youtu.be/0t5l6CP9eBg?t=2886) Why super slow training happens due to shared VRAM and how to fix it
+[00:48:06](https://youtu.be/0t5l6CP9eBg?t=2886) Why shared VRAM makes training super slow and how to fix it
 
 [00:48:40](https://youtu.be/0t5l6CP9eBg?t=2920) How to reduce VRAM usage before starting training
 
@@ -166,7 +170,7 @@ Coupon Code for A6000 GPU is : SECourses
 
 [01:58:03](https://youtu.be/0t5l6CP9eBg?t=7083) Windows OneTrainer training completed so how to use them on your computer
 
-[02:00:24](https://youtu.be/0t5l6CP9eBg?t=7224) Best SD 1.5 models Fine-Tuning / DreamBooth training configuration / hyper-parameters
+[02:00:24](https://youtu.be/0t5l6CP9eBg?t=7224) Best SD 1.5 Fine-Tuning / DreamBooth training configuration / hyper-parameters
 
 [02:03:50](https://youtu.be/0t5l6CP9eBg?t=7430) How can you know you have sufficient VRAM?
 
